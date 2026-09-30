@@ -1,28 +1,48 @@
 # ===================================================================
-# STAGE 1: Build (builder)
+# STAGE 1: Dependencias completas para compilación (deps)
 # ===================================================================
-FROM oven/bun:1-alpine AS builder
+FROM oven/bun:1-alpine AS deps
 WORKDIR /app
 
 COPY package.json bun.lock ./
 RUN bun install --frozen-lockfile
 
+# ===================================================================
+# STAGE 2: Compilación de la Aplicación Astro (builder)
+# ===================================================================
+FROM oven/bun:1-alpine AS builder
+WORKDIR /app
+
+COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 ENV NODE_ENV=production
 RUN bun run build
 
 # ===================================================================
-# STAGE 2: Production Server (runner)
+# STAGE 3: Dependencias de Runtime puras (prod-deps)
 # ===================================================================
-FROM nginx:alpine AS runner
+FROM oven/bun:1-alpine AS prod-deps
+WORKDIR /app
 
-# Copiar archivos estáticos compilados desde la fase builder
-COPY --from=builder /app/dist /usr/share/nginx/html
+COPY package.json bun.lock ./
+RUN bun install --production --frozen-lockfile
 
-# Modificar el puerto por defecto de Nginx al 4321 para que Caddy pueda enrutar correctamente
-RUN sed -i 's/listen  *80;/listen 4321;/' /etc/nginx/conf.d/default.conf
+# ===================================================================
+# STAGE 4: Imagen final de Producción (runner)
+# ===================================================================
+FROM node:20-alpine AS runner
+WORKDIR /app
 
-# Puerto expuesto (acorde al Caddyfile del VPS)
+ENV NODE_ENV=production
+ENV HOST=0.0.0.0
+ENV PORT=4321
+
+USER node
+
+COPY --chown=node:node --from=prod-deps /app/node_modules ./node_modules
+COPY --chown=node:node --from=builder /app/dist ./dist
+COPY --chown=node:node --from=builder /app/package.json ./package.json
+
 EXPOSE 4321
 
-CMD ["nginx", "-g", "daemon off;"]
+CMD ["node", "./dist/server/entry.mjs"]
