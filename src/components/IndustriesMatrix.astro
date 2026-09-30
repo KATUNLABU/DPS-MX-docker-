@@ -1,58 +1,58 @@
----
+﻿---
 const INDUSTRIES = [
   {
     id: "alimentos",
     title: "Alimentos & Bebidas",
-    tag: "RESISTÊNCIA & NORMATIVA",
+    tag: "RESISTÃŠNCIA & NORMATIVA",
     icon: "restaurant",
     image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80",
-    description: "Tintas aquosas pigmentadas Memjet® aptas para contato indireto, garrafas refrigeradas, condensação e baldes de gelo.",
-    recommended: ["ArrowJet Aqua 330R", "VIP Color VP660 / VP610", "Aries 35 PL"]
+    description: "Tintas aquosas pigmentadas MemjetÂ® aptas para contato indireto, garrafas refrigeradas, condensaÃ§Ã£o e baldes de gelo.",
+    recommended: ["ArrowJet Aqua 330R", "VIP Color VP660", "Aries 35 PL"]
   },
   {
     id: "quimicos",
-    title: "Químicos e Lubrificantes (GHS)",
+    title: "QuÃ­micos e Lubrificantes (GHS)",
     tag: "ROTULAGEM BS5609 & GHS",
     icon: "science",
     image: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80",
-    description: "Rótulos ultrarresistentes a solventes, ácidos, óleos minerais e intempéries marinhas conforme a norma BS5609.",
-    recommended: ["ArrowJet Aqua 330R", "Taurus 35 PL Plus Láser CO2", "Arrow EzCut 350R"]
+    description: "RÃ³tulos ultrarresistentes a solventes, Ã¡cidos, Ã³leos minerais e intempÃ©ries marinhas conforme a norma BS5609.",
+    recommended: ["ArrowJet Aqua 330R", "Taurus 35 PL Plus LÃ¡ser CO2", "Arrow EzCut 350R"]
   },
   {
     id: "farmaceutica",
-    title: "Saúde & Farmacêutica",
+    title: "SaÃºde & FarmacÃªutica",
     tag: "RASTREABILIDADE & QR CODE",
     icon: "medication",
     image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80",
-    description: "Microimpressão de altíssima definição para ampolas e frascos, com serialização de códigos 2D e troca ágil de lotes.",
-    recommended: ["VIP Color VP660 / VP610", "Taurus 35 PL Plus Láser CO2", "Contador Automático"]
+    description: "MicroimpressÃ£o de altÃ­ssima definiÃ§Ã£o para ampolas e frascos, com serializaÃ§Ã£o de cÃ³digos 2D e troca Ã¡gil de lotes.",
+    recommended: ["VIP Color VP660", "Taurus 35 PL Plus LÃ¡ser CO2", "Contador AutomÃ¡tico"]
   },
   {
     id: "cosmetica",
-    title: "Cuidados Pessoais & Cosméticos",
+    title: "Cuidados Pessoais & CosmÃ©ticos",
     tag: "ACABAMENTO PREMIUM & FOIL",
     icon: "face_3",
     image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80",
-    description: "Rótulos transparentes no-label look (clear-on-clear), verniz com brilho intenso e aplicação sobre filmes metalizados.",
-    recommended: ["ArrowJet Aqua 330R Hybrid", "Katun DPS LT330", "Taurus 35 PL Plus Láser CO2"]
+    description: "RÃ³tulos transparentes no-label look (clear-on-clear), verniz com brilho intenso e aplicaÃ§Ã£o sobre filmes metalizados.",
+    recommended: ["ArrowJet Aqua 330R Hybrid", "Katun DPS LT330", "Taurus 35 PL Plus LÃ¡ser CO2"]
   },
   {
     id: "decoracion",
-    title: "Comunicação Visual & Rótulos",
+    title: "ComunicaÃ§Ã£o Visual & RÃ³tulos",
     tag: "FORMATO AMPLO & VINIL",
     icon: "design_services",
     image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80",
-    description: "Impressão e corte de contorno em vinis autoadesivos, papéis couché, películas fosforescentes e materiais de alta durabilidade.",
+    description: "ImpressÃ£o e corte de contorno em vinis autoadesivos, papÃ©is couchÃ©, pelÃ­culas fosforescentes e materiais de alta durabilidade.",
     recommended: ["Katun DPS KLT3", "Arrow EzCut 330 RX", "Katun DPS LT330"]
   },
   {
     id: "empaques",
-    title: "Embalagens Flexíveis & Caixas",
-    tag: "SACHÊS & POUCH MYLAR",
+    title: "Embalagens FlexÃ­veis & Caixas",
+    tag: "SACHÃŠS & POUCH MYLAR",
     icon: "inventory",
     image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80",
-    description: "Impressão digital direta e corte em folhas soltas para caixas, protótipos, bolsas pouch e embalagens flexíveis sob demanda.",
-    recommended: ["Katun DPS KLT3", "Gemini 40", "Cortadora de Rótulos por Folha LC 350 PM"]
+    description: "ImpressÃ£o digital direta e corte em folhas soltas para caixas, protÃ³tipos, bolsas pouch e embalagens flexÃ­veis sob demanda.",
+    recommended: ["Katun DPS KLT3", "Gemini 40", "Cortadora de RÃ³tulos por Folha LC 350 PM"]
   }
 ];
 ---
@@ -61,14 +61,14 @@ const INDUSTRIES = [
   <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12">
     <div class="space-y-3">
       <span class="font-['Space_Grotesk',monospace] text-xs font-semibold px-3.5 py-1.5 bg-[#e11d48]/10 text-[#e11d48] inline-block rounded-none uppercase">
-        APLICAÇÕES INDUSTRIAIS
+        APLICAÃ‡Ã•ES INDUSTRIAIS
       </span>
       <h2 class="font-['Plus_Jakarta_Sans',sans-serif] text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
         Setores Industriais Atendidos
       </h2>
     </div>
     <p class="max-w-md text-slate-600 text-sm leading-relaxed font-['Space_Grotesk',monospace]">
-      Nossas prensas digitais e cortadoras atendem às mais rígidas exigências de adesão, conformidade técnica e resistência ambiental.
+      Nossas prensas digitais e cortadoras atendem Ã s mais rÃ­gidas exigÃªncias de adesÃ£o, conformidade tÃ©cnica e resistÃªncia ambiental.
     </p>
   </div>
 
@@ -121,3 +121,4 @@ const INDUSTRIES = [
     ))}
   </div>
 </section>
+
