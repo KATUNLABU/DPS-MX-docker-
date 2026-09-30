@@ -99,6 +99,17 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
                 alt={machine.name} 
                 class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
               />
+              {machine.videoTeaserUrl && (
+                <video 
+                  src={machine.videoTeaserUrl}
+                  class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+                  muted
+                  loop
+                  playsinline
+                  onmouseover="this.play()"
+                  onmouseout="this.pause(); this.currentTime = 0;"
+                ></video>
+              )}
               <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
 
               <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-md text-slate-900 text-[10px] font-['Space_Grotesk',monospace] font-bold px-2.5 py-1 shadow-xs rounded-none border border-slate-200 uppercase">
@@ -229,6 +240,17 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
                 alt={machine.name} 
                 class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
               />
+              {machine.videoTeaserUrl && (
+                <video 
+                  src={machine.videoTeaserUrl}
+                  class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+                  muted
+                  loop
+                  playsinline
+                  onmouseover="this.play()"
+                  onmouseout="this.pause(); this.currentTime = 0;"
+                ></video>
+              )}
               <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
 
               <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-md text-slate-900 text-[10px] font-['Space_Grotesk',monospace] font-bold px-2.5 py-1 shadow-xs rounded-none border border-slate-200 uppercase">
@@ -356,6 +378,17 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
                 alt={machine.name} 
                 class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
               />
+              {machine.videoTeaserUrl && (
+                <video 
+                  src={machine.videoTeaserUrl}
+                  class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+                  muted
+                  loop
+                  playsinline
+                  onmouseover="this.play()"
+                  onmouseout="this.pause(); this.currentTime = 0;"
+                ></video>
+              )}
               <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
 
               <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-md text-slate-900 text-[10px] font-['Space_Grotesk',monospace] font-bold px-2.5 py-1 shadow-xs rounded-none border border-slate-200 uppercase">

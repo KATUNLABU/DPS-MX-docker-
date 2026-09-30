@@ -19,6 +19,7 @@ export interface Machine {
   pdfUrl: string;
   webUrl?: string;
   videoUrl?: string;
+  videoTeaserUrl?: string;
   badge?: string;
   image: string;
   gallery?: string[];
@@ -46,9 +47,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/01_VIP_Color_VP660_VP610/vipcolor-vp660-perspectiva.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/01_VIP_Color_VP660_VP610/vipcolor-vp660-web-card.webp"
     ],
-    pdfUrl: "/maquinas/02-katun-dps-impresora-vp-610-660-web_.pdf",
+    pdfUrl: "/maquinas/impresoras-vip-color-660 1 folha.pdf",
     webUrl: "https://katundps.com/katun-dps-home/impresoras-digitales-injekt/impresora-vip-color-uvp-660/",
-    videoUrl: "https://www.youtube.com/embed/QFKxWpR_XJQ",
+    videoUrl: "/videos/vipcolor-vp660.mp4",
+    videoTeaserUrl: "/videos/teaser-vipcolor-vp660.mp4",
     features: [
       "CabeÃ§ote industrial com 70.000 bicos de microinjeÃ§Ã£o",
       "Imprime atÃ© 2.400 etiquetas (4x6\") em apenas 10 minutos",
@@ -81,9 +83,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/02_ArrowJet_Aqua_330R_Hybrid_PRO_M/arrowjet-aqua-330r-hybrid-pro-m-angulo.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/02_ArrowJet_Aqua_330R_Hybrid_PRO_M/arrowjet-aqua-330r-hybrid-pro-m-vista-catalogo.webp"
     ],
-    pdfUrl: "/maquinas/04-katun-dps-impresora-aqua-jet-330-hybrid-pro-m-web_.pdf",
+    pdfUrl: "/maquinas/04-katun-dps-impresora-aqua-jet-330-hybrid-pro-m-web_brasil correccion 1.pdf",
     webUrl: "https://katundps.com/katun-dps-home/impresoras-digitales-injekt/arrowjet-aqua-330r-hybrid-pro-m/",
-    videoUrl: "https://www.youtube.com/embed/D_fF7Vav0O4",
+    videoUrl: "/videos/aquajet-330-hybrid-pro-m.mp4",
+    videoTeaserUrl: "/videos/teaser-aquajet-330-hybrid-pro-m.mp4",
     features: [
       "Processo completo: da bobina virgem ao rÃ³tulo acabado e rebobinado",
       "MÃ³dulo de laminaÃ§Ã£o a frio e despalilhador sincronizado",
@@ -117,9 +120,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/04_Katun_DPS_LT330/katun-dps-lt330-vista-lateral.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/04_Katun_DPS_LT330/katun-dps-lt330-card-frontal.webp"
     ],
-    pdfUrl: "/maquinas/03-katun-dps-impresora-lt330-web-.pdf",
+    pdfUrl: "/maquinas/03-katun-dps-impresora-lt330-web 1 folha.pdf",
     webUrl: "https://katundps.com/katun-dps-home/impresoras-digitales-injekt/impresora-de-etiquetas-lt330-cmyk-blanco/",
-    videoUrl: "https://www.youtube.com/embed/xmQ32C1a-yk",
+    videoUrl: "/videos/katun-lt330.mp4",
+    videoTeaserUrl: "/videos/teaser-katun-lt330.mp4",
     features: [
       "FusÃ£o seca LED de alta definiÃ§Ã£o com excelente ancoragem",
       "Branco de alta opacidade para fundos em materiais transparentes e metÃ¡licos",
@@ -153,9 +157,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/05_Katun_DPS_KLT3/katun-dps-klt3-uv-vista-operativa.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/05_Katun_DPS_KLT3/katun-dps-klt3-uv-card.webp"
     ],
-    pdfUrl: "/maquinas/05-katun-dps-impresora-klt3_web.pdf",
+    pdfUrl: "/maquinas/05-katun-dps-impresora-klt3_web 1 folha.pdf",
     webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/klt3-impresora-de-etiquetas/",
-    videoUrl: "https://www.youtube.com/embed/NMrxJahHZ-A",
+    videoUrl: "/videos/katun-klt3.mp4",
+    videoTeaserUrl: "/videos/teaser-katun-klt3.mp4",
     features: [
       "CabeÃ§otes piezoelÃ©tricos industriais com tecnologia de gota variÃ¡vel",
       "Cura UV LED fria compatÃ­vel com filmes termo-sensÃ­veis",
@@ -188,9 +193,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/03_ArrowJet_Aqua_330R/arrowjet-aqua-330r-frontal.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/03_ArrowJet_Aqua_330R/arrowjet-aqua-330r-perspectiva.webp"
     ],
-    pdfUrl: "/maquinas/01-katun-dps-impresora-aqua-330r-web-2_.pdf",
+    pdfUrl: "/maquinas/ArrowJetAqua 330R 1 páginab A4.pdf",
     webUrl: "https://katundps.com/katun-dps-home/impresoras-digitales-injekt/arrowjet-aqua-330r/",
-    videoUrl: "https://www.youtube.com/embed/6CFHlWSeYQU",
+    videoUrl: "/videos/arrowjet-aqua-330r.mp4",
+    videoTeaserUrl: "/videos/teaser-arrowjet-aqua-330r.mp4",
     features: [
       "CabeÃ§ote Ãºnico CMYK Memjet DuraFlex com vida Ãºtil prolongada",
       "Secagem ultra-rÃ¡pida por Infravermelho PrÃ³ximo (NIR)",
@@ -232,8 +238,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/01_Cortadora_KF30X/cortadora-kf30x-panel-control.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/01_Cortadora_KF30X/cortadora-kf30x-card.webp"
     ],
-    pdfUrl: "/maquinas/cortadora-kf30x-brochure-web.pdf",
+    pdfUrl: "/maquinas/cortadora-kf30x-brochure-web-BRASIL 1 página A4.pdf",
     webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/cortadora-etiquetas-kf30x/",
+    videoUrl: "/videos/kf30x.mp4",
+    videoTeaserUrl: "/videos/teaser-kf30x.mp4",
     features: [
       "Sistema de 1 lÃ¢mina tangencial digital de altÃ­ssima precisÃ£o de corte",
       "Velocidade de trabalho prÃ³xima a 1 m/min para mÃ¡xima definiÃ§Ã£o de bordas e curvas complexas",
@@ -268,8 +276,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/02_Arrow_EzCut_VR_240_X/arrow-ezcut-vr-240x-modulo-corte-dragknife.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/02_Arrow_EzCut_VR_240_X/arrow-ezcut-vr-240x-traccion-bobina.webp"
     ],
-    pdfUrl: "/maquinas/arrow-ezcut-vr-240xbrochure-web_compressed.pdf",
+    pdfUrl: "/maquinas/arrow-ezcut-vr-240xbrochure-web_compressed brasil 1 página.pdf",
     webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/vr-240-x-cortadora-rollo-a-rollo/",
+    videoUrl: "/videos/arrow-ezcut-vr-240x.mp4",
+    videoTeaserUrl: "/videos/teaser-arrow-ezcut-vr-240x.mp4",
     features: [
       "Design de mesa ultracompacto para qualquer ambiente produtivo",
       "LaminaÃ§Ã£o a frio e rebobinamento de desperdÃ­cio em um sÃ³ passo",
@@ -304,8 +314,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/03_Arrow_EzCut_330_RX/arrow-ezcut-330-rx-desbobinador.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/03_Arrow_EzCut_330_RX/arrow-ezcut-330-rx-extraccion-merma.webp"
     ],
-    pdfUrl: "/maquinas/arrow-ezcut-330rx-brochure-web_compressed.pdf",
+    pdfUrl: "/maquinas/arrow-ezcut-330rx-brochure-web_compressed brasil 1página A4.pdf",
     webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/arrow-ezcut-330-rx/",
+    videoUrl: "/videos/arrow-ezcut-330rx.mp4",
+    videoTeaserUrl: "/videos/teaser-arrow-ezcut-330rx.mp4",
     features: [
       "Corte contÃ­nuo a partir de arquivo vetorial digital sem necessidade de facas de corte mecÃ¢nicas",
       "CabeÃ§otes de corte com ajuste pneumÃ¡tico digital de pressÃ£o",
@@ -335,8 +347,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/04_Arrow_EzCut_350R/arrow-ezcut-350r-principal-hd.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/04_Arrow_EzCut_350R/arrow-ezcut-350r-equipo-real.webp"
     ],
-    pdfUrl: "/maquinas/arrow-ezcut-350R-brochure-web-_compressed.pdf",
+    pdfUrl: "/maquinas/arrow-ezcut-350R-brochure-web-_compressed brasil correcion.pdf",
     webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/vr-230-cortadora-rollo-a-rollo-dps/",
+    videoUrl: "/videos/arrow-ezcut-350r.mp4",
+    videoTeaserUrl: "/videos/teaser-arrow-ezcut-350r.mp4",
     features: [
       "Sistema de corte simultÃ¢neo com 4 a 8 cabeÃ§otes de lÃ¢minas de corte",
       "Ajuste automÃ¡tico motorizado da distÃ¢ncia entre todos os cabeÃ§otes",
@@ -373,8 +387,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/05_Aries_35_PL/aries-35-pl-modulo-barniz.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/05_Aries_35_PL/aries-35-pl-panel-ajustes.webp"
     ],
-    pdfUrl: "/maquinas/aries-35plbrochure-web_compressed.pdf",
+    pdfUrl: "/maquinas/aries-35plbrochure-web_compressed brasil correcion 1 folha.pdf",
     webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/aries-finalizadoras-de-etiquetas-semirotativas/",
+    videoUrl: "/videos/aries-35pl.mp4",
+    videoTeaserUrl: "/videos/teaser-aries-35pl.mp4",
     features: [
       "Velocidade de atÃ© 60 m/min em modo semirrotativo sincronizado",
       "Alinhamento Ã³ptico por leitura contÃ­nua de marca de registro",
@@ -409,8 +425,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/06_Taurus_35_PL_Plus_Laser_CO2/taurus-35-pl-extraccion-merma.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/06_Taurus_35_PL_Plus_Laser_CO2/taurus-35-pl-lector-datamatrix.webp"
     ],
-    pdfUrl: "/maquinas/taurus-25-pl-35pl-35pl-plus-brochure-web_compressed.pdf",
+    pdfUrl: "/maquinas/taurus-25-pl-35pl-35pl-plus-brochure-web_compressed 1 página.pdf",
     webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/taurus-cortadoras-laser-para-etiquetas-con-laminado/",
+    videoUrl: "/videos/taurus-pl-series.mp4",
+    videoTeaserUrl: "/videos/teaser-taurus-pl-series.mp4",
     features: [
       "Fonte de laser CO2 selada de alta frequÃªncia com cabeÃ§ote galvanomÃ©trico",
       "Velocidade de corte contÃ­nuo a laser de atÃ© 70 m/min",
@@ -445,8 +463,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/07_Gemini_40/gemini-40-real-hd.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/07_Gemini_40/gemini-40-card.webp"
     ],
-    pdfUrl: "/maquinas/brochue-cortadora-de-etiquetas-gemini-40-.pdf",
+    pdfUrl: "/maquinas/brochue-cortadora-de-etiquetas-gemini-40-BRASIL.pdf",
     webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/dpr-gemini-40-60-corte-yacabado-de-etiquetas-por-pliego/",
+    videoUrl: "/videos/gemini-40.mp4",
+    videoTeaserUrl: "/videos/teaser-gemini-40.mp4",
     features: [
       "Plotter Graphtec de precisÃ£o integrado para corte de folhas adesivas e cartÃ£o",
       "Bandeja de alimentaÃ§Ã£o automÃ¡tica em rampa para atÃ© 150 folhas",
@@ -482,8 +502,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/08_Cortadora_LC_350_PM/cortadora-lc-350-pm-cabezal-doble-herramienta.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/08_Cortadora_LC_350_PM/cortadora-lc-350-pm-card.webp"
     ],
-    pdfUrl: "/maquinas/cortadora-de-etiquetas-lc-350-pm-katun-dps_nuevo-web.pdf",
+    pdfUrl: "/maquinas/cortadora-de-etiquetas-lc-350-pm 1 página.pdf",
     webUrl: "https://katundps.com/katun-dps-home/impresoras-digitales-injekt/lc-350-pm-cortadora-de-etiquetas-por-pliego/",
+    videoUrl: "/videos/lc-350-pm.mp4",
+    videoTeaserUrl: "/videos/teaser-lc-350-pm.mp4",
     features: [
       "Sistema de dupla ferramenta: 1 lÃ¢mina para corte contorno e 1 lÃ¢mina para vinco de embalagens",
       "AlimentaÃ§Ã£o automÃ¡tica de folhas com rolos de traÃ§Ã£o de longa durabilidade",
@@ -524,8 +546,10 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/03_Especiales_y_Control_Calidad/01_Contador_Automatico_de_Rotulos/contador-rotulos-estacion-bobinado.webp",
       "/imagenes/CATALOGO_IMAGENES_WEB/03_Especiales_y_Control_Calidad/01_Contador_Automatico_de_Rotulos/contador-rotulos-card.webp"
     ],
-    pdfUrl: "/maquinas/contador-de-automatico-de-etiquetas-web_red.pdf",
+    pdfUrl: "/maquinas/contador-de-automatico-de-etiquetas-web_1 página.pdf",
     webUrl: "https://katundps.com/katun-dps-home/impresoras-digitales-injekt/contador-de-automatico-de-etiquetas/",
+    videoUrl: "/videos/contador-automatico.mp4",
+    videoTeaserUrl: "/videos/teaser-contador-automatico.mp4",
     features: [
       "DetecÃ§Ã£o ultrassÃ´nica de lacuna ideal para materiais transparentes sobre liner transparente",
       "Contagem dupla por nÃºmero de etiquetas ou metragem linear percorrida",
