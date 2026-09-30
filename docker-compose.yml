@@ -1,0 +1,22 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # MUY IMPORTANTE: Nombre único acorde al Caddyfile (br.katundps.com)
+    container_name: dps_br_web
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+    networks:
+      - shared_kws_net
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  shared_kws_net:
+    external: true
+    name: kws-mx-docker_kws_network # Se conecta a la red creada por el proyecto KWS
