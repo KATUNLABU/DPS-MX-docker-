@@ -97,28 +97,39 @@ export const BLOG_CATEGORIES = [
 export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     id: 'post_impresion_digital_vs_flexo',
-    slug: 'impresion-digital-vs-flexografica-cual-elegir-para-etiquetas',
-    title: 'Impresión Digital vs Flexográfica: ¿Cuál Elegir para Etiquetas?',
-    summary: 'Dentro de todo proceso productivo, el etiquetado es una etapa crucial para la calidad y percepción del cliente. Exploramos la comparación técnica y estratégica entre la impresión digital y la flexográfica.',
+    slug: 'impressao-digital-vs-flexografica-qual-escolher-para-rotulos',
+    title: 'Impressão Digital vs Flexográfica: Qual Escolher para Rótulos?',
+    summary: 'Dentro de todo processo produtivo, a rotulagem é uma etapa crucial para a qualidade e percepção do cliente. Exploramos a comparação técnica e estratégica entre a impressão digital e a flexográfica.',
     featured_image: 'https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=1200&q=80',
-    category: 'Tecnología',
-    tags: ['Impresión Digital', 'Flexografía', 'Etiquetas Adhesivas', 'Normativas', 'Guía Técnica'],
+    category: 'Tecnologia',
+    tags: ['Impressão Digital', 'Flexografia', 'Rótulos Adesivos', 'Normativas', 'Guia Técnico'],
     author_name: 'Aleydis Reyes',
     author_avatar: 'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=200&q=80',
     status: 'published',
     reading_time: 5,
     views_count: 0,
-    seo_title: 'Impresión Digital vs Flexográfica: ¿Cuál Elegir para Etiquetas? | Katun DPS',
-    seo_description: 'Análisis comparativo entre impresión digital y flexografía en volumen, costos iniciales, tiempos de configuración, personalización y sustentabilidad.',
+    seo_title: 'Impressão Digital vs Flexográfica: Qual Escolher para Rótulos? | Katun DPS',
+    seo_description: 'Análise comparativa entre impressão digital e flexografia em volume, custos iniciais, tempos de configuração, personalização e sustentabilidade.',
     published_at: new Date().toISOString(),
     canvas_blocks: [
+      {
+        id: 'blk_ai_translation',
+        type: 'callout',
+        content: {
+          title: 'Tradução Assistida por IA',
+          text: 'Nota: Este artigo foi traduzido para o português com o auxílio de Inteligência Artificial para facilitar a leitura dos nossos clientes no Brasil.',
+          icon: 'translate',
+          variant: 'primary'
+        },
+        styles: { bgColor: '#f0f9ff', borderColor: '#00aeef' }
+      },
       {
         id: 'blk_intro_header',
         type: 'header',
         content: {
-          title: 'El etiquetado como herramienta estratégica y factor de calidad',
-          subtitle: 'Análisis comparativo entre impresión digital e impresión flexográfica para la industria de etiquetas',
-          badge: 'ARTÍCULO TÉCNICO',
+          title: 'A rotulagem como ferramenta estratégica e fator de qualidade',
+          subtitle: 'Análise comparativa entre impressão digital e impressão flexográfica para a indústria de rótulos',
+          badge: 'ARTIGO TÉCNICO',
           align: 'left'
         },
         styles: { padding: 'medium' }
@@ -127,10 +138,10 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
         id: 'blk_txt_intro',
         type: 'text',
         content: {
-          html: `<p class="text-base sm:text-lg leading-relaxed text-slate-700">Dentro de todo proceso productivo, existe una etapa que tiende a destacar debido a la íntima relación que tiene con la percepción del cliente: <strong>el etiquetado</strong>. Esta fase no sólo es crucial para el atractivo visual del producto, sino también dentro del marco de calidad.</p>
-          <p class="mt-4 text-base sm:text-lg leading-relaxed text-slate-700">El etiquetado de un producto, de acuerdo a la industria a la que pertenece, debe cumplir con una serie de normativas que permitan garantizar su carácter; estas regulaciones aseguran (dentro de otros aspectos) que el producto no se vea afectado por ciertas condiciones físicas o ambientales, por ejemplo: altas o bajas temperaturas, exposición a líquidos o entornos desafiantes.</p>
-          <p class="mt-4 text-base sm:text-lg leading-relaxed text-slate-700">Actualmente, el etiquetado no es sólo un requisito funcional, sino una <strong>herramienta estratégica que permite diferenciarse en mercados cada vez más competitivos</strong>. No obstante, en comparación con años anteriores, elegir la metodología idónea para crear etiquetas ya no es una decisión sencilla. En el pasado, las alternativas eran escasas y las soluciones evidentes, pero en un mundo que atraviesa cambios constantes y en donde la tecnología permite innovaciones aceleradas, la lista de opciones es cada vez más amplia, haciendo que elecciones entre técnicas de impresión sean cada vez más complejas.</p>
-          <p class="mt-4 text-base sm:text-lg leading-relaxed text-slate-700">En este artículo exploraremos de forma general dos metodologías de impresión para etiquetas: <strong>impresión digital e impresión flexográfica</strong>. Principalmente abordaremos algunas características representativas de cada una, así como aspectos comparativos que considerar al momento de tomar una decisión.</p>`
+          html: `<p class="text-base sm:text-lg leading-relaxed text-slate-700">Dentro de todo processo produtivo, existe uma etapa que tende a se destacar devido à sua íntima relação com a percepção do cliente: <strong>a rotulagem</strong>. Esta fase não é apenas crucial para o apelo visual do produto, mas também no âmbito da qualidade.</p>
+          <p class="mt-4 text-base sm:text-lg leading-relaxed text-slate-700">A rotulagem de um produto, de acordo com a indústria a que pertence, deve cumprir uma série de normativas que permitam garantir o seu caráter; estas regulações asseguram (entre outros aspectos) que o produto não seja afetado por certas condições físicas ou ambientais, por exemplo: altas ou baixas temperaturas, exposição a líquidos ou ambientes desafiadores.</p>
+          <p class="mt-4 text-base sm:text-lg leading-relaxed text-slate-700">Atualmente, a rotulagem não é apenas um requisito funcional, mas uma <strong>ferramenta estratégica que permite diferenciar-se em mercados cada vez mais competitivos</strong>. No entanto, em comparação com anos anteriores, escolher a metodologia ideal para criar rótulos já não é uma decisão simples. No passado, as alternativas eram escassas e as soluções evidentes, mas num mundo que atravessa mudanças constantes e onde a tecnologia permite inovações aceleradas, a lista de opções é cada vez mais ampla, tornando as escolhas entre técnicas de impressão cada vez mais complexas.</p>
+          <p class="mt-4 text-base sm:text-lg leading-relaxed text-slate-700">Neste artigo exploraremos de forma geral duas metodologias de impressão para rótulos: <strong>impressão digital e impressão flexográfica</strong>. Principalmente abordaremos algumas características representativas de cada uma, bem como aspectos comparativos a considerar na hora de tomar uma decisão.</p>`
         },
         styles: { padding: 'small' }
       },
@@ -138,16 +149,16 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
         id: 'blk_def_digital',
         type: 'image_text',
         content: {
-          title: '¿Qué es la Impresión Digital?',
-          description: 'Es un método de impresión que permite emplear archivos digitales (como PDF o aquellos cuyo formato correspondan a archivos de diseño) para transferir imágenes o textos directamente al sustrato empleado.',
+          title: 'O que é a Impressão Digital?',
+          description: 'É um método de impressão que permite usar arquivos digitais (como PDF ou arquivos de design) para transferir imagens ou textos diretamente para o substrato escolhido.',
           image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
-          imageAlt: 'Impresión digital de etiquetas',
+          imageAlt: 'Impressão digital de rótulos',
           imagePosition: 'right',
           bullets: [
-            'No requiere placas ni moldes para trabajar',
-            'Permite eludir las configuraciones mecánicas complejas asociadas',
-            'Ideal para tiradas cortas y medianas bajo demanda',
-            'Alta flexibilidad para cambios de diseño inmediatos'
+            'Não requer chapas nem moldes para trabalhar',
+            'Permite evitar as configurações mecânicas complexas associadas',
+            'Ideal para tiragens curtas e médias sob demanda',
+            'Alta flexibilidade para mudanças de design imediatas'
           ]
         },
         styles: { bgColor: '#f8fafc', padding: 'medium' }
@@ -156,16 +167,16 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
         id: 'blk_def_flexo',
         type: 'image_text',
         content: {
-          title: '¿Qué es la Impresión Flexográfica?',
-          description: 'La flexografía se entiende como una metodología de impresión rotativa y tradicional que, a diferencia de la impresión digital, emplea placas o moldes flexibles (normalmente hechos de fotopolímero o caucho) que contienen la imagen requerida construida mediante relieve.',
+          title: 'O que é a Impressão Flexográfica?',
+          description: 'A flexografia entende-se como uma metodologia de impressão rotativa e tradicional que, diferentemente da impressão digital, emprega chapas ou moldes flexíveis (normalmente feitos de fotopolímero ou borracha) que contêm a imagem exigida construída mediante relevo.',
           image: 'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=800&q=80',
           imageAlt: 'Prensa flexográfica rotativa',
           imagePosition: 'left',
           bullets: [
-            'Mediante un rodillo anilox se transfiere tinta líquida al relieve de la placa',
-            'La placa con tinta gira y presiona contra el material elegido creando el diseño',
-            'Si el diseño tiene varios colores, se usan varias placas (una por cada color)',
-            'Especialmente ventajosa para tiradas largas y masivas'
+            'Através de um cilindro anilox transfere-se tinta líquida para o relevo da chapa',
+            'A chapa com tinta gira e pressiona contra o material escolhido criando o design',
+            'Se o design tem várias cores, usam-se várias chapas (uma para cada cor)',
+            'Especialmente vantajosa para tiragens longas e massivas'
           ]
         },
         styles: { bgColor: '#ffffff', padding: 'medium' }
@@ -177,86 +188,86 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
           html: `<div class="space-y-4 my-8">
             <h3 class="text-xl sm:text-2xl font-bold text-slate-900 font-sans flex items-center gap-2">
               <span class="material-symbols-outlined text-[#00aeef]">compare_arrows</span>
-              Comparación entre Metodologías de Impresión
+              Comparação entre Metodologias de Impressão
             </h3>
             <div class="overflow-x-auto border border-slate-200 shadow-sm rounded-lg">
               <table class="w-full text-left text-xs sm:text-sm font-sans border-collapse">
                 <thead class="bg-slate-900 text-white font-mono uppercase text-[11px]">
                   <tr>
                     <th class="p-3.5 border-b border-slate-800">Aspecto</th>
-                    <th class="p-3.5 border-b border-slate-800 bg-[#00aeef]/20 text-[#00aeef]">Impresión Digital</th>
-                    <th class="p-3.5 border-b border-slate-800">Flexografía</th>
+                    <th class="p-3.5 border-b border-slate-800 bg-[#00aeef]/20 text-[#00aeef]">Impressão Digital</th>
+                    <th class="p-3.5 border-b border-slate-800">Flexografia</th>
                   </tr>
                 </thead>
                 <tbody class="divide-y divide-slate-200 text-slate-700 bg-white">
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Volumen</td>
-                    <td class="p-3 bg-[#00aeef]/5 font-medium text-sky-800">Ideal para tiradas cortas y medianas.</td>
-                    <td class="p-3">Ideal para tiradas largas y masivas.</td>
+                    <td class="p-3 font-semibold text-slate-900">Volume</td>
+                    <td class="p-3 bg-[#00aeef]/5 font-medium text-sky-800">Ideal para tiragens curtas e médias.</td>
+                    <td class="p-3">Ideal para tiragens longas e massivas.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Costos Iniciales</td>
-                    <td class="p-3 bg-[#00aeef]/5"><strong>Bajos</strong>. No requieren de placas ni configuración compleja.</td>
-                    <td class="p-3"><strong>Altos</strong>. Existe la necesidad de crear placas y configurar los equipos.</td>
+                    <td class="p-3 font-semibold text-slate-900">Custos Iniciais</td>
+                    <td class="p-3 bg-[#00aeef]/5"><strong>Baixos</strong>. Não exigem chapas nem configuração complexa.</td>
+                    <td class="p-3"><strong>Altos</strong>. Há a necessidade de criar chapas e configurar os equipamentos.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Flexibilidad</td>
-                    <td class="p-3 bg-[#00aeef]/5"><strong>Alta</strong>. Pueden hacerse cambios de diseño rápidos y sin costos extra.</td>
-                    <td class="p-3"><strong>Baja</strong>. Los cambios requieren nuevas placas.</td>
+                    <td class="p-3 font-semibold text-slate-900">Flexibilidade</td>
+                    <td class="p-3 bg-[#00aeef]/5"><strong>Alta</strong>. Podem-se fazer mudanças de design rápidas e sem custos extras.</td>
+                    <td class="p-3"><strong>Baixa</strong>. Mudanças requerem novas chapas.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Calidad de impresión</td>
-                    <td class="p-3 bg-[#00aeef]/5"><strong>Excelente</strong>. Alta resolución y precisión de color. Ideal para degradados.</td>
-                    <td class="p-3"><strong>Buena</strong>. Menos detalle que la digital.</td>
+                    <td class="p-3 font-semibold text-slate-900">Qualidade de impressão</td>
+                    <td class="p-3 bg-[#00aeef]/5"><strong>Excelente</strong>. Alta resolução e precisão de cor. Ideal para degradês.</td>
+                    <td class="p-3"><strong>Boa</strong>. Menos detalhes que a digital.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Velocidad</td>
-                    <td class="p-3 bg-[#00aeef]/5">Buena.</td>
-                    <td class="p-3">Muy rápida en grandes volúmenes.</td>
+                    <td class="p-3 font-semibold text-slate-900">Velocidade</td>
+                    <td class="p-3 bg-[#00aeef]/5">Boa.</td>
+                    <td class="p-3">Muito rápida em grandes volumes.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Personalización</td>
-                    <td class="p-3 bg-[#00aeef]/5"><strong>Perfecta</strong> para personalización y variantes de diseño.</td>
-                    <td class="p-3">La personalización es complicada y puede incurrir en costos adicionales.</td>
+                    <td class="p-3 font-semibold text-slate-900">Personalização</td>
+                    <td class="p-3 bg-[#00aeef]/5"><strong>Perfeita</strong> para personalização e variantes de design.</td>
+                    <td class="p-3">A personalização é complicada e pode gerar custos adicionais.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Sustratos</td>
-                    <td class="p-3 bg-[#00aeef]/5">Limitada en ciertos materiales, pero en avance constante.</td>
-                    <td class="p-3">Amplia compatibilidad.</td>
+                    <td class="p-3 font-semibold text-slate-900">Substratos</td>
+                    <td class="p-3 bg-[#00aeef]/5">Limitada em certos materiais, mas em constante avanço.</td>
+                    <td class="p-3">Ampla compatibilidade.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Tiempo de configuración</td>
+                    <td class="p-3 font-semibold text-slate-900">Tempo de configuração</td>
                     <td class="p-3 bg-[#00aeef]/5 text-emerald-700 font-bold">Rápido</td>
                     <td class="p-3 text-amber-700 font-bold">Lento</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
                     <td class="p-3 font-semibold text-slate-900">Tintas</td>
-                    <td class="p-3 bg-[#00aeef]/5">Tintas o tóner de secado rápido.</td>
-                    <td class="p-3">Tintas líquidas de secado rápido.</td>
+                    <td class="p-3 bg-[#00aeef]/5">Tintas ou toner de secagem rápida.</td>
+                    <td class="p-3">Tintas líquidas de secagem rápida.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Sustentabilidad</td>
-                    <td class="p-3 bg-[#00aeef]/5"><strong>Menor desperdicio</strong> de materiales. Pueden usarse tintas ecológicas.</td>
-                    <td class="p-3">Mayor desperdicio durante la configuración. Tintas a base de agua disponibles, pero no siempre utilizadas.</td>
+                    <td class="p-3 font-semibold text-slate-900">Sustentabilidade</td>
+                    <td class="p-3 bg-[#00aeef]/5"><strong>Menor desperdício</strong> de materiais. Podem-se usar tintas ecológicas.</td>
+                    <td class="p-3">Maior desperdício durante a configuração. Tintas à base de água disponíveis, mas nem sempre utilizadas.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Tiempos de entrega</td>
-                    <td class="p-3 bg-[#00aeef]/5"><strong>Rápidas</strong>. Ideales para trabajos urgentes.</td>
-                    <td class="p-3">Esperas un poco más largas a causa de la configuración inicial.</td>
+                    <td class="p-3 font-semibold text-slate-900">Prazos de entrega</td>
+                    <td class="p-3 bg-[#00aeef]/5"><strong>Rápidos</strong>. Ideais para trabalhos urgentes.</td>
+                    <td class="p-3">Espera-se um pouco mais por causa da configuração inicial.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Complejidad del diseño</td>
-                    <td class="p-3 bg-[#00aeef]/5">Maneja diseños complejos y detallados con facilidad.</td>
-                    <td class="p-3">Limitada en diseños muy detallados o con degradados.</td>
+                    <td class="p-3 font-semibold text-slate-900">Complexidade do design</td>
+                    <td class="p-3 bg-[#00aeef]/5">Lida com designs complexos e detalhados com facilidade.</td>
+                    <td class="p-3">Limitada em designs muito detalhados ou com degradês.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Mantenimiento de equipos</td>
-                    <td class="p-3 bg-[#00aeef]/5">Se requiere menor mantenimiento.</td>
-                    <td class="p-3">Mantenimiento más frecuente y costoso.</td>
+                    <td class="p-3 font-semibold text-slate-900">Manutenção de equipamentos</td>
+                    <td class="p-3 bg-[#00aeef]/5">Exige menor manutenção.</td>
+                    <td class="p-3">Manutenção mais frequente e cara.</td>
                   </tr>
                   <tr class="hover:bg-slate-50/80">
-                    <td class="p-3 font-semibold text-slate-900">Espacio requerido</td>
-                    <td class="p-3 bg-[#00aeef]/5">Equipos más compactos.</td>
+                    <td class="p-3 font-semibold text-slate-900">Espaço exigido</td>
+                    <td class="p-3 bg-[#00aeef]/5">Equipamentos mais compactos.</td>
                     <td class="p-3">Máquinas grandes.</td>
                   </tr>
                 </tbody>
@@ -270,8 +281,8 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
         id: 'blk_callout_conclusion',
         type: 'callout',
         content: {
-          title: 'Conclusión',
-          text: 'Cada metodología de impresión ya sea digital o flexográfica, tiene sus propias ventajas y desventajas. Es importante el poder visualizarlas como técnicas complementarias y no considerarlas rivales. La elección entre una y otra dependerá de las necesidades específicas de cada industria o inclusive de cada proyecto. Integrar ambas estrategias, podría ser el combo ideal para maximizar la eficiencia y adaptarse a un mercado en constante evolución.',
+          title: 'Conclusão',
+          text: 'Cada metodologia de impressão, seja digital ou flexográfica, tem as suas próprias vantagens e desvantagens. É importante poder visualizá-las como técnicas complementares e não considerá-las rivais. A escolha entre uma e outra dependerá das necessidades específicas de cada indústria ou inclusive de cada projeto. Integrar ambas as estratégias pode ser a combinação ideal para maximizar a eficiência e adaptar-se a um mercado em constante evolução.',
           icon: 'lightbulb',
           variant: 'primary'
         },
@@ -282,12 +293,12 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
         type: 'text',
         content: {
           html: `<div class="p-6 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-600 space-y-3">
-            <h4 class="font-bold text-slate-900 uppercase text-[11px] font-mono">Fuentes Consultadas</h4>
+            <h4 class="font-bold text-slate-900 uppercase text-[11px] font-mono">Fontes Consultadas</h4>
             <ul class="list-disc pl-5 space-y-1.5 font-mono">
-              <li><a href="https://www.esagraf.com/caracteristicas-impresion-flexografica/" target="_blank" rel="noopener" class="text-[#00aeef] hover:underline">«Características de la Impresión Flexográfica.» ESAGRAF.</a></li>
-              <li><a href="https://www.proprintweb.com/blog/la-impresion-flexografica" target="_blank" rel="noopener" class="text-[#00aeef] hover:underline">«La Impresión Flexográfica: Todo lo que Necesitas Saber.» ProPrintWeb.</a></li>
-              <li><a href="https://mammothpackaging.com/flexo-vs-digital-whats-the-difference/" target="_blank" rel="noopener" class="text-[#00aeef] hover:underline">«Flexo vs. Digital: ¿Cuál es la Diferencia?» Mammoth Packaging.</a></li>
-              <li><a href="https://www.ketegroup.com/es/impresion-digital-vs-flexografica/" target="_blank" rel="noopener" class="text-[#00aeef] hover:underline">«Impresión Digital vs. Flexográfica: ¿Cuál Elegir?» KETE Group.</a></li>
+              <li><a href="https://www.esagraf.com/caracteristicas-impresion-flexografica/" target="_blank" rel="noopener" class="text-[#00aeef] hover:underline">«Características da Impressão Flexográfica.» ESAGRAF.</a></li>
+              <li><a href="https://www.proprintweb.com/blog/la-impresion-flexografica" target="_blank" rel="noopener" class="text-[#00aeef] hover:underline">«A Impressão Flexográfica: Tudo o que Você Precisa Saber.» ProPrintWeb.</a></li>
+              <li><a href="https://mammothpackaging.com/flexo-vs-digital-whats-the-difference/" target="_blank" rel="noopener" class="text-[#00aeef] hover:underline">«Flexo vs. Digital: Qual é a Diferença?» Mammoth Packaging.</a></li>
+              <li><a href="https://www.ketegroup.com/es/impresion-digital-vs-flexografica/" target="_blank" rel="noopener" class="text-[#00aeef] hover:underline">«Impressão Digital vs. Flexográfica: Qual Escolher?» KETE Group.</a></li>
             </ul>
           </div>`
         },
