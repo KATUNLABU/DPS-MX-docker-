@@ -310,9 +310,9 @@ const relatedMachines = MACHINES.filter(m => m.id !== machine.id).slice(0, 3);
                 />
                 {rel.videoUrl && (
                   <div class="absolute inset-0 w-full h-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
-                    <img src={`/videos/frames/${rel.videoUrl.split('/').pop().replace('.mp4', '')}_1.jpg`} class="absolute inset-0 w-full h-full object-cover slide-1" alt="Preview 1" />
-                    <img src={`/videos/frames/${rel.videoUrl.split('/').pop().replace('.mp4', '')}_2.jpg`} class="absolute inset-0 w-full h-full object-cover slide-2 opacity-0" alt="Preview 2" />
-                    <img src={`/videos/frames/${rel.videoUrl.split('/').pop().replace('.mp4', '')}_3.jpg`} class="absolute inset-0 w-full h-full object-cover slide-3 opacity-0" alt="Preview 3" />
+                    <img src={`/videos/frames/${rel.videoUrl.split('/').pop().replace('.mp4', '')}_1.webp`} class="absolute inset-0 w-full h-full object-cover slide-1" alt="Preview 1" />
+                    <img src={`/videos/frames/${rel.videoUrl.split('/').pop().replace('.mp4', '')}_2.webp`} class="absolute inset-0 w-full h-full object-cover slide-2 opacity-0" alt="Preview 2" />
+                    <img src={`/videos/frames/${rel.videoUrl.split('/').pop().replace('.mp4', '')}_3.webp`} class="absolute inset-0 w-full h-full object-cover slide-3 opacity-0" alt="Preview 3" />
                   </div>
                 )}
               </div>
