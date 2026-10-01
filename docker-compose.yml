@@ -8,6 +8,7 @@ services:
     restart: unless-stopped
     environment:
       - NODE_ENV=production
+      - DATABASE_URL=postgresql://katunadmin:katun_secret_123@db:5432/katundps
     networks:
       - shared_kws_net
     logging:
@@ -15,6 +16,24 @@ services:
       options:
         max-size: "10m"
         max-file: "3"
+
+  db:
+    image: postgres:15-alpine
+    container_name: dps_br_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: katunadmin
+      POSTGRES_PASSWORD: katun_secret_123
+      POSTGRES_DB: katundps
+    ports:
+      - "5432:5432" # Expone el puerto localmente para que puedas usar DBeaver o pgAdmin
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - shared_kws_net
+
+volumes:
+  pgdata:
 
 networks:
   shared_kws_net:

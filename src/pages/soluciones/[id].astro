@@ -5,6 +5,8 @@ import Footer from '../../components/Footer.astro';
 import ContactEngineering from '../../components/ContactEngineering.astro';
 import { MACHINES, type Machine } from '../../data/machines';
 
+export const prerender = true;
+
 export async function getStaticPaths() {
   return MACHINES.map((machine) => ({
     params: { id: machine.id },

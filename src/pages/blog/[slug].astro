@@ -4,6 +4,8 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { getPublishedBlogPosts, getBlogPostBySlug, INITIAL_BLOG_POSTS, type BlogPost, type BlogBlock } from '../../lib/blog';
 
+export const prerender = true;
+
 export async function getStaticPaths() {
   const posts = await getPublishedBlogPosts();
   const list = posts.length > 0 ? posts : INITIAL_BLOG_POSTS;
