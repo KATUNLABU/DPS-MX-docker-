@@ -277,10 +277,7 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/02_Arrow_EzCut_VR_240_X/arrow-ezcut-vr-240x-traccion-bobina.webp"
     ],
     pdfUrl: "/maquinas/arrow-ezcut-vr-240xbrochure-web_compressed brasil 1 página.pdf",
-    webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/vr-240-x-cortadora-rollo-a-rollo/",
-    videoUrl: "/videos/arrow-ezcut-vr-240x.mp4",
-    videoTeaserUrl: "/videos/teaser-arrow-ezcut-vr-240x.mp4",
-    features: [
+    webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/vr-240-x-cortadora-rollo-a-rollo/",    features: [
       "Design de mesa ultracompacto para qualquer ambiente produtivo",
       "Laminação a frio e rebobinamento de desperdício em um só passo",
       "Importação direta de arquivos vetoriais DXF / PLT",
@@ -315,10 +312,7 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/03_Arrow_EzCut_330_RX/arrow-ezcut-330-rx-extraccion-merma.webp"
     ],
     pdfUrl: "/maquinas/arrow-ezcut-330rx-brochure-web_compressed brasil 1página A4.pdf",
-    webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/arrow-ezcut-330-rx/",
-    videoUrl: "/videos/arrow-ezcut-330rx.mp4",
-    videoTeaserUrl: "/videos/teaser-arrow-ezcut-330rx.mp4",
-    features: [
+    webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/arrow-ezcut-330-rx/",    features: [
       "Corte contínuo a partir de arquivo vetorial digital sem necessidade de facas de corte mecânicas",
       "Cabeçotes de corte com ajuste pneumático digital de pressão",
       "Laminação a frio de proteção e transparência integrada",
@@ -348,10 +342,7 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/04_Arrow_EzCut_350R/arrow-ezcut-350r-equipo-real.webp"
     ],
     pdfUrl: "/maquinas/arrow-ezcut-350R-brochure-web-_compressed brasil correcion.pdf",
-    webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/vr-230-cortadora-rollo-a-rollo-dps/",
-    videoUrl: "/videos/arrow-ezcut-350r.mp4",
-    videoTeaserUrl: "/videos/teaser-arrow-ezcut-350r.mp4",
-    features: [
+    webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/vr-230-cortadora-rollo-a-rollo-dps/",    features: [
       "Sistema de corte simultâneo com 4 a 8 cabeçotes de lâminas de corte",
       "Ajuste automático motorizado da distância entre todos os cabeçotes",
       "Leitor óptico de alinhamento com câmera CCD de alta velocidade",
@@ -464,10 +455,7 @@ export const MACHINES: Machine[] = [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/07_Gemini_40/gemini-40-card.webp"
     ],
     pdfUrl: "/maquinas/brochue-cortadora-de-etiquetas-gemini-40-BRASIL.pdf",
-    webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/dpr-gemini-40-60-corte-yacabado-de-etiquetas-por-pliego/",
-    videoUrl: "/videos/gemini-40.mp4",
-    videoTeaserUrl: "/videos/teaser-gemini-40.mp4",
-    features: [
+    webUrl: "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/dpr-gemini-40-60-corte-yacabado-de-etiquetas-por-pliego/",    features: [
       "Plotter Graphtec de precisão integrado para corte de folhas adesivas e cartão",
       "Bandeja de alimentação automática em rampa para até 150 folhas",
       "Câmera CCD integrada para leitura automática de marcas de registro em segundos",

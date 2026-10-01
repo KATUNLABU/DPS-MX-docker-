@@ -317,16 +317,12 @@ const relatedMachines = MACHINES.filter(m => m.id !== machine.id).slice(0, 3);
                   alt={rel.name} 
                   class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" 
                 />
-                {rel.videoTeaserUrl && (
-                  <video 
-                    src={rel.videoTeaserUrl}
-                    class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
-                    muted
-                    loop
-                    playsinline
-                    onmouseover="this.play()"
-                    onmouseout="this.pause(); this.currentTime = 0;"
-                  ></video>
+                {rel.videoUrl && (
+                  <div class="absolute inset-0 w-full h-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
+                    <img src={`/videos/frames/${rel.videoUrl.split('/').pop().replace('.mp4', '')}_1.jpg`} class="absolute inset-0 w-full h-full object-cover slide-1" alt="Preview 1" />
+                    <img src={`/videos/frames/${rel.videoUrl.split('/').pop().replace('.mp4', '')}_2.jpg`} class="absolute inset-0 w-full h-full object-cover slide-2 opacity-0" alt="Preview 2" />
+                    <img src={`/videos/frames/${rel.videoUrl.split('/').pop().replace('.mp4', '')}_3.jpg`} class="absolute inset-0 w-full h-full object-cover slide-3 opacity-0" alt="Preview 3" />
+                  </div>
                 )}
               </div>
               <span class="text-[10px] font-['Space_Grotesk',monospace] font-bold text-[#00aeef] uppercase block">
@@ -377,3 +373,13 @@ const relatedMachines = MACHINES.filter(m => m.id !== machine.id).slice(0, 3);
     });
   </script>
 </Layout>
+
+<style>
+  .slide-1, .slide-2, .slide-3 { opacity: 0; }
+  .group:hover .slide-1 { animation: fadeSlide1 1.5s infinite; }
+  .group:hover .slide-2 { animation: fadeSlide2 1.5s infinite; }
+  .group:hover .slide-3 { animation: fadeSlide3 1.5s infinite; }
+  @keyframes fadeSlide1 { 0%, 33.3% { opacity: 1; } 33.4%, 100% { opacity: 0; } }
+  @keyframes fadeSlide2 { 0%, 33.3% { opacity: 0; } 33.4%, 66.6% { opacity: 1; } 66.7%, 100% { opacity: 0; } }
+  @keyframes fadeSlide3 { 0%, 66.6% { opacity: 0; } 66.7%, 100% { opacity: 1; } }
+</style>
