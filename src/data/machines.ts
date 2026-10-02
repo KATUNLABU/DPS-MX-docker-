@@ -32,9 +32,9 @@ export const MACHINES: Machine[] = [
   {
     id: "vipcolor-vp660",
     name: "VIP Color VP660",
-    subtitle: "Impressora digital de rótulos por injeção direta de tinta, acabamento brilhante e resistente Ã  água",
+    subtitle: "Impressora digital de rótulos por injeção direta de tinta, acabamento brilhante e resistente à água",
     category: "impresoras",
-    technology: "Memjet VersapassÂ®",
+    technology: "Memjet Versapass®",
     speed: "Até 18 m/min (305 mm/s)",
     resolution: "1600 x 1600 dpi",
     maxWidth: "20 cm (8\")",
@@ -56,7 +56,7 @@ export const MACHINES: Machine[] = [
       "Imprime até 2.400 etiquetas (4x6\") em apenas 10 minutos",
       "Cartuchos individuais CMYK de alta capacidade (250 ml)",
       "Design de mesa compacto para laboratório ou linha de envase",
-      "Zero tempo de preparação comparado Ã  flexografia tradicional"
+      "Zero tempo de preparação comparado à flexografia tradicional"
     ],
     specs: [
       { label: "TECNOLOGIA", value: "Memjet Versapass Single Pass" },
@@ -71,12 +71,12 @@ export const MACHINES: Machine[] = [
     name: "ArrowJet Aqua 330R - Hybrid PRO M",
     subtitle: "Prensa digital híbrida para rótulos de alta resolução e embalagens flexíveis com primer e verniz",
     category: "impresoras",
-    technology: "Memjet DuraFlexÂ® Híbrida",
+    technology: "Memjet DuraFlex® Híbrida",
     speed: "Até 21 m/min",
     resolution: "1600 x 1600 dpi",
     maxWidth: "32,4 cm (12.75\")",
     description: "O sistema 'tudo-em-um' definitivo para conversão de rótulos. Imprime digitalmente em altíssima definição, aplica laminação a frio, corta em contorno e remove a matriz de refile em uma única passagem contínua.",
-    badge: "HÃBRIDA PRO",
+    badge: "HÍBRIDA PRO",
     image: "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/02_ArrowJet_Aqua_330R_Hybrid_PRO_M/arrowjet-aqua-330r-hybrid-pro-m-principal.webp",
     gallery: [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/02_ArrowJet_Aqua_330R_Hybrid_PRO_M/arrowjet-aqua-330r-hybrid-pro-m-principal.webp",
@@ -95,8 +95,8 @@ export const MACHINES: Machine[] = [
     ],
     specs: [
       { label: "IMPRESSÃO", value: "Digital CMYK Memjet DuraFlex" },
-      { label: "LAMINAÃ‡ÃƒO", value: "Laminador a frio automático integrado" },
-      { label: "LARGURA MÃXIMA", value: "32,4 cm (12.75\")" },
+      { label: "LAMINAÇÃO", value: "Laminador a frio automático integrado" },
+      { label: "LARGURA MÁXIMA", value: "32,4 cm (12.75\")" },
       { label: "VELOCIDADE", value: "Até 21 m/min" }
     ],
     industries: ["Vinhos e Destilados", "Farmacêutica", "Químicos GHS", "Rótulos Premium"]
@@ -110,7 +110,7 @@ export const MACHINES: Machine[] = [
     speed: "9,14 m/min",
     resolution: "1200 x 1200 dpi",
     maxWidth: "32 cm (12.6\")",
-    description: "Solução versátil e econÃ´mica com tecnologia toner seco LED HD para impressão CMYK + Branco sobre materiais transparentes, metalizados, papéis texturizados e filmes sintéticos sem necessidade de pré-tratamento (primer).",
+    description: "Solução versátil e econômica com tecnologia toner seco LED HD para impressão CMYK + Branco sobre materiais transparentes, metalizados, papéis texturizados e filmes sintéticos sem necessidade de pré-tratamento (primer).",
     badge: "CMYK + BRANCO",
     image: "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/04_Katun_DPS_LT330/katun-dps-lt330-principal.webp",
     gallery: [
@@ -131,7 +131,7 @@ export const MACHINES: Machine[] = [
       "Registro micrométrico em rótulos multicoloridos"
     ],
     specs: [
-      { label: "CONFIGURAÃ‡ÃƒO", value: "CMYK + Branco de alta opacidade" },
+      { label: "CONFIGURAÇÃO", value: "CMYK + Branco de alta opacidade" },
       { label: "RESOLUÇÃO", value: "1200 x 1200 dpi" },
       { label: "LARGURA DA BANDA", value: "330 mm (13\")" },
       { label: "VELOCIDADE", value: "9,14 m/min" }
@@ -143,12 +143,12 @@ export const MACHINES: Machine[] = [
     name: "Katun DPS KLT3",
     subtitle: "Impressora industrial de rótulos rolo a rolo CMYK de alta produtividade",
     category: "impresoras",
-    technology: "Inkjet Piezoelétrico UV / Ãgua",
+    technology: "Inkjet Piezoelétrico UV / Água",
     speed: "Até 30 m/min",
     resolution: "1200 x 1200 dpi",
     maxWidth: "33 cm (13\")",
     description: "Prensa digital industrial robusta projetada para regime contínuo 24/7. Cabeçotes piezoelétricos industriais com cura UV LED de baixa temperatura, oferecendo máxima vivacidade de cor e durabilidade extrema aos elementos.",
-    badge: "INDÃšSTRIA 24/7",
+    badge: "INDÚSTRIA 24/7",
     image: "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/05_Katun_DPS_KLT3/katun-dps-klt3-uv-principal.webp",
     gallery: [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/05_Katun_DPS_KLT3/katun-dps-klt3-uv-principal.webp",
@@ -164,11 +164,11 @@ export const MACHINES: Machine[] = [
     features: [
       "Cabeçotes piezoelétricos industriais com tecnologia de gota variável",
       "Cura UV LED fria compatível com filmes termo-sensíveis",
-      "Excelente resistência química e Ã  radiação solar",
+      "Excelente resistência química e à radiação solar",
       "Construção em aço usinado de padrão industrial para operação contínua"
     ],
     specs: [
-      { label: "CABEÃ‡OTES", value: "Piezoelétricos industriais" },
+      { label: "CABEÇOTES", value: "Piezoelétricos industriais" },
       { label: "CURA", value: "UV LED Cold-Cure" },
       { label: "LARGURA DA BANDA", value: "330 mm" },
       { label: "VELOCIDADE", value: "Até 30 m/min" }
@@ -180,12 +180,12 @@ export const MACHINES: Machine[] = [
     name: "ArrowJet Aqua 330R",
     subtitle: "Impressora digital de injeção de tinta pigmentada de alta velocidade para rótulos e embalagens flexíveis",
     category: "impresoras",
-    technology: "Memjet DuraFlexÂ®",
+    technology: "Memjet DuraFlex®",
     speed: "Até 21 m/min (69 ft/min)",
     resolution: "1600 x 1600 dpi",
     maxWidth: "32,4 cm (12.75\")",
-    description: "Prensa digital líder para bobinas de rótulos e embalagens flexíveis pouch/Mylar. Equipada com cabeçote Memjet DuraFlex de alta durabilidade e secador infravermelho próximo (NIR) instantâneo para tintas pigmentadas Ã  base de água resistentes Ã  luz e água.",
-    badge: "MÃXIMA VELOCIDADE",
+    description: "Prensa digital líder para bobinas de rótulos e embalagens flexíveis pouch/Mylar. Equipada com cabeçote Memjet DuraFlex de alta durabilidade e secador infravermelho próximo (NIR) instantâneo para tintas pigmentadas à base de água resistentes à luz e água.",
+    badge: "MÁXIMA VELOCIDADE",
     image: "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/03_ArrowJet_Aqua_330R/arrowjet-aqua-330r-principal-2025.webp",
     gallery: [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/03_ArrowJet_Aqua_330R/arrowjet-aqua-330r-principal-2025.webp",
@@ -200,14 +200,14 @@ export const MACHINES: Machine[] = [
     features: [
       "Cabeçote único CMYK Memjet DuraFlex com vida útil prolongada",
       "Secagem ultra-rápida por Infravermelho Próximo (NIR)",
-      "Tintas pigmentadas base água resistentes Ã  umidade, atrito e luz UV",
+      "Tintas pigmentadas base água resistentes à umidade, atrito e luz UV",
       "Homologada para rótulos alimentícios e químicos conforme normas internacionais",
       "Tanques industriais de tinta de 2L a 10L para produção ininterrupta"
     ],
     specs: [
       { label: "TIPO IMPRESSÃO", value: "CMYK em cabeçote único Single Pass" },
       { label: "RESOLUÇÃO", value: "1600x1600 dpi ou 1600x954 dpi" },
-      { label: "LARGURA MÃXIMA ROLO", value: "38,1 cm (15\")" },
+      { label: "LARGURA MÁXIMA ROLO", value: "38,1 cm (15\")" },
       { label: "LARGURA ÚTIL IMPRESSÃO", value: "32,4 cm (12.75\")" },
       { label: "DIÂMETRO DO ROLO", value: "50 cm (19.7\")" },
       { label: "SUBSTRATOS", value: "Papel couché/brilhante, PP, PET, PVC, BOPP, Mylar" }
@@ -216,7 +216,7 @@ export const MACHINES: Machine[] = [
   },
 
   // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-  // SEÇÃO 2: CORTADORAS E FINALIZADORAS DE RÃ“TULOS
+  // SEÇÃO 2: CORTADORAS E FINALIZADORAS DE RÓTULOS
   // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
   {
     id: "kf30x",
@@ -225,7 +225,7 @@ export const MACHINES: Machine[] = [
     category: "cortadoras",
     technology: "Lâmina Tangencial Digital (1 Lâmina)",
     speed: "Cerca de 1 m/min",
-    resolution: "< Â±0.08 mm (Câmera CCD)",
+    resolution: "< ±0.08 mm (Câmera CCD)",
     maxWidth: "33 cm (12.9\")",
     description: "Cortadora e finalizadora digital rolo a rolo compacta e precisa. Equipada com 1 lâmina tangencial digital de altíssima definição (sem custo de matrizes mecânicas), câmera CCD para alinhamento automático de marcas de registro, laminação a frio e rebobinamento de matriz residual.",
     badge: "1 LÂMINA TANGENCIAL",
@@ -252,8 +252,8 @@ export const MACHINES: Machine[] = [
     specs: [
       { label: "SISTEMA DE CORTE", value: "1 lâmina tangencial digital de alta precisão" },
       { label: "VELOCIDADE REAL", value: "Cerca de 1 m/min (15 cm/min passo a passo)" },
-      { label: "ÃREA MÃX. CORTE", value: "33 cm x 33 cm (12.9\" x 12.9\")" },
-      { label: "DIÂMETRO MÃX. ROLO", value: "35,5 cm (14\")" },
+      { label: "ÁREA MÁX. CORTE", value: "33 cm x 33 cm (12.9\" x 12.9\")" },
+      { label: "DIÂMETRO MÁX. ROLO", value: "35,5 cm (14\")" },
       { label: "SENSOR DE REGISTRO", value: "Câmera CCD de alta definição" }
     ],
     industries: ["Rótulos Adesivos", "Rotulagem Sob Demanda", "Pequenas e Médias Tiragens"]
@@ -265,7 +265,7 @@ export const MACHINES: Machine[] = [
     category: "cortadoras",
     technology: "Plotter de Lâmina Drag Knife",
     speed: "Até 6 m/min",
-    resolution: "Â±0.1 mm",
+    resolution: "±0.1 mm",
     maxWidth: "24 cm (9.4\")",
     description: "Solução de acabamento compacta e acessível de mesa para gráficas rápidas, convertedores e fabricantes que desejam automatizar o corte de rótulos em bobina com laminação integrada.",
     badge: "COMPACTA DE MESA",
@@ -321,7 +321,7 @@ export const MACHINES: Machine[] = [
     specs: [
       { label: "LARGURA DA BANDA", value: "330 mm (13\")" },
       { label: "SISTEMA DE CORTE", value: "Lâminas de corte contínuo pneumáticas" },
-      { label: "VELOCIDADE MÃXIMA", value: "Até 18 m/min" }
+      { label: "VELOCIDADE MÁXIMA", value: "Até 18 m/min" }
     ],
     industries: ["Rótulos sob Demanda", "Cervejarias Artesanais", "Cosméticos"]
   },
@@ -332,7 +332,7 @@ export const MACHINES: Machine[] = [
     category: "cortadoras",
     technology: "Corte Digital Multi-Lâmina (4 a 8 Lâminas)",
     speed: "Até 9 m/min",
-    resolution: "Precisão < Â±0.1 mm",
+    resolution: "Precisão < ±0.1 mm",
     maxWidth: "33 cm (13\")",
     description: "Cortadora digital de etiquetas e rótulos de lâminas múltiplas de rolo a rolo. Sistema completo com 4 a 8 cabeçotes de corte que operam simultaneamente com ajuste automático de distância entre facas, remoção de matriz, corte longitudinal até 100 m/min e computador integrado.",
     badge: "MULTI-LÂMINAS (4-8)",
@@ -350,13 +350,13 @@ export const MACHINES: Machine[] = [
       "Corte longitudinal de tiras (slitting) em alta velocidade até 100 m/min"
     ],
     specs: [
-      { label: "CABEÃ‡OTES DE CORTE", value: "4 a 8 cabeçotes com facas de alta precisão" },
+      { label: "CABEÇOTES DE CORTE", value: "4 a 8 cabeçotes com facas de alta precisão" },
       { label: "VELOCIDADE DE CORTE", value: "9 m/min (29.5 pés/min)" },
-      { label: "LARGURA MÃXIMA", value: "33 cm (13\") - Comprimento até 80 cm" },
+      { label: "LARGURA MÁXIMA", value: "33 cm (13\") - Comprimento até 80 cm" },
       { label: "CORTE LONGITUDINAL", value: "Até 100 m/min com facas rotativas" },
       { label: "SISTEMA OPERACIONAL", value: "Computador industrial integrado com tela LCD" }
     ],
-    industries: ["Farmacêutica", "Rótulos de Segurança", "EletrÃ´nicos", "Cosméticos"]
+    industries: ["Farmacêutica", "Rótulos de Segurança", "Eletrônicos", "Cosméticos"]
   },
   {
     id: "aries-35pl",
@@ -365,7 +365,7 @@ export const MACHINES: Machine[] = [
     category: "cortadoras",
     technology: "Troquelagem Semirrotativa Servo",
     speed: "Até 60 m/min",
-    resolution: "Tolerância Â±0.1 mm",
+    resolution: "Tolerância ±0.1 mm",
     maxWidth: "35 cm (13.7\")",
     description: "Finalizadora semirrotativa de alta performance para convertedores industriais. Integra troquelagem magnética semirrotativa servomotorizada, alinhamento por marca de registro, laminação, despalilhamento e corte longitudinal.",
     badge: "SEMIRROTATIVA",
@@ -390,7 +390,7 @@ export const MACHINES: Machine[] = [
     ],
     specs: [
       { label: "LARGURA DO SUBSTRATO", value: "350 mm (13.7\")" },
-      { label: "VELOCIDADE MÃXIMA", value: "60 m/min" },
+      { label: "VELOCIDADE MÁXIMA", value: "60 m/min" },
       { label: "ACIONAMENTO", value: "Servomotores digitais de alta resposta" }
     ],
     industries: ["Convertedores de Rótulos", "Gráficas Comerciais", "Indústria de Bebidas"]
@@ -402,7 +402,7 @@ export const MACHINES: Machine[] = [
     category: "cortadoras",
     technology: "Corte a Laser CO2 Galvanométrico Industrial",
     speed: "Até 70 m/min",
-    resolution: "SubmicrÃ´nica (Ponto laser 250 - 350 Âµm)",
+    resolution: "Submicrônica (Ponto laser 250 - 350 µm)",
     maxWidth: "35 cm (13.7\")",
     description: "Finalizadora digital industrial de rótulos e etiquetas com corte a laser CO2 de alta potência (150W a 350W). Elimina totalmente matrizes e clichês mecânicos, permitindo trocas instantâneas de formato, micropolimento de bordas, gravação e meio-corte a até 70 m/min.",
     badge: "LASER CO2 70 M/MIN",
@@ -429,9 +429,9 @@ export const MACHINES: Machine[] = [
     ],
     specs: [
       { label: "FONTE LASER", value: "Laser CO2 RF de 150W a 350W (Sem lâminas mecânicas)" },
-      { label: "VELOCIDADE MÃXIMA", value: "Até 70 m/min" },
+      { label: "VELOCIDADE MÁXIMA", value: "Até 70 m/min" },
       { label: "LARGURA DE TRABALHO", value: "Taurus 25 PL (250mm) / 35 PL Plus (350mm)" },
-      { label: "MESA DE VÃCUO", value: "Platen servo-controlado de sucção contínua" },
+      { label: "MESA DE VÁCUO", value: "Platen servo-controlado de sucção contínua" },
       { label: "TIPOS DE CORTE", value: "Meio-corte, corte total, perfuração e gravação" }
     ],
     industries: ["Convertedores Industriais", "Farmacêutica de Grande Escala", "Indústria Automotiva", "Cosméticos High-End"]
@@ -443,7 +443,7 @@ export const MACHINES: Machine[] = [
     category: "cortadoras",
     technology: "Corte Digital por Folha com Plotter Graphtec",
     speed: "Até 12 m/min",
-    resolution: "Câmera CCD Ã“ptica",
+    resolution: "Câmera CCD Óptica",
     maxWidth: "35 cm x 50 cm (Formato B3)",
     description: "Equipamento compacto de mesa desenvolvido com tecnologia de plotter Graphtec para cortar contornos de rótulos adesivos, embalagens, cartões e impressos digitais em folhas avulsas. Conta com bandeja de alimentação automática estilo rampa para até 150 folhas e software Gemini Cutting Manager.",
     badge: "CORTE EM FOLHA (B3)",
@@ -463,8 +463,8 @@ export const MACHINES: Machine[] = [
       "Software intuitivo Gemini Cutting Manager compatível com arquivos vetoriais"
     ],
     specs: [
-      { label: "FORMATO MÃX. FOLHA", value: "B3 (353 mm x 500 mm / 19.69\" x 13.89\")" },
-      { label: "GRAMATURA SUPORTADA", value: "Cartão 200 a 350 g/mÂ² e folhas adesivas desde 170 g/mÂ²" },
+      { label: "FORMATO MÁX. FOLHA", value: "B3 (353 mm x 500 mm / 19.69\" x 13.89\")" },
+      { label: "GRAMATURA SUPORTADA", value: "Cartão 200 a 350 g/m² e folhas adesivas desde 170 g/m²" },
       { label: "ALIMENTADOR", value: "Automático com capacidade para 150 folhas" },
       { label: "TECNOLOGIA PLOTTER", value: "Graphtec industrial de lâmina orientada" }
     ],
@@ -477,7 +477,7 @@ export const MACHINES: Machine[] = [
     category: "cortadoras",
     technology: "Corte Digital por Folha com Dupla Lâmina (Corte + Vinco)",
     speed: "Até 12 cm/s (1,2 m/s)",
-    resolution: "Menor que Â±0.05 mm (Câmera CCD HD)",
+    resolution: "Menor que ±0.05 mm (Câmera CCD HD)",
     maxWidth: "35 cm (Largura Máx. da Folha)",
     description: "Cortadora digital de rótulos e embalagens por folha solta com alimentação automática contínua e motor de passo com encoder. Equipada com 1 lâmina para corte e 1 lâmina para vinco, câmera CCD HD para leitura de marcas de registro e QR code, operando com precisão nanométrica em papéis e sintéticos.",
     badge: "CORTE EM FOLHA (2 LÂMINAS)",
@@ -503,8 +503,8 @@ export const MACHINES: Machine[] = [
     ],
     specs: [
       { label: "LÂMINAS DE TRABALHO", value: "1 lâmina para corte e 1 lâmina para vinco (dupla ferramenta)" },
-      { label: "LARGURA MÃX. FOLHA", value: "35 cm (largura máxima de corte útil 32 cm)" },
-      { label: "VELOCIDADE MÃXIMA", value: "12 cm/s (1,2 m/s)" },
+      { label: "LARGURA MÁX. FOLHA", value: "35 cm (largura máxima de corte útil 32 cm)" },
+      { label: "VELOCIDADE MÁXIMA", value: "12 cm/s (1,2 m/s)" },
       { label: "ESPESSURA SUPORTADA", value: "80g a 400g / até 1 mm de espessura" },
       { label: "PRESSÃO DA LÂMINA", value: "Regulável de 50g a 800g" },
       { label: "LEITURA DE REGISTRO", value: "Câmera HD para marcas em L, circulares ou QR Code" }
@@ -513,7 +513,7 @@ export const MACHINES: Machine[] = [
   },
 
   // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-  // SEÇÃO 3: CONTADOR DE RÃ“TULOS AUTOMÃTICO
+  // SEÇÃO 3: CONTADOR DE RÓTULOS AUTOMÁTICO
   // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
   {
     id: "contador-automatico",
@@ -545,9 +545,9 @@ export const MACHINES: Machine[] = [
       "Rebobinador de alta tensão para carretéis firmes e prontos para aplicação industrial"
     ],
     specs: [
-      { label: "VELOCIDADE MÃXIMA", value: "300 m/min" },
+      { label: "VELOCIDADE MÁXIMA", value: "300 m/min" },
       { label: "SENSORES", value: "Óptico fotoelétrico + Ultrassônico de fenda" },
-      { label: "DIÂMETRO MÃX. ROLO", value: "400 mm" },
+      { label: "DIÂMETRO MÁX. ROLO", value: "400 mm" },
       { label: "LARGURA DA BANDA", value: "Até 350 mm" }
     ],
     industries: ["Controle de Qualidade", "Expedição Final", "Indústria Farmacêutica GXP"]

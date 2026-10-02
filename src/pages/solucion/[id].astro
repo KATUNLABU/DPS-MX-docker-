@@ -143,17 +143,7 @@ const relatedMachines = MACHINES.filter(m => m.id !== machine.id).slice(0, 3);
               COTAR COM CÁSSIO (WHATSAPP)
             </a>
 
-            {machine.webUrl && (
-              <a 
-                href={machine.webUrl}
-                target="_blank"
-                rel="noopener"
-                class="border border-slate-300 hover:border-[#00aeef] hover:text-[#00aeef] text-slate-700 px-6 py-3.5 text-xs font-bold font-['Space_Grotesk',monospace] transition-colors flex items-center justify-center gap-2 uppercase rounded-none"
-              >
-                <span class="material-symbols-outlined text-base">open_in_new</span>
-                FICHA WEB OFICIAL
-              </a>
-            )}
+
 
             {machine.pdfUrl && (
               <a 

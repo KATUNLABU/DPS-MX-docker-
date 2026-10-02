@@ -47,7 +47,7 @@ export const LOCAL_INDUSTRIES: IndustryData[] = [
     tag: 'VINHO, CERVEJA & DESTILADOS',
     icon: 'wine_bar',
     image: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80',
-    description: 'Ampla variedade em tecnologia digital de impressão de rótulos que permite aos convertedores e marcas produzir facilmente seus próprios rótulos para vinhos, cervejas artesanais e destilados. Materiais especiais com textura, resistência total Ã  umidade, condensação e balde de gelo, sem quantidades mínimas de tiragem.',
+    description: 'Ampla variedade em tecnologia digital de impressão de rótulos que permite aos convertedores e marcas produzir facilmente seus próprios rótulos para vinhos, cervejas artesanais e destilados. Materiais especiais com textura, resistência total à umidade, condensação e balde de gelo, sem quantidades mínimas de tiragem.',
     subsections: ['Vinho e Cerveja Artesanal', 'Sem Pedido Mínimo (Zero Clichê)', 'Substratos Especiais e Texturizados', 'Resistência a Umidade e Gelo'],
     recommendedMachines: ['ArrowJet Aqua 330R', 'VIP Color VP660', 'Katun DPS LT330']
   },
@@ -57,14 +57,14 @@ export const LOCAL_INDUSTRIES: IndustryData[] = [
     tag: 'ROTULAGEM GHS & BS5609',
     icon: 'science',
     image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80',
-    description: 'A impressão digital de rótulos químicos oferece agilidade imediata para adaptação Ã s normas regulatórias globais GHS e BS5609. Tintas aquosas pigmentadas com resistência extrema a solventes, óleos e intempéries, mantendo vivacidade de cor e legibilidade crítica.',
+    description: 'A impressão digital de rótulos químicos oferece agilidade imediata para adaptação às normas regulatórias globais GHS e BS5609. Tintas aquosas pigmentadas com resistência extrema a solventes, óleos e intempéries, mantendo vivacidade de cor e legibilidade crítica.',
     subsections: ['Rótulos para Químicos e Lubrificantes', 'Embalagens Flexíveis', 'Conformidade GHS e Normas Internacionais', 'Tintas Pigmentadas de Alta Resistência'],
     recommendedMachines: ['ArrowJet Aqua 330R', 'Taurus 35 PL Plus Laser CO2', 'Arrow EzCut 350R']
   },
   {
     slug: 'alimentos',
     title: 'Alimentos e Embalagens Flexíveis',
-    tag: 'EMBALAGENS FLEXÃVEIS & POUCH',
+    tag: 'EMBALAGENS FLEXÍVEIS & POUCH',
     icon: 'shopping_bag',
     image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80',
     description: 'Soluções completas para produção de rótulos alimentícios e embalagens flexíveis (sachês, stand-up pouch e bolsas Mylar). Impressão de alta resolução compatível com normas de contato indireto e integração com linhas de envase.',
