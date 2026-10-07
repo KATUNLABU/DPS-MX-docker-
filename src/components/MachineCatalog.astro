@@ -1,7 +1,8 @@
 ---
-import { getMachines } from '../lib/vultr-db';
+import { getMachines } from '../lib/db';
 
-const allMachines = await getMachines();
+const allMachinesRaw = await getMachines();
+const allMachines = allMachinesRaw.filter(m => m.status !== 'draft');
 const impresoras = allMachines.filter(m => m.category === 'impresoras');
 const cortadoras = allMachines.filter(m => m.category === 'cortadoras');
 const especiales = allMachines.filter(m => m.category === 'especiales');

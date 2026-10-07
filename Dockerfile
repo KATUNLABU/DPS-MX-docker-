@@ -42,6 +42,7 @@ USER node
 COPY --chown=node:node --from=prod-deps /app/node_modules ./node_modules
 COPY --chown=node:node --from=builder /app/dist ./dist
 COPY --chown=node:node --from=builder /app/package.json ./package.json
+COPY --chown=node:node --from=builder /app/src/data/machines.json ./src/data/machines.json
 
 EXPOSE 4321
 

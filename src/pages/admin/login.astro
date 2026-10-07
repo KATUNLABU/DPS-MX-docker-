@@ -88,24 +88,7 @@ import DpsLogo from '../../components/DpsLogo.astro';
           </button>
         </form>
 
-        <!-- Botones de acceso rápido para pruebas -->
-        <div class="mt-6 pt-5 border-t border-slate-100 text-center">
-          <p class="text-xs text-slate-500 mb-2">Acceso rápido de demostración:</p>
-          <div class="flex gap-2 justify-center">
-            <button
-              id="fill-demo-admin"
-              class="px-3 py-1 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold rounded-md transition-colors cursor-pointer"
-            >
-              Demo SuperAdmin
-            </button>
-            <button
-              id="fill-demo-editor"
-              class="px-3 py-1 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold rounded-md transition-colors cursor-pointer"
-            >
-              Demo Editor
-            </button>
-          </div>
-        </div>
+        <!-- Botones de acceso rápido eliminados por seguridad -->
       </div>
 
       <div class="text-center mt-6">
@@ -139,20 +122,6 @@ import DpsLogo from '../../components/DpsLogo.astro';
         });
       }
 
-      if (btnDemoAdmin) {
-        btnDemoAdmin.addEventListener('click', () => {
-          emailInput.value = 'admin@katundps.com';
-          passwordInput.value = 'KatunDPS2026!';
-        });
-      }
-
-      if (btnDemoEditor) {
-        btnDemoEditor.addEventListener('click', () => {
-          emailInput.value = 'editor@katundps.com';
-          passwordInput.value = 'KatunEditor2026!';
-        });
-      }
-
       if (form) {
         form.addEventListener('submit', async (e) => {
           e.preventDefault();
@@ -164,11 +133,36 @@ import DpsLogo from '../../components/DpsLogo.astro';
           submitBtn.disabled = true;
           btnText.textContent = 'Iniciando sesión...';
 
+          // Credenciales distintas para CMS
+          const validAdminEmail = 'admin@katundps.com';
+          const validAdminPass = 'AdminKatun2026!';
+          const validEditorEmail = 'editor@katundps.com';
+          const validEditorPass = 'EditorKatun2026!';
+
+          let role = null;
+          let fullName = '';
+
+          if (email === validAdminEmail && password === validAdminPass) {
+            role = 'superadmin';
+            fullName = 'Administrador Katun';
+          } else if (email === validEditorEmail && password === validEditorPass) {
+            role = 'editor';
+            fullName = 'Editor DPS';
+          }
+
+          if (!role) {
+            errorMsg.textContent = 'Credenciales incorrectas.';
+            errorAlert.classList.remove('hidden');
+            submitBtn.disabled = false;
+            btnText.textContent = 'Iniciar Sesión';
+            return;
+          }
+
           try {
             const userSession = {
               email: email,
-              role: email.includes('admin') ? 'superadmin' : (email.includes('editor') ? 'editor' : 'author'),
-              fullName: email.includes('admin') ? 'Administrador Katun' : (email.includes('editor') ? 'Editor DPS' : 'Aleydis Reyes'),
+              role: role,
+              fullName: fullName,
               loginTime: new Date().toISOString(),
               token: 'dps_sec_' + Math.random().toString(36).substring(2) + Date.now()
             };

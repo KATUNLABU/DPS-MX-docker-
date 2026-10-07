@@ -271,12 +271,16 @@ const categories = BLOG_CATEGORIES;
           </div>
 
           <div>
-            <label class="block font-bold text-slate-700 uppercase font-mono mb-1">URL Imagen de Portada</label>
-            <input
-              type="text"
-              id="modal-image-input"
-              class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-xs focus:outline-none focus:border-[#00aeef]"
-            />
+            <label class="block font-bold text-slate-700 uppercase font-mono mb-2">Imagen de Portada (Arrastra y Suelta)</label>
+            <div class="border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:bg-slate-50 transition-colors dropzone" id="dropzone-blog-image">
+              <span class="material-symbols-outlined text-2xl text-slate-400">image</span>
+              <p class="text-[10px] text-slate-400 mt-1">Arrastra una imagen o haz clic</p>
+              <input type="file" id="file-blog-image" class="hidden" accept="image/*" />
+              <input type="hidden" id="modal-image-input" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-xs focus:outline-none focus:border-[#00aeef]" />
+              <div id="preview-blog-image-box" class="mt-2 hidden">
+                <img id="preview-blog-img" src="" class="h-16 mx-auto object-cover rounded" />
+              </div>
+            </div>
           </div>
 
           <div>
@@ -286,6 +290,26 @@ const categories = BLOG_CATEGORIES;
               id="modal-tags-input"
               class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-xs focus:outline-none focus:border-[#00aeef]"
             />
+          </div>
+
+          <!-- LIVE PREVIEW CARD -->
+          <div class="mt-4 p-4 border border-slate-200 bg-slate-50 rounded-xl">
+            <label class="block font-bold text-slate-700 uppercase font-mono mb-3 text-center">Vista Previa Catálogo</label>
+            <div class="mx-auto bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-xs hover:shadow-md transition-shadow max-w-[280px]">
+              <div class="relative h-40 overflow-hidden">
+                <img id="pv-blog-img" src="https://images.unsplash.com/photo-1563770660941-20978e870e26" alt="Preview" class="w-full h-full object-cover">
+                <div class="absolute top-3 left-3 flex flex-wrap gap-1" id="pv-blog-tags">
+                  <span class="px-2 py-1 bg-white/90 backdrop-blur-sm text-slate-900 text-[9px] font-bold uppercase rounded-full shadow-xs">TECNOLOGÍA</span>
+                </div>
+              </div>
+              <div class="p-4 space-y-2">
+                <div class="flex items-center gap-2 text-[9px] font-bold text-[#00aeef] uppercase">
+                  <span id="pv-blog-cat">TECNOLOGÍA</span>
+                </div>
+                <h3 id="pv-blog-title" class="font-bold text-slate-900 leading-tight text-sm line-clamp-2">Título del artículo</h3>
+                <p id="pv-blog-desc" class="text-xs text-slate-500 line-clamp-2">Resumen corto del artículo...</p>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -639,9 +663,37 @@ const categories = BLOG_CATEGORIES;
           modalStatus.value = currentPost.status;
           modalImage.value = currentPost.featured_image;
           modalTags.value = (currentPost.tags || []).join(', ');
+          
+          if(currentPost.featured_image) {
+            document.getElementById('preview-blog-image-box').classList.remove('hidden');
+            document.getElementById('preview-blog-img').src = currentPost.featured_image;
+          } else {
+            document.getElementById('preview-blog-image-box').classList.add('hidden');
+          }
+
+          updateBlogPreview();
           settingsModal.classList.remove('hidden');
         });
       }
+
+      function updateBlogPreview() {
+        document.getElementById('pv-blog-img').src = modalImage.value || 'https://images.unsplash.com/photo-1563770660941-20978e870e26';
+        document.getElementById('pv-blog-cat').textContent = modalCategory.value;
+        document.getElementById('pv-blog-title').textContent = titleInput.value || 'Título del artículo';
+        document.getElementById('pv-blog-desc').textContent = modalSummary.value || 'Resumen corto del artículo...';
+        
+        const tagsHtml = modalTags.value.split(',').map(t => t.trim()).filter(Boolean).map(t => 
+          `<span class="px-2 py-1 bg-white/90 backdrop-blur-sm text-slate-900 text-[9px] font-bold uppercase rounded-full shadow-xs">${t}</span>`
+        ).join('');
+        document.getElementById('pv-blog-tags').innerHTML = tagsHtml;
+      }
+
+      [modalSummary, modalCategory, modalImage, modalTags, titleInput].forEach(input => {
+        if (input) {
+          input.addEventListener('input', updateBlogPreview);
+          input.addEventListener('change', updateBlogPreview);
+        }
+      });
 
       if (changeCoverBtn && settingsModal) {
         changeCoverBtn.addEventListener('click', () => openSettingsBtn.click());
@@ -724,6 +776,60 @@ const categories = BLOG_CATEGORIES;
       syncHeader();
       renderCanvas();
       renderInspector();
+
+      // --- Drag and Drop logic for Blog Image ---
+      async function uploadFile(file, folder, inputId, previewBoxId, previewImgId) {
+        const formData = new FormData();
+        formData.append('file', file);
+        formData.append('folder', folder);
+        try {
+          const res = await fetch('/api/upload', { method: 'POST', body: formData });
+          const data = await res.json();
+          if(data.success) {
+            document.getElementById(inputId).value = data.url;
+            document.getElementById(previewBoxId).classList.remove('hidden');
+            document.getElementById(previewImgId).src = data.url;
+            currentPost.image = data.url;
+            syncHeader(); // update canvas cover preview
+          }
+        } catch(e) {
+          console.error("Upload error", e);
+        }
+      }
+
+      function setupBlogDropzone() {
+        const zone = document.getElementById('dropzone-blog-image');
+        const fileInput = document.getElementById('file-blog-image');
+
+        if(!zone || !fileInput) return;
+
+        zone.addEventListener('click', (e) => {
+          if (e.target !== document.getElementById('modal-image-input')) fileInput.click();
+        });
+        
+        fileInput.addEventListener('change', (e) => {
+          if(e.target.files.length) uploadFile(e.target.files[0], 'imagenes', 'modal-image-input', 'preview-blog-image-box', 'preview-blog-img');
+        });
+
+        zone.addEventListener('dragover', (e) => {
+          e.preventDefault();
+          zone.classList.add('border-[#00aeef]', 'bg-sky-50');
+        });
+
+        zone.addEventListener('dragleave', (e) => {
+          e.preventDefault();
+          zone.classList.remove('border-[#00aeef]', 'bg-sky-50');
+        });
+
+        zone.addEventListener('drop', (e) => {
+          e.preventDefault();
+          zone.classList.remove('border-[#00aeef]', 'bg-sky-50');
+          if(e.dataTransfer.files.length) uploadFile(e.dataTransfer.files[0], 'imagenes', 'modal-image-input', 'preview-blog-image-box', 'preview-blog-img');
+        });
+      }
+
+      setupBlogDropzone();
+
     });
   </script>
 </Layout>

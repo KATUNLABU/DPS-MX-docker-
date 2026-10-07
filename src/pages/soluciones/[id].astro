@@ -3,23 +3,17 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import ContactEngineering from '../../components/ContactEngineering.astro';
-import { MACHINES, type Machine } from '../../data/machines';
+import { getMachines, getMachineById } from '../../lib/db';
 
-export const prerender = true;
+const { id } = Astro.params;
+const machine = await getMachineById(id as string);
 
-export async function getStaticPaths() {
-  return MACHINES.map((machine) => ({
-    params: { id: machine.id },
-    props: { machine },
-  }));
+if (!machine) {
+  return Astro.redirect('/404');
 }
 
-interface Props {
-  machine: Machine;
-}
-
-const { machine } = Astro.props;
-const relatedMachines = MACHINES.filter(m => m.id !== machine.id).slice(0, 3);
+const allMachines = await getMachines();
+const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status !== 'draft').slice(0, 3);
 ---
 
 <Layout 

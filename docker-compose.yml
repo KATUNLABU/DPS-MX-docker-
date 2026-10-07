@@ -10,7 +10,7 @@ services:
       - NODE_ENV=production
       - DATABASE_URL=postgresql://katunadmin:katun_secret_123@db:5432/katundps
     ports:
-      - "4321:4321"
+      - "4323:4321"
     networks:
       - shared_kws_net
     logging:
