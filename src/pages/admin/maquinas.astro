@@ -367,8 +367,26 @@ import DpsLogo from '../../components/DpsLogo.astro';
       const modal = document.getElementById('machine-modal');
       const form = document.getElementById('machine-form');
 
-      // (Auth check skipped to save space, assuming it's done via Layout or same logic)
-      
+      const sessionStr = localStorage.getItem('dps_admin_session');
+      if (!sessionStr) {
+        window.location.href = '/admin/login';
+        return;
+      }
+      const session = JSON.parse(sessionStr);
+      const userNameEl = document.getElementById('sidebar-user-name');
+      const userRoleEl = document.getElementById('sidebar-user-role');
+      if (userNameEl) userNameEl.textContent = session.fullName || session.email;
+      if (userRoleEl) userRoleEl.textContent = (session.role || 'author').toUpperCase();
+
+      const logoutBtn = document.getElementById('admin-logout-btn');
+      if (logoutBtn) {
+        logoutBtn.addEventListener('click', async () => {
+          try { await fetch('/api/auth/logout', { method: 'POST' }); } catch {}
+          localStorage.removeItem('dps_admin_session');
+          window.location.href = '/admin/login';
+        });
+      }
+
       async function fetchMachines() {
         try {
           const res = await fetch('/api/machines');

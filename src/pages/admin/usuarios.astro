@@ -289,20 +289,30 @@ const profiles = await getBlogProfiles();
       }
 
       if (saveUserPermsBtn) {
-        saveUserPermsBtn.addEventListener('click', () => {
+        saveUserPermsBtn.addEventListener('click', async () => {
           const target = userList.find(u => u.id === currentEditingId);
           if (target) {
             target.role = modalRole.value;
             localStorage.setItem('dps_custom_profiles', JSON.stringify(userList));
             renderUsers();
             roleModal.classList.add('hidden');
+
+            try {
+              await fetch('/api/users', {
+                method: 'PATCH',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ id: currentEditingId, role: modalRole.value, email: target.email })
+              });
+            } catch (err) {
+              console.error('Error actualizando rol en servidor:', err);
+            }
           }
         });
       }
 
       const addUserBtn = document.getElementById('add-user-btn');
       if (addUserBtn) {
-        addUserBtn.addEventListener('click', () => {
+        addUserBtn.addEventListener('click', async () => {
           const email = prompt('Introduce el correo del colaborador:');
           if (email) {
             const name = prompt('Nombre completo:') || email.split('@')[0];
@@ -318,6 +328,16 @@ const profiles = await getBlogProfiles();
             userList.push(newUser);
             localStorage.setItem('dps_custom_profiles', JSON.stringify(userList));
             renderUsers();
+
+            try {
+              await fetch('/api/users', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(newUser)
+              });
+            } catch (err) {
+              console.error('Error guardando usuario en servidor:', err);
+            }
           }
         });
       }

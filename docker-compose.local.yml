@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: dps_br_db_local
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: katunadmin
+      POSTGRES_PASSWORD: katun_secret_123
+      POSTGRES_DB: katundps
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata_local:/var/lib/postgresql/data
+
+volumes:
+  pgdata_local:

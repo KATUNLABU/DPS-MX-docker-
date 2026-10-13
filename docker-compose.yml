@@ -11,8 +11,14 @@ services:
       - DATABASE_URL=postgresql://katunadmin:katun_secret_123@db:5432/katundps
     ports:
       - "4323:4321"
+    volumes:
+      # Volumen persistente para imágenes, catálogos y PDFs subidos por el CMS
+      - uploads_data:/app/dist/client/uploads
     networks:
+      - dps_internal
       - shared_kws_net
+    depends_on:
+      - db
     logging:
       driver: "json-file"
       options:
@@ -28,16 +34,21 @@ services:
       POSTGRES_PASSWORD: katun_secret_123
       POSTGRES_DB: katundps
     ports:
-      - "5432:5432" # Expone el puerto localmente para que puedas usar DBeaver o pgAdmin
+      - "5432:5432" # Expone el puerto localmente para herramientas como DBeaver
     volumes:
       - pgdata:/var/lib/postgresql/data
+      # Inicialización automática con todas las tablas del CMS al primer arranque:
+      - ./supabase/vultr_postgres_schema.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
     networks:
-      - shared_kws_net
+      - dps_internal
 
 volumes:
   pgdata:
+  uploads_data:
 
 networks:
+  dps_internal:
+    driver: bridge
   shared_kws_net:
     external: true
-    name: kws-mx-docker_kws_network # Se conecta a la red creada por el proyecto KWS
+    name: kws-mx-docker_kws_network # Se conecta a la red creada por el proyecto KWS / Caddy

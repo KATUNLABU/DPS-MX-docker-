@@ -1,9 +1,10 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import DpsLogo from '../../components/DpsLogo.astro';
-import { INITIAL_BLOG_POSTS } from '../../lib/blog';
+import { getAllBlogPostsAdmin } from '../../lib/blog';
 
-const initialPosts = INITIAL_BLOG_POSTS;
+const initialPosts = await getAllBlogPostsAdmin();
+
 ---
 
 <Layout
@@ -194,7 +195,8 @@ const initialPosts = INITIAL_BLOG_POSTS;
 
       const logoutBtn = document.getElementById('admin-logout-btn');
       if (logoutBtn) {
-        logoutBtn.addEventListener('click', () => {
+        logoutBtn.addEventListener('click', async () => {
+          try { await fetch('/api/auth/logout', { method: 'POST' }); } catch {}
           localStorage.removeItem('dps_admin_session');
           window.location.href = '/admin/login';
         });
@@ -303,26 +305,45 @@ const initialPosts = INITIAL_BLOG_POSTS;
         });
 
         document.querySelectorAll('.toggle-status-btn').forEach(btn => {
-          btn.addEventListener('click', (e) => {
+          btn.addEventListener('click', async (e) => {
             const slug = e.currentTarget.getAttribute('data-slug');
             const target = posts.find(p => p.slug === slug);
             if (target) {
-              target.status = target.status === 'published' ? 'draft' : 'published';
+              const newStatus = target.status === 'published' ? 'draft' : 'published';
+              target.status = newStatus;
               localStorage.setItem('dps_custom_posts', JSON.stringify(posts));
               updateStats();
               renderPosts(posts);
+
+              try {
+                await fetch(`/api/blog?slug=${encodeURIComponent(slug)}`, {
+                  method: 'PATCH',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({ status: newStatus })
+                });
+              } catch (err) {
+                console.error('Error actualizando estado en servidor:', err);
+              }
             }
           });
         });
 
         document.querySelectorAll('.delete-post-btn').forEach(btn => {
-          btn.addEventListener('click', (e) => {
+          btn.addEventListener('click', async (e) => {
             const slug = e.currentTarget.getAttribute('data-slug');
-            if (confirm('¿Deseas eliminar este artículo?')) {
+            if (confirm('¿Deseas eliminar este artículo permanentemente?')) {
               posts = posts.filter(p => p.slug !== slug);
               localStorage.setItem('dps_custom_posts', JSON.stringify(posts));
               updateStats();
               renderPosts(posts);
+
+              try {
+                await fetch(`/api/blog?slug=${encodeURIComponent(slug)}`, {
+                  method: 'DELETE'
+                });
+              } catch (err) {
+                console.error('Error eliminando en servidor:', err);
+              }
             }
           });
         });

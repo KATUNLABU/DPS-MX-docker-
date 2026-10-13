@@ -1,14 +1,5 @@
 import type { APIRoute } from 'astro';
-import postgres from 'postgres';
-
-// We must read DATABASE_URL safely
-const databaseUrl = import.meta.env.DATABASE_URL || process.env.DATABASE_URL || '';
-const sql = databaseUrl ? postgres(databaseUrl, {
-  connect_timeout: 4,
-  idle_timeout: 10,
-  max: 10,
-  ssl: false
-}) : null;
+import { sql } from '../../lib/db';
 
 export const GET: APIRoute = async () => {
   if (!sql) {

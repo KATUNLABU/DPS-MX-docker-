@@ -37,12 +37,14 @@ ENV NODE_ENV=production
 ENV HOST=0.0.0.0
 ENV PORT=4321
 
-USER node
-
 COPY --chown=node:node --from=prod-deps /app/node_modules ./node_modules
 COPY --chown=node:node --from=builder /app/dist ./dist
 COPY --chown=node:node --from=builder /app/package.json ./package.json
 COPY --chown=node:node --from=builder /app/src/data/machines.json ./src/data/machines.json
+
+RUN mkdir -p /app/dist/client/uploads && chown -R node:node /app/dist/client/uploads
+
+USER node
 
 EXPOSE 4321
 

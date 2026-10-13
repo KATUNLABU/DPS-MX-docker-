@@ -9,33 +9,40 @@ export const POST: APIRoute = async ({ request }) => {
     const folder = (formData.get('folder') as string) || 'uploads';
 
     if (!file) {
-      return new Response(JSON.stringify({ error: 'No file uploaded' }), { status: 400 });
+      return new Response(JSON.stringify({ error: 'No se subió ningún archivo' }), { status: 400 });
     }
 
     const buffer = Buffer.from(await file.arrayBuffer());
     
-    // Create unique filename to avoid overwrites
+    // Crear nombre único y sanitizado
     const ext = path.extname(file.name);
     const basename = path.basename(file.name, ext).replace(/[^a-zA-Z0-9-]/g, '-');
     const filename = `${basename}-${Date.now()}${ext}`;
 
-    // Define public path (where it's accessible via URL) and system path (where we write it)
-    const publicPath = `/${folder}/${filename}`;
-    const systemDir = path.join(process.cwd(), 'dist', 'client', folder);
-    const systemPath = path.join(systemDir, filename);
+    const uploadSubDir = folder === 'uploads' ? '' : folder;
 
-    // Ensure directory exists
-    await fs.mkdir(systemDir, { recursive: true });
+    // Rutas de almacenamiento para desarrollo y producción
+    const publicDir = path.join(process.cwd(), 'public', 'uploads', uploadSubDir);
+    const distDir = path.join(process.cwd(), 'dist', 'client', 'uploads', uploadSubDir);
 
-    // Write file
-    await fs.writeFile(systemPath, buffer);
+    // Guardar en dist/client/uploads (servido en producción Docker)
+    await fs.mkdir(distDir, { recursive: true });
+    await fs.writeFile(path.join(distDir, filename), buffer);
+
+    // También guardar en public/uploads si estamos en desarrollo local
+    try {
+      await fs.mkdir(publicDir, { recursive: true });
+      await fs.writeFile(path.join(publicDir, filename), buffer);
+    } catch {}
+
+    const publicPath = uploadSubDir ? `/uploads/${uploadSubDir}/${filename}` : `/uploads/${filename}`;
 
     return new Response(JSON.stringify({ success: true, url: publicPath }), {
       status: 200,
       headers: { 'Content-Type': 'application/json' }
     });
-  } catch (error) {
+  } catch (error: any) {
     console.error('Upload error:', error);
-    return new Response(JSON.stringify({ error: 'Upload failed' }), { status: 500 });
+    return new Response(JSON.stringify({ error: error?.message || 'Error al procesar subida' }), { status: 500 });
   }
 };

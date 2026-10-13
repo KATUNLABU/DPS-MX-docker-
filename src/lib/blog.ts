@@ -1,4 +1,5 @@
 import { supabase } from './supabase';
+import { sql } from './db';
 
 export type UserRole = 'superadmin' | 'admin' | 'editor' | 'author';
 export type PostStatus = 'draft' | 'published' | 'archived';
@@ -338,11 +339,44 @@ export function slugify(text: string): string {
 // CONSULTAS PÚBLICAS Y MÉTODOS DE SERVICIO
 // -------------------------------------------------------------
 
-export async function getPublishedBlogPosts(category?: string, tag?: string): Promise<BlogPost[]> {
-  let list = [...INITIAL_BLOG_POSTS];
+export function formatPostRow(row: any): BlogPost {
+  return {
+    ...row,
+    canvas_blocks: Array.isArray(row.canvas_blocks)
+      ? row.canvas_blocks
+      : (typeof row.canvas_blocks === 'string' ? JSON.parse(row.canvas_blocks) : []),
+    tags: Array.isArray(row.tags)
+      ? row.tags
+      : (typeof row.tags === 'string'
+          ? (row.tags.startsWith('[') ? JSON.parse(row.tags) : row.tags.split(',').map((t: string) => t.trim()))
+          : []),
+    reading_time: Number(row.reading_time) || 5,
+    views_count: Number(row.views_count) || 0,
+    status: row.status || 'published'
+  };
+}
 
-  try {
-    if (supabase) {
+export async function getPublishedBlogPosts(category?: string, tag?: string): Promise<BlogPost[]> {
+  let list: BlogPost[] = [];
+
+  if (sql) {
+    try {
+      const rows = await sql`
+        SELECT * FROM blog_posts 
+        WHERE status = 'published'
+        ORDER BY published_at DESC
+      `;
+      if (rows && rows.length > 0) {
+        list = rows.map(formatPostRow);
+      }
+    } catch (err) {
+      console.warn('Error conectando a PostgreSQL para posts del blog:', err);
+    }
+  }
+
+  // Si PostgreSQL no tiene posts o falló, intentar Supabase
+  if (list.length === 0 && supabase) {
+    try {
       let query = supabase
         .from('blog_posts')
         .select('*')
@@ -359,25 +393,19 @@ export async function getPublishedBlogPosts(category?: string, tag?: string): Pr
 
       const { data, error } = await query;
       if (!error && data && data.length > 0) {
-        // Filtrar posts de prueba legacy (Roberto González)
-        const validSupabasePosts = (data as BlogPost[]).filter(
-          p => p.slug !== 'revolucion-troquelado-laser-memjet-duraflex-2026' &&
-               p.author_name !== 'Roberto González'
-        );
-        const combined = [...validSupabasePosts];
-        list.forEach(localPost => {
-          if (!combined.some(p => p.slug === localPost.slug)) {
-            combined.push(localPost);
-          }
-        });
-        list = combined;
+        list = data.map(formatPostRow);
       }
+    } catch (err) {
+      console.warn('Error conectando a Supabase para posts, usando fallback local:', err);
     }
-  } catch (err) {
-    console.warn('Error conectando a Supabase para posts, usando fallback local:', err);
   }
 
-  // Filtrar cualquier post de prueba legacy
+  // Fallback si no hay registros en ninguna base de datos
+  if (list.length === 0) {
+    list = [...INITIAL_BLOG_POSTS];
+  }
+
+  // Filtrar posts de prueba legacy
   list = list.filter(
     p => p.slug !== 'revolucion-troquelado-laser-memjet-duraflex-2026' &&
          p.author_name !== 'Roberto González'
@@ -395,8 +423,20 @@ export async function getPublishedBlogPosts(category?: string, tag?: string): Pr
 export async function getBlogPostBySlug(slug: string): Promise<BlogPost | null> {
   if (slug === 'revolucion-troquelado-laser-memjet-duraflex-2026') return null;
 
-  try {
-    if (supabase) {
+  if (sql) {
+    try {
+      const rows = await sql`SELECT * FROM blog_posts WHERE slug = ${slug} LIMIT 1`;
+      if (rows && rows.length > 0) {
+        const post = formatPostRow(rows[0]);
+        if (post.author_name !== 'Roberto González') return post;
+      }
+    } catch (err) {
+      console.warn('Error obteniendo post por slug de PostgreSQL:', err);
+    }
+  }
+
+  if (supabase) {
+    try {
       const { data, error } = await supabase
         .from('blog_posts')
         .select('*')
@@ -404,11 +444,11 @@ export async function getBlogPostBySlug(slug: string): Promise<BlogPost | null> 
         .single();
 
       if (!error && data && data.author_name !== 'Roberto González') {
-        return data as BlogPost;
+        return formatPostRow(data);
       }
+    } catch (err) {
+      console.warn('Error obteniendo post por slug de Supabase:', err);
     }
-  } catch (err) {
-    console.warn('Error obteniendo post por slug de Supabase:', err);
   }
 
   // Buscar en fallback
@@ -417,8 +457,21 @@ export async function getBlogPostBySlug(slug: string): Promise<BlogPost | null> 
 }
 
 export async function getAllBlogPostsAdmin(): Promise<BlogPost[]> {
-  try {
-    if (supabase) {
+  if (sql) {
+    try {
+      const rows = await sql`SELECT * FROM blog_posts ORDER BY created_at DESC`;
+      if (rows && rows.length > 0) {
+        return rows
+          .map(formatPostRow)
+          .filter(p => p.slug !== 'revolucion-troquelado-laser-memjet-duraflex-2026' && p.author_name !== 'Roberto González');
+      }
+    } catch (err) {
+      console.warn('Error cargando posts para admin de PostgreSQL:', err);
+    }
+  }
+
+  if (supabase) {
+    try {
       const { data, error } = await supabase
         .from('blog_posts')
         .select('*')
@@ -427,11 +480,11 @@ export async function getAllBlogPostsAdmin(): Promise<BlogPost[]> {
         .order('created_at', { ascending: false });
 
       if (!error && data) {
-        return data as BlogPost[];
+        return data.map(formatPostRow);
       }
+    } catch (err) {
+      console.warn('Error cargando posts para admin de Supabase:', err);
     }
-  } catch (err) {
-    console.warn('Error cargando posts para admin:', err);
   }
 
   // Local storage o fallback
@@ -439,6 +492,12 @@ export async function getAllBlogPostsAdmin(): Promise<BlogPost[]> {
 }
 
 export async function incrementPostViews(slug: string): Promise<void> {
+  if (sql) {
+    try {
+      await sql`UPDATE blog_posts SET views_count = views_count + 1 WHERE slug = ${slug}`;
+      return;
+    } catch {}
+  }
   try {
     if (supabase) {
       await supabase.rpc('increment_post_views', { target_slug: slug });
@@ -453,8 +512,28 @@ export async function incrementPostViews(slug: string): Promise<void> {
 // -------------------------------------------------------------
 
 export async function getBlogProfiles(): Promise<BlogProfile[]> {
-  try {
-    if (supabase) {
+  if (sql) {
+    try {
+      const rows = await sql`SELECT * FROM blog_profiles ORDER BY created_at DESC`;
+      if (rows && rows.length > 0) {
+        return rows.map((r: any) => ({
+          ...r,
+          permissions: typeof r.permissions === 'string' ? JSON.parse(r.permissions) : (r.permissions || {
+            can_publish: true,
+            can_delete: true,
+            can_manage_users: true,
+            can_edit_all: true
+          }),
+          is_active: r.is_active !== false
+        }));
+      }
+    } catch (err) {
+      console.warn('Error obteniendo perfiles de PostgreSQL:', err);
+    }
+  }
+
+  if (supabase) {
+    try {
       const { data, error } = await supabase
         .from('blog_profiles')
         .select('*')
@@ -463,9 +542,9 @@ export async function getBlogProfiles(): Promise<BlogProfile[]> {
       if (!error && data && data.length > 0) {
         return data as BlogProfile[];
       }
+    } catch (err) {
+      console.warn('Error obteniendo perfiles de Supabase:', err);
     }
-  } catch (err) {
-    console.warn('Error obteniendo perfiles de Supabase:', err);
   }
 
   // Fallback demo profiles
@@ -514,6 +593,7 @@ export async function getBlogProfiles(): Promise<BlogProfile[]> {
     }
   ];
 }
+
 
 export async function logActivity(action: string, targetId?: string, details?: Record<string, any>): Promise<void> {
   try {

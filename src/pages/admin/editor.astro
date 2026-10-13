@@ -1,9 +1,10 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { BLOG_CATEGORIES, INITIAL_BLOG_POSTS } from '../../lib/blog';
+import { BLOG_CATEGORIES, getAllBlogPostsAdmin } from '../../lib/blog';
 
-const initialPosts = INITIAL_BLOG_POSTS;
+const initialPosts = await getAllBlogPostsAdmin();
 const categories = BLOG_CATEGORIES;
+
 ---
 
 <Layout
@@ -740,22 +741,31 @@ const categories = BLOG_CATEGORIES;
         });
       }
 
-      function savePost(showRedirect = true, callback) {
+      async function savePost(showRedirect = true, callback) {
         saveBtn.disabled = true;
         saveBtnText.textContent = 'Guardando...';
 
         currentPost.updated_at = new Date().toISOString();
 
-        const existingIdx = allPosts.findIndex(p => p.slug === currentPost.slug || p.id === currentPost.id);
-        if (existingIdx >= 0) {
-          allPosts[existingIdx] = currentPost;
-        } else {
-          allPosts.unshift(currentPost);
-        }
+        try {
+          const res = await fetch('/api/blog', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(currentPost)
+          });
+          const data = await res.json();
+          if (!res.ok || !data.success) {
+            throw new Error(data.error || 'Error al guardar en el servidor');
+          }
 
-        localStorage.setItem('dps_custom_posts', JSON.stringify(allPosts));
+          const existingIdx = allPosts.findIndex(p => p.slug === currentPost.slug || p.id === currentPost.id);
+          if (existingIdx >= 0) {
+            allPosts[existingIdx] = currentPost;
+          } else {
+            allPosts.unshift(currentPost);
+          }
+          localStorage.setItem('dps_custom_posts', JSON.stringify(allPosts));
 
-        setTimeout(() => {
           saveBtn.disabled = false;
           saveBtnText.textContent = 'Guardado';
           setTimeout(() => saveBtnText.textContent = 'Guardar', 2000);
@@ -763,10 +773,15 @@ const categories = BLOG_CATEGORIES;
           if (callback) {
             callback();
           } else if (showRedirect) {
-            alert('¡Artículo guardado exitosamente!');
+            alert('¡Artículo guardado exitosamente en la base de datos!');
             window.location.href = '/admin';
           }
-        }, 400);
+        } catch (err) {
+          console.error('Error al guardar artículo:', err);
+          saveBtn.disabled = false;
+          saveBtnText.textContent = 'Reintentar';
+          alert('Error al guardar el artículo: ' + (err.message || 'Error desconocido'));
+        }
       }
 
       if (saveBtn) {

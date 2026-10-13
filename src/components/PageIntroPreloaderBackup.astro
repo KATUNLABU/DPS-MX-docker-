@@ -448,7 +448,7 @@
 
     // Calcula la coordenada X exacta para que el elemento objetivo quede 100% DEAD CENTER en el viewport
     function calculateCenteredX(elementIndex: number) {
-      const items = tapeStrip.children;
+      const items = tapeStrip!.children;
       if (!items || items.length <= elementIndex) return 0;
       const targetItem = items[elementIndex] as HTMLElement;
       
