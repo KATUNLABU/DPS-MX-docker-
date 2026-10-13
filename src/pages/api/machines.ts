@@ -1,53 +1,90 @@
 import type { APIRoute } from 'astro';
-import { sql } from '../../lib/db';
+import { sql, getMachines } from '../../lib/db';
+import { MACHINES } from '../../data/machines';
+
+async function ensureTableAndSeed() {
+  if (!sql) return;
+  try {
+    await sql`
+      CREATE TABLE IF NOT EXISTS machines (
+        id VARCHAR(255) PRIMARY KEY,
+        name VARCHAR(255) NOT NULL,
+        subtitle TEXT,
+        category VARCHAR(50) NOT NULL,
+        technology TEXT,
+        speed TEXT,
+        resolution TEXT,
+        max_width TEXT,
+        description TEXT,
+        badge VARCHAR(100),
+        image TEXT,
+        pdf_url TEXT,
+        web_url TEXT,
+        video_url TEXT,
+        features JSONB DEFAULT '[]'::jsonb,
+        specs JSONB DEFAULT '[]'::jsonb,
+        industries JSONB DEFAULT '[]'::jsonb,
+        status VARCHAR(50) DEFAULT 'published',
+        gallery JSONB DEFAULT '[]'::jsonb,
+        created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+      );
+    `;
+
+    const count = await sql`SELECT COUNT(*) FROM machines`;
+    if (count[0].count === '0') {
+      for (const m of MACHINES) {
+        await sql`
+          INSERT INTO machines (
+            id, name, subtitle, category, technology, speed, resolution,
+            max_width, description, badge, image, pdf_url, web_url, video_url,
+            features, specs, industries, status, gallery
+          ) VALUES (
+            ${m.id}, ${m.name}, ${m.subtitle || null}, ${m.category}, ${m.technology || null}, ${m.speed || null}, ${m.resolution || null},
+            ${m.maxWidth || null}, ${m.description || null}, ${m.badge || null}, ${m.image || null}, ${m.pdfUrl || null}, ${m.webUrl || null}, ${m.videoUrl || null},
+            ${JSON.stringify(m.features || [])}, ${JSON.stringify(m.specs || [])}, ${JSON.stringify(m.industries || [])},
+            ${m.status || 'published'}, ${JSON.stringify(m.gallery || [])}
+          )
+          ON CONFLICT (id) DO NOTHING
+        `;
+      }
+    }
+  } catch (err) {
+    console.warn('Auto-migración preventiva de machines falló o BD iniciando:', err);
+  }
+}
 
 export const GET: APIRoute = async () => {
-  if (!sql) {
-    return new Response(JSON.stringify({ error: 'Database connection not configured' }), { status: 500 });
-  }
-
   try {
-    const rows = await sql`
-      SELECT 
-        id, name, subtitle, category, technology, speed, resolution, 
-        max_width as "maxWidth", description, badge, image, pdf_url as "pdfUrl", 
-        web_url as "webUrl", video_url as "videoUrl", features, specs, industries, status, gallery
-      FROM machines 
-      ORDER BY created_at ASC
-    `;
-    
-    const formatted = rows.map(r => ({
-      ...r,
-      features: Array.isArray(r.features) ? r.features : (typeof r.features === 'string' ? JSON.parse(r.features) : []),
-      specs: Array.isArray(r.specs) ? r.specs : (typeof r.specs === 'string' ? JSON.parse(r.specs) : []),
-      industries: Array.isArray(r.industries) ? r.industries : (typeof r.industries === 'string' ? JSON.parse(r.industries) : []),
-      gallery: Array.isArray(r.gallery) ? r.gallery : (typeof r.gallery === 'string' ? JSON.parse(r.gallery) : []),
-      status: r.status || 'published'
-    }));
-
-    return new Response(JSON.stringify(formatted), {
+    await ensureTableAndSeed();
+    const machines = await getMachines();
+    return new Response(JSON.stringify(machines), {
       status: 200,
       headers: { 'Content-Type': 'application/json' }
     });
-  } catch (error) {
-    return new Response(JSON.stringify({ error: 'Failed to read machines data' }), { status: 500 });
+  } catch (error: any) {
+    console.error('Error in GET /api/machines, retornando fallback local:', error);
+    return new Response(JSON.stringify(MACHINES), {
+      status: 200,
+      headers: { 'Content-Type': 'application/json' }
+    });
   }
 };
 
 export const POST: APIRoute = async ({ request }) => {
   if (!sql) {
-    return new Response(JSON.stringify({ error: 'Database connection not configured' }), { status: 500 });
+    return new Response(JSON.stringify({ error: 'La base de datos PostgreSQL no está disponible en este momento' }), { status: 500 });
   }
 
   try {
+    await ensureTableAndSeed();
     const body = await request.json();
     const id = body.id || 'machine-' + Date.now();
 
-    // Check if exists
+    // Comprobar existencia
     const existing = await sql`SELECT id FROM machines WHERE id = ${id}`;
 
     if (existing.length > 0) {
-      // Update
+      // Actualizar
       await sql`
         UPDATE machines SET 
           name = ${body.name},
@@ -71,7 +108,7 @@ export const POST: APIRoute = async ({ request }) => {
         WHERE id = ${id}
       `;
     } else {
-      // Insert
+      // Insertar nuevo registro
       await sql`
         INSERT INTO machines (
           id, name, subtitle, category, technology, speed, resolution,
@@ -91,23 +128,24 @@ export const POST: APIRoute = async ({ request }) => {
       status: 200,
       headers: { 'Content-Type': 'application/json' }
     });
-  } catch (error) {
-    console.error(error);
-    return new Response(JSON.stringify({ error: 'Failed to update machine' }), { status: 500 });
+  } catch (error: any) {
+    console.error('Error en POST /api/machines:', error);
+    return new Response(JSON.stringify({ error: error?.message || 'Error al guardar máquina en la base de datos' }), { status: 500 });
   }
 };
 
 export const DELETE: APIRoute = async ({ request }) => {
   if (!sql) {
-    return new Response(JSON.stringify({ error: 'Database connection not configured' }), { status: 500 });
+    return new Response(JSON.stringify({ error: 'La base de datos PostgreSQL no está disponible en este momento' }), { status: 500 });
   }
 
   try {
+    await ensureTableAndSeed();
     const url = new URL(request.url);
     const id = url.searchParams.get('id');
     
     if (!id) {
-      return new Response(JSON.stringify({ error: 'Machine ID is required' }), { status: 400 });
+      return new Response(JSON.stringify({ error: 'El ID de la máquina es obligatorio' }), { status: 400 });
     }
 
     await sql`DELETE FROM machines WHERE id = ${id}`;
@@ -116,7 +154,8 @@ export const DELETE: APIRoute = async ({ request }) => {
       status: 200,
       headers: { 'Content-Type': 'application/json' }
     });
-  } catch (error) {
-    return new Response(JSON.stringify({ error: 'Failed to delete machine' }), { status: 500 });
+  } catch (error: any) {
+    console.error('Error en DELETE /api/machines:', error);
+    return new Response(JSON.stringify({ error: error?.message || 'Error al eliminar máquina' }), { status: 500 });
   }
 };

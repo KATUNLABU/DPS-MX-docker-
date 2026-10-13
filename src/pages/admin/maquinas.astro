@@ -390,9 +390,16 @@ import DpsLogo from '../../components/DpsLogo.astro';
       async function fetchMachines() {
         try {
           const res = await fetch('/api/machines');
-          allMachines = await res.json();
-          renderMachines(allMachines);
-        } catch(e) { }
+          const data = await res.json();
+          if (Array.isArray(data)) {
+            allMachines = data;
+            renderMachines(allMachines);
+          } else {
+            console.error('API /api/machines devolvió error:', data);
+          }
+        } catch(e) {
+          console.error('Error de red al consultar /api/machines:', e);
+        }
       }
 
       function renderMachines(machines) {
@@ -416,7 +423,7 @@ import DpsLogo from '../../components/DpsLogo.astro';
           tr.className = `hover:bg-slate-50/80 transition-colors ${isDraft ? 'opacity-60' : ''}`;
           tr.innerHTML = `
             <td class="p-4 relative">
-              <img src="${m.image || '/default-machine.png'}" class="w-12 h-12 object-contain bg-white rounded border border-slate-200" />
+              <img src="${m.image || '/default-machine.png'}" onerror="this.onerror=null; this.src='/favicon.svg';" class="w-12 h-12 object-contain bg-white rounded border border-slate-200" />
               ${isDraft ? '<span class="absolute top-2 -right-1 bg-amber-100 text-amber-700 text-[8px] font-bold px-1 rounded uppercase">Oculto</span>' : ''}
             </td>
             <td class="p-4 font-bold text-slate-900">${m.name}</td>
