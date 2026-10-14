@@ -16,11 +16,11 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
         CATÁLOGO OFICIAL 2025 - 2026
       </span>
       <h2 class="font-['Plus_Jakarta_Sans',sans-serif] text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
-        Catálogo de Equipamentos ({allMachines.length})
+        Catálogo de Equipos ({allMachines.length})
       </h2>
     </div>
     <p class="max-w-md text-slate-600 text-sm leading-relaxed font-['Space_Grotesk',monospace]">
-      Linha industrial completa: prensas digitais inkjet Memjet® DuraFlex, troqueladoras a laser CO2, lâminas tangenciais e contadores automáticos Katun DPS.
+      Línea industrial completa: prensas digitales inkjet Memjet® DuraFlex, troqueladoras láser CO2, cuchillas tangenciales y contadores automáticos Katun DPS.
     </p>
   </div>
 
@@ -32,25 +32,25 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
         data-category="all" 
         class="cat-filter-btn px-4 py-2 font-['Space_Grotesk',monospace] text-xs font-bold bg-slate-900 text-white shadow-xs transition-all cursor-crosshair rounded-none uppercase"
       >
-        TODOS OS EQUIPAMENTOS ({allMachines.length})
+        TODOS LOS EQUIPOS ({allMachines.length})
       </button>
       <button 
         data-category="impresoras" 
         class="cat-filter-btn px-4 py-2 font-['Space_Grotesk',monospace] text-xs font-medium bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition-all cursor-crosshair rounded-none uppercase"
       >
-        EQUIPAMENTOS INKJET ({impresoras.length})
+        EQUIPOS INKJET ({impresoras.length})
       </button>
       <button 
         data-category="cortadoras" 
         class="cat-filter-btn px-4 py-2 font-['Space_Grotesk',monospace] text-xs font-medium bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition-all cursor-crosshair rounded-none uppercase"
       >
-        CORTADORAS E FINALIZADORAS ({cortadoras.length})
+        CORTADORAS Y FINALIZADORAS ({cortadoras.length})
       </button>
       <button 
         data-category="especiales" 
         class="cat-filter-btn px-4 py-2 font-['Space_Grotesk',monospace] text-xs font-medium bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition-all cursor-crosshair rounded-none uppercase"
       >
-        CONTADOR ROLO A ROLO ({especiales.length})
+        CONTADOR ROLLO A ROLLO ({especiales.length})
       </button>
     </div>
 
@@ -60,7 +60,7 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
       <input 
         type="text" 
         id="search-input" 
-        placeholder="Buscar equipamento ou tecnologia..." 
+        placeholder="Buscar equipo o tecnología..." 
         class="w-full pl-10 pr-4 py-2 text-xs bg-white border border-slate-200 focus:ring-2 focus:ring-[#00aeef] focus:outline-none placeholder:text-slate-400 font-['Space_Grotesk',monospace] rounded-none cursor-crosshair"
       />
     </div>
@@ -76,10 +76,10 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
       </div>
       <div>
         <h3 class="font-['Plus_Jakarta_Sans',sans-serif] text-2xl font-extrabold text-slate-900 tracking-tight uppercase">
-          EQUIPAMENTOS INKJET
+          EQUIPOS INKJET
         </h3>
         <span class="font-['Space_Grotesk',monospace] text-xs font-semibold text-[#00aeef] uppercase">
-          {impresoras.length} EQUIPAMENTOS • MEMJET® DURAFLEX® • TINTAS PIGMENTADAS • LED HD • PIEZOELÉTRICO UV
+          {impresoras.length} EQUIPOS • MEMJET® DURAFLEX® • TINTAS PIGMENTADAS • LED HD • PIEZOELÉCTRICO UV
         </span>
       </div>
     </div>
@@ -110,7 +110,7 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
               <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
 
               <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-md text-slate-900 text-[10px] font-['Space_Grotesk',monospace] font-bold px-2.5 py-1 shadow-xs rounded-none border border-slate-200 uppercase">
-                EQUIPAMENTO INKJET
+                EQUIPO INKJET
               </span>
 
               {machine.badge && (
@@ -134,19 +134,19 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
               <!-- Key Specs Pill Table -->
               <div class="grid grid-cols-2 gap-2 p-3 bg-slate-50 border border-slate-100 text-[11px] font-['Space_Grotesk',monospace] rounded-none">
                 <div>
-                  <span class="text-slate-400 block text-[10px]">TECNOLOGIA</span>
+                  <span class="text-slate-400 block text-[10px]">TECNOLOGÍA</span>
                   <span class="font-semibold text-slate-800 truncate block">{machine.technology}</span>
                 </div>
                 <div>
-                  <span class="text-slate-400 block text-[10px]">VELOCIDADE</span>
+                  <span class="text-slate-400 block text-[10px]">VELOCIDAD</span>
                   <span class="font-semibold text-[#00aeef] truncate block">{machine.speed}</span>
                 </div>
                 <div>
-                  <span class="text-slate-400 block text-[10px]">RESOLUÇÃO</span>
+                  <span class="text-slate-400 block text-[10px]">RESOLUCIÓN</span>
                   <span class="font-semibold text-slate-800 truncate block">{machine.resolution}</span>
                 </div>
                 <div>
-                  <span class="text-slate-400 block text-[10px]">LARGURA MÁX</span>
+                  <span class="text-slate-400 block text-[10px]">ANCHO MÁX</span>
                   <span class="font-semibold text-slate-800 truncate block">{machine.maxWidth}</span>
                 </div>
               </div>
@@ -160,29 +160,29 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
           <!-- Card Actions -->
           <div class="px-6 pb-6 pt-2 flex flex-col gap-2 relative z-10">
             <a 
-              href={`https://wa.me/5511945222069?text=Ol%C3%A1%20C%C3%A1ssio%2C%20tenho%20interesse%20em%20uma%20cota%C3%A7%C3%A3o%20do%20equipamento%20${encodeURIComponent(machine.name)}`}
+              href={`https://wa.me/5214492133887?text=Hola%2C%20tengo%20inter%C3%A9s%20en%20una%20cotizaci%C3%B3n%20del%20equipo%20${encodeURIComponent(machine.name)}`}
               target="_blank"
               rel="noopener"
               class="w-full bg-[#00aeef] hover:bg-[#0096d1] text-white text-xs font-bold py-2.5 px-3 transition-colors flex items-center justify-center gap-1.5 cursor-crosshair shadow-xs rounded-none uppercase font-['Space_Grotesk',monospace]"
             >
               <span class="material-symbols-outlined text-sm">chat</span>
-              <span>COTAR COM CÁSSIO (WHATSAPP)</span>
+              <span>COTIZAR POR WHATSAPP</span>
             </a>
 
             <div class="flex gap-2">
               <a 
                 href={`/solucion/${machine.id}`}
                 class="flex-1 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold py-2.5 px-3 transition-colors flex items-center justify-center gap-1 cursor-crosshair shadow-xs rounded-none font-['Space_Grotesk',monospace] uppercase"
-                title="Detalhes Técnicos"
+                title="Detalles Técnicos"
               >
-                <span>DETALHES</span>
+                <span>DETALLES</span>
                 <span class="material-symbols-outlined text-xs">arrow_forward</span>
               </a>
 
               <button 
                 class="open-modal-btn px-3 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold py-2.5 transition-colors flex items-center justify-center gap-1 cursor-crosshair rounded-none"
                 data-id={machine.id}
-                title="Visualização Rápida"
+                title="Vista Rápida"
               >
                 <span class="material-symbols-outlined text-sm">visibility</span>
               </button>
@@ -192,7 +192,7 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
                 target="_blank" 
                 rel="noopener"
                 class="bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold py-2.5 px-3 transition-colors flex items-center justify-center gap-1 cursor-crosshair rounded-none uppercase font-['Space_Grotesk',monospace]"
-                title="Baixar Ficha Técnica em PDF"
+                title="Descargar Ficha Técnica en PDF"
               >
                 <span class="material-symbols-outlined text-sm text-rose-500">picture_as_pdf</span>
                 <span>PDF</span>
@@ -214,10 +214,10 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
       </div>
       <div>
         <h3 class="font-['Plus_Jakarta_Sans',sans-serif] text-2xl font-extrabold text-slate-900 tracking-tight uppercase">
-          CORTADORAS E FINALIZADORAS DE RÓTULOS
+          CORTADORAS Y FINALIZADORAS DE ETIQUETAS
         </h3>
         <span class="font-['Space_Grotesk',monospace] text-xs font-semibold text-[#e11d48] uppercase">
-          {cortadoras.length} EQUIPAMENTOS • LÂMINA TANGENCIAL • CORTE A LASER CO2 • MULTI-LÂMINAS • EM FOLHA B3
+          {cortadoras.length} EQUIPOS • CUCHILLA TANGENCIAL • CORTE LÁSER CO2 • MULTI-CUCHILLAS • EN HOJA B3
         </span>
       </div>
     </div>
@@ -269,19 +269,19 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
 
               <div class="grid grid-cols-2 gap-2 p-3 bg-slate-50 border border-slate-100 text-[11px] font-['Space_Grotesk',monospace] rounded-none">
                 <div>
-                  <span class="text-slate-400 block text-[10px]">TECNOLOGIA</span>
+                  <span class="text-slate-400 block text-[10px]">TECNOLOGÍA</span>
                   <span class="font-semibold text-slate-800 truncate block">{machine.technology}</span>
                 </div>
                 <div>
-                  <span class="text-slate-400 block text-[10px]">VELOCIDADE</span>
+                  <span class="text-slate-400 block text-[10px]">VELOCIDAD</span>
                   <span class="font-semibold text-[#e11d48] truncate block">{machine.speed}</span>
                 </div>
                 <div>
-                  <span class="text-slate-400 block text-[10px]">PRECISÃO</span>
+                  <span class="text-slate-400 block text-[10px]">PRECISIÓN</span>
                   <span class="font-semibold text-slate-800 truncate block">{machine.resolution}</span>
                 </div>
                 <div>
-                  <span class="text-slate-400 block text-[10px]">LARGURA MÁX</span>
+                  <span class="text-slate-400 block text-[10px]">ANCHO MÁX</span>
                   <span class="font-semibold text-slate-800 truncate block">{machine.maxWidth}</span>
                 </div>
               </div>
@@ -294,29 +294,29 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
 
           <div class="px-6 pb-6 pt-2 flex flex-col gap-2 relative z-10">
             <a 
-              href={`https://wa.me/5511945222069?text=Ol%C3%A1%20C%C3%A1ssio%2C%20tenho%20interesse%20em%20uma%20cota%C3%A7%C3%A3o%20do%20equipamento%20${encodeURIComponent(machine.name)}`}
+              href={`https://wa.me/5214492133887?text=Hola%2C%20tengo%20inter%C3%A9s%20en%20una%20cotizaci%C3%B3n%20del%20equipo%20${encodeURIComponent(machine.name)}`}
               target="_blank"
               rel="noopener"
               class="w-full bg-[#e11d48] hover:bg-[#be123c] text-white text-xs font-bold py-2.5 px-3 transition-colors flex items-center justify-center gap-1.5 cursor-crosshair shadow-xs rounded-none uppercase font-['Space_Grotesk',monospace]"
             >
               <span class="material-symbols-outlined text-sm">chat</span>
-              <span>COTAR COM CÁSSIO (WHATSAPP)</span>
+              <span>COTIZAR POR WHATSAPP</span>
             </a>
 
             <div class="flex gap-2">
               <a 
                 href={`/solucion/${machine.id}`}
                 class="flex-1 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold py-2.5 px-3 transition-colors flex items-center justify-center gap-1 cursor-crosshair shadow-xs rounded-none font-['Space_Grotesk',monospace] uppercase"
-                title="Detalhes Técnicos"
+                title="Detalles Técnicos"
               >
-                <span>DETALHES</span>
+                <span>DETALLES</span>
                 <span class="material-symbols-outlined text-xs">arrow_forward</span>
               </a>
 
               <button 
                 class="open-modal-btn px-3 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold py-2.5 transition-colors flex items-center justify-center gap-1 cursor-crosshair rounded-none"
                 data-id={machine.id}
-                title="Visualização Rápida"
+                title="Vista Rápida"
               >
                 <span class="material-symbols-outlined text-sm">visibility</span>
               </button>
@@ -326,7 +326,7 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
                 target="_blank" 
                 rel="noopener"
                 class="bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold py-2.5 px-3 transition-colors flex items-center justify-center gap-1 cursor-crosshair rounded-none uppercase font-['Space_Grotesk',monospace]"
-                title="Baixar Ficha Técnica em PDF"
+                title="Descargar Ficha Técnica en PDF"
               >
                 <span class="material-symbols-outlined text-sm text-rose-500">picture_as_pdf</span>
                 <span>PDF</span>
@@ -348,10 +348,10 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
       </div>
       <div>
         <h3 class="font-['Plus_Jakarta_Sans',sans-serif] text-2xl font-extrabold text-slate-900 tracking-tight uppercase">
-          CONTADOR AUTOMÁTICO DE RÓTULOS ROLO A ROLO
+          CONTADOR AUTOMÁTICO DE ETIQUETAS ROLLO A ROLLO
         </h3>
         <span class="font-['Space_Grotesk',monospace] text-xs font-semibold text-[#f59e0b] uppercase">
-          {especiales.length} EQUIPAMENTO • SENSOR ULTRASSÔNICO & FOTOELÉTRICO • CONTAGEM EM ALTA VELOCIDADE
+          {especiales.length} EQUIPO • SENSOR ULTRASÓNICO & FOTOELÉCTRICO • CONTEO EN ALTA VELOCIDAD
         </span>
       </div>
     </div>
@@ -381,7 +381,7 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
               <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
 
               <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-md text-slate-900 text-[10px] font-['Space_Grotesk',monospace] font-bold px-2.5 py-1 shadow-xs rounded-none border border-slate-200 uppercase">
-                CONTADOR ROLO A ROLO
+                CONTADOR ROLLO A ROLLO
               </span>
 
               {machine.badge && (
@@ -403,19 +403,19 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
 
               <div class="grid grid-cols-2 gap-2 p-3 bg-slate-50 border border-slate-100 text-[11px] font-['Space_Grotesk',monospace] rounded-none">
                 <div>
-                  <span class="text-slate-400 block text-[10px]">TECNOLOGIA</span>
+                  <span class="text-slate-400 block text-[10px]">TECNOLOGÍA</span>
                   <span class="font-semibold text-slate-800 truncate block">{machine.technology}</span>
                 </div>
                 <div>
-                  <span class="text-slate-400 block text-[10px]">VELOCIDADE</span>
+                  <span class="text-slate-400 block text-[10px]">VELOCIDAD</span>
                   <span class="font-semibold text-[#f59e0b] truncate block">{machine.speed}</span>
                 </div>
                 <div>
-                  <span class="text-slate-400 block text-[10px]">PRECISÃO</span>
+                  <span class="text-slate-400 block text-[10px]">PRECISIÓN</span>
                   <span class="font-semibold text-slate-800 truncate block">{machine.resolution}</span>
                 </div>
                 <div>
-                  <span class="text-slate-400 block text-[10px]">LARGURA MÁX</span>
+                  <span class="text-slate-400 block text-[10px]">ANCHO MÁX</span>
                   <span class="font-semibold text-slate-800 truncate block">{machine.maxWidth}</span>
                 </div>
               </div>
@@ -428,29 +428,29 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
 
           <div class="px-6 pb-6 pt-2 flex flex-col gap-2 relative z-10">
             <a 
-              href={`https://wa.me/5511945222069?text=Ol%C3%A1%20C%C3%A1ssio%2C%20tenho%20interesse%20em%20uma%20cota%C3%A7%C3%A3o%20do%20equipamento%20${encodeURIComponent(machine.name)}`}
+              href={`https://wa.me/5214492133887?text=Hola%2C%20tengo%20inter%C3%A9s%20en%20una%20cotizaci%C3%B3n%20del%20equipo%20${encodeURIComponent(machine.name)}`}
               target="_blank"
               rel="noopener"
               class="w-full bg-[#f59e0b] hover:bg-[#d97706] text-white text-xs font-bold py-2.5 px-3 transition-colors flex items-center justify-center gap-1.5 cursor-crosshair shadow-xs rounded-none uppercase font-['Space_Grotesk',monospace]"
             >
               <span class="material-symbols-outlined text-sm">chat</span>
-              <span>COTAR COM CÁSSIO (WHATSAPP)</span>
+              <span>COTIZAR POR WHATSAPP</span>
             </a>
 
             <div class="flex gap-2">
               <a 
                 href={`/solucion/${machine.id}`}
                 class="flex-1 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold py-2.5 px-3 transition-colors flex items-center justify-center gap-1 cursor-crosshair shadow-xs rounded-none font-['Space_Grotesk',monospace] uppercase"
-                title="Detalhes Técnicos"
+                title="Detalles Técnicos"
               >
-                <span>DETALHES</span>
+                <span>DETALLES</span>
                 <span class="material-symbols-outlined text-xs">arrow_forward</span>
               </a>
 
               <button 
                 class="open-modal-btn px-3 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold py-2.5 transition-colors flex items-center justify-center gap-1 cursor-crosshair rounded-none"
                 data-id={machine.id}
-                title="Visualização Rápida"
+                title="Vista Rápida"
               >
                 <span class="material-symbols-outlined text-sm">visibility</span>
               </button>
@@ -460,7 +460,7 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
                 target="_blank" 
                 rel="noopener"
                 class="bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold py-2.5 px-3 transition-colors flex items-center justify-center gap-1 cursor-crosshair rounded-none uppercase font-['Space_Grotesk',monospace]"
-                title="Baixar Ficha Técnica em PDF"
+                title="Descargar Ficha Técnica en PDF"
               >
                 <span class="material-symbols-outlined text-sm text-rose-500">picture_as_pdf</span>
                 <span>PDF</span>
@@ -505,10 +505,10 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
         </div>
         <div class="flex flex-wrap gap-2">
           <a id="modal-wa-link" href="#" target="_blank" rel="noopener" class="bg-[#00aeef] text-white text-xs font-semibold px-4 py-2 hover:bg-[#0096d1] transition-colors flex items-center gap-1.5 rounded-none cursor-crosshair uppercase">
-            <span class="material-symbols-outlined text-sm">chat</span> COTAR NO WHATSAPP
+            <span class="material-symbols-outlined text-sm">chat</span> COTIZAR POR WHATSAPP
           </a>
           <a id="modal-pdf-link" href="#" target="_blank" rel="noopener" class="bg-slate-900 text-white text-xs font-semibold px-4 py-2 hover:bg-[#00aeef] transition-colors flex items-center gap-1.5 rounded-none cursor-crosshair uppercase">
-            <span class="material-symbols-outlined text-sm">download</span> BAIXAR PDF
+            <span class="material-symbols-outlined text-sm">download</span> DESCARGAR PDF
           </a>
         </div>
       </div>
@@ -516,7 +516,7 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
       <!-- Specs Grid Table -->
       <div>
         <h4 class="font-['Plus_Jakarta_Sans',sans-serif] text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
-          <span class="material-symbols-outlined text-[#00aeef]">tune</span> Especificações Técnicas
+          <span class="material-symbols-outlined text-[#00aeef]">tune</span> Especificaciones Técnicas
         </h4>
         <div class="border border-slate-200 divide-y divide-slate-100 bg-slate-50 font-['Space_Grotesk',monospace] text-xs rounded-none" id="modal-specs-table">
           <!-- Dynamically populated -->
@@ -526,7 +526,7 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
       <!-- Features List -->
       <div>
         <h4 class="font-['Plus_Jakarta_Sans',sans-serif] text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
-          <span class="material-symbols-outlined text-emerald-500">check_circle</span> Diferenciais e Recursos
+          <span class="material-symbols-outlined text-emerald-500">check_circle</span> Diferenciales y Recursos
         </h4>
         <ul class="space-y-2 font-['Space_Grotesk',monospace] text-xs" id="modal-features-list">
           <!-- Dynamically populated -->
@@ -536,7 +536,7 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
       <!-- Target Industries Tags -->
       <div>
         <h4 class="font-['Plus_Jakarta_Sans',sans-serif] text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
-          <span class="material-symbols-outlined text-amber-500">domain</span> Aplicações & Setores
+          <span class="material-symbols-outlined text-amber-500">domain</span> Aplicaciones & Sectores
         </h4>
         <div class="flex flex-wrap gap-2" id="modal-industries-list">
           <!-- Dynamically populated -->
@@ -621,12 +621,12 @@ const especiales = allMachines.filter(m => m.category === 'especiales');
 
         document.getElementById('modal-title').textContent = machine.name;
         document.getElementById('modal-subtitle').textContent = machine.subtitle;
-        document.getElementById('modal-tech').textContent = `TECNOLOGIA: ${machine.technology} | RES: ${machine.resolution}`;
+        document.getElementById('modal-tech').textContent = `TECNOLOGÍA: ${machine.technology} | RES: ${machine.resolution}`;
         document.getElementById('modal-category').textContent = `FICHA TÉCNICA - ${machine.category.toUpperCase()}`;
         document.getElementById('modal-pdf-link').setAttribute('href', machine.pdfUrl);
 
         if (modalWaLink) {
-          const waUrl = `https://wa.me/5511945222069?text=${encodeURIComponent(`Olá Cássio, gostaria de uma cotação para o equipamento ${machine.name}`)}`;
+          const waUrl = `https://wa.me/5214492133887?text=${encodeURIComponent(`Hola, quisiera una cotización para el equipo ${machine.name}`)}`;
           modalWaLink.setAttribute('href', waUrl);
         }
 

@@ -1,4 +1,4 @@
-﻿import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { MACHINES, type Machine } from '../data/machines';
 
 // Configuração de URL e ANON KEY
@@ -39,77 +39,77 @@ export interface CatalogData {
   product_slug?: string;
 }
 
-// Fallback de Indústrias locais em Português
+// Catálogo de Industrias locales en Español (México)
 export const LOCAL_INDUSTRIES: IndustryData[] = [
   {
     slug: 'bebidas',
-    title: 'Indústria de Bebidas',
-    tag: 'VINHO, CERVEJA & DESTILADOS',
+    title: 'Industria de Bebidas',
+    tag: 'VINO, CERVEZA & DESTILADOS',
     icon: 'wine_bar',
     image: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80',
-    description: 'Ampla variedade em tecnologia digital de impressão de rótulos que permite aos convertedores e marcas produzir facilmente seus próprios rótulos para vinhos, cervejas artesanais e destilados. Materiais especiais com textura, resistência total à umidade, condensação e balde de gelo, sem quantidades mínimas de tiragem.',
-    subsections: ['Vinho e Cerveja Artesanal', 'Sem Pedido Mínimo (Zero Clichê)', 'Substratos Especiais e Texturizados', 'Resistência a Umidade e Gelo'],
+    description: 'Amplia variedad en tecnología digital de impresión de etiquetas que permite a convertidores y marcas producir fácilmente sus propias etiquetas para vinos, cervezas artesanales y destilados. Materiales especiales con textura, resistencia total a humedad, condensación y cubeta de hielo, sin requerir tirajes mínimos.',
+    subsections: ['Vino y Cerveza Artesanal', 'Sin Pedido Mínimo (Cero Clichés/Suajes)', 'Sustratos Especiales y Texturizados', 'Resistencia a Humedad y Hielo'],
     recommendedMachines: ['ArrowJet Aqua 330R', 'VIP Color VP660', 'Katun DPS LT330']
   },
   {
     slug: 'quimica',
-    title: 'Indústria Química e GHS',
-    tag: 'ROTULAGEM GHS & BS5609',
+    title: 'Industria Química y GHS',
+    tag: 'ETIQUETADO GHS & BS5609',
     icon: 'science',
     image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80',
-    description: 'A impressão digital de rótulos químicos oferece agilidade imediata para adaptação às normas regulatórias globais GHS e BS5609. Tintas aquosas pigmentadas com resistência extrema a solventes, óleos e intempéries, mantendo vivacidade de cor e legibilidade crítica.',
-    subsections: ['Rótulos para Químicos e Lubrificantes', 'Embalagens Flexíveis', 'Conformidade GHS e Normas Internacionais', 'Tintas Pigmentadas de Alta Resistência'],
+    description: 'La impresión digital de etiquetas químicas ofrece agilidad inmediata para adaptarse a las normativas regulatorias globales GHS y BS5609. Tintas acuosas pigmentadas con resistencia extrema a solventes, aceites y condiciones climáticas severas, manteniendo una legibilidad impecable.',
+    subsections: ['Etiquetas para Químicos y Lubricantes', 'Empaque Flexible', 'Cumplimiento GHS y Normas Internacionales', 'Tintas Pigmentadas de Alta Resistencia'],
     recommendedMachines: ['ArrowJet Aqua 330R', 'Taurus 35 PL Plus Laser CO2', 'Arrow EzCut 350R']
   },
   {
     slug: 'alimentos',
-    title: 'Alimentos e Embalagens Flexíveis',
-    tag: 'EMBALAGENS FLEXÍVEIS & POUCH',
+    title: 'Alimentos y Empaque Flexible',
+    tag: 'EMPAQUE FLEXIBLE & POUCH',
     icon: 'shopping_bag',
     image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80',
-    description: 'Soluções completas para produção de rótulos alimentícios e embalagens flexíveis (sachês, stand-up pouch e bolsas Mylar). Impressão de alta resolução compatível com normas de contato indireto e integração com linhas de envase.',
-    subsections: ['Embalagens de Alimentos e Café', 'Bolsas Mylar e Sachês Flexíveis', 'Tintas Homologadas para Contato Indireto', 'Integração com Equipamentos VFFS / HFFS'],
+    description: 'Soluciones integrales para producción de etiquetas de alimentos y empaques flexibles (sobres, stand-up pouch y bolsas Mylar). Impresión de alta resolución compatible con normativas de contacto indirecto e integración directa con líneas de envasado.',
+    subsections: ['Empaques de Alimentos y Café', 'Bolsas Mylar y Sobres Flexibles', 'Tintas Certificadas para Contacto Indirecto', 'Integración con Equipos VFFS / HFFS'],
     recommendedMachines: ['Katun DPS KLT3', 'Gemini 40', 'VIP Color VP660']
   },
   {
-    slug: 'produtos-varios',
-    title: 'Produtos Gerais & Sob Demanda',
-    tag: 'ON-DEMAND & CURTAS TIRAGENS',
+    slug: 'productos-varios',
+    title: 'Productos Generales & Bajo Demanda',
+    tag: 'BAJO DEMANDA & TIRAJES CORTOS',
     icon: 'inventory_2',
     image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80',
-    description: 'Imprima exatamente o que você precisa sob demanda, de 1 rótulo a 50.000 unidades, eliminando custos de estoque e desperdício de material obsoleto. Flexibilidade para campanhas promocionais, personalização e múltiplos SKUs.',
-    subsections: ['Rótulos para Embalagens Comerciais', 'Rotulagem Logística e Varejo', 'Produção Rápida In-House', 'Flexibilidade de 1 a 50.000 Unidades'],
+    description: 'Imprime exactamente lo que necesitas bajo demanda, desde 1 etiqueta hasta 50,000 unidades, eliminando costos de almacenamiento y desperdicio de material obsoleto. Flexibilidad total para promociones, personalización y múltiples códigos SKU.',
+    subsections: ['Etiquetas para Empaque Comercial', 'Etiquetado Logístico y Retail', 'Producción Rápida In-House', 'Flexibilidad de 1 a 50,000 Unidades'],
     recommendedMachines: ['VIP Color VP660', 'Katun DPS LT330', 'Aries 35 PL']
   },
   {
     slug: 'farmaceutica',
-    title: 'Indústria Farmacêutica & Saúde',
-    tag: 'RASTREABILIDADE & CÓDIGO QR',
+    title: 'Industria Farmacéutica & Salud',
+    tag: 'TRAZABILIDAD & CÓDIGO QR',
     icon: 'medication',
     image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80',
-    description: 'Microimpressão em alta resolução para frascos, ampolas e caixas, com controle rigoroso de rastreabilidade, códigos 2D Datamatrix e QR codes dinâmicos. Sistemas de corte com precisão micrométrica e laminação protetora.',
-    subsections: ['Rastreabilidade e Serialização QR', 'Micropolimento e Laminação Protetora', 'Otimização de Inventário Farmacêutico', 'Conformidade Regulatória GXP'],
-    recommendedMachines: ['VIP Color VP660', 'Taurus 35 PL Plus Laser CO2', 'Contador Automático de Rótulos Rolo a Rolo']
+    description: 'Microimpresión en alta resolución para frascos, ampolletas y cajas, con control estricto de trazabilidad, códigos 2D Datamatrix y códigos QR dinámicos. Sistemas de corte con precisión micrométrica y laminación protectora.',
+    subsections: ['Trazabilidad y Serialización QR', 'Microlaminación Protectora', 'Optimización de Inventario Farmacéutico', 'Cumplimiento Regulatorio GXP'],
+    recommendedMachines: ['VIP Color VP660', 'Taurus 35 PL Plus Laser CO2', 'Contador Automático de Etiquetas Rollo a Rollo']
   },
   {
     slug: 'grafica',
-    title: 'Indústria Gráfica & Sinalização',
-    tag: 'SINALIZAÇÃO & MATERIAIS ESPECIAIS',
+    title: 'Industria Gráfica & Señalización',
+    tag: 'SEÑALIZACIÓN & MATERIALES ESPECIALES',
     icon: 'palette',
     image: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80',
-    description: 'Sistemas industriais para produção gráfica em substratos adesivos, vinil, papéis fotográficos e filmes especiais. Alta produtividade com corte digital de precisão sem matriz mecânica.',
-    subsections: ['Sinalização e Comunicação Visual', 'Rótulos Técnicos Industriais', 'Substratos Especiais e Películas Metalizadas', 'Corte Digital Tangencial e Semi-Rotativo'],
+    description: 'Sistemas industriales para producción gráfica en sustratos adhesivos, vinil, papeles fotográficos y películas especiales. Alta productividad con corte digital de precisión sin necesidad de troqueles mecánicos.',
+    subsections: ['Señalización y Comunicación Visual', 'Etiquetas Técnicas Industriales', 'Sustratos Especiales y Películas Metalizadas', 'Corte Digital Tangencial y Semirrotativo'],
     recommendedMachines: ['Katun DPS KLT3', 'Arrow EzCut 330 RX', 'Katun DPS LT330']
   },
   {
     slug: 'fabricacao',
-    title: 'Manufatura & Indústria Geral',
+    title: 'Manufactura & Industria General',
     tag: 'NORMAS OSHA, UL, GHS, ANSI',
     icon: 'precision_manufacturing',
     image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
-    description: 'Sistemas robustos para criação de etiquetas duráveis para identificação de patrimônio, equipamentos elétricos, chicotes e painéis de controle, com certificação para as normas mais exigentes de durabilidade térmica e química.',
-    subsections: ['Etiquetas Técnicas para Equipamentos', 'Certificações UL, OSHA, ANSI', 'Operação Contínua 24/7', 'Prensas Digitais e Cortadoras Industriais'],
-    recommendedMachines: ['ArrowJet Aqua 330R', 'Katun DPS LT330', 'Cortadora de Rótulos por Folha LC 350 PM']
+    description: 'Sistemas robustos para la creación de etiquetas durables para identificación de activos, equipos eléctricos, arneses y paneles de control, con certificación para las normas más exigentes de durabilidad térmica y química.',
+    subsections: ['Etiquetas Técnicas para Equipos', 'Certificaciones UL, OSHA, ANSI', 'Operación Continua 24/7', 'Prensas Digitales y Cortadoras Industriales'],
+    recommendedMachines: ['ArrowJet Aqua 330R', 'Katun DPS LT330', 'Cortadora de Etiquetas en Hoja LC 350 PM']
   }
 ];
 

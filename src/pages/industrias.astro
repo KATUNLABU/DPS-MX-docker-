@@ -9,8 +9,8 @@ const industries = await getIndustries();
 ---
 
 <Layout 
-  title="Soluções por Setor Industrial - KATUN DPS"
-  description="Tecnologia de impressão digital de rótulos e embalagens flexíveis para bebidas, químicos GHS, alimentos, farmacêutica, gráfica e manufatura industrial no Brasil e América Latina."
+  title="Soluciones por Sector Industrial - KATUN DPS México"
+  description="Tecnología de impresión digital de etiquetas y empaques flexibles para bebidas, químicos GHS, alimentos, farmacéutica, gráfica y manufactura industrial en México y América Latina."
 >
   <Header />
 
@@ -23,16 +23,16 @@ const industries = await getIndustries();
 
       <div class="max-w-7xl mx-auto text-center relative z-10">
         <span class="font-['Space_Grotesk',monospace] text-xs font-bold px-3.5 py-1.5 bg-[#00aeef]/20 text-[#00aeef] border border-[#00aeef]/30 inline-block mb-4 uppercase tracking-widest rounded-none">
-          TECNOLOGIA DE ADAPTAÇÃO SETORIAL
+          TECNOLOGÍA DE ADAPTACIÓN SECTORIAL
         </span>
         <h1 class="font-['Plus_Jakarta_Sans',sans-serif] text-4xl sm:text-6xl font-extrabold text-white tracking-tight mb-6 leading-tight">
-          Soluções de Impressão para <br/>
+          Soluciones de Impresión para <br/>
           <span class="bg-gradient-to-r from-[#00aeef] via-[#f59e0b] to-[#e11d48] bg-clip-text text-transparent">
             Cada Segmento Industrial
           </span>
         </h1>
         <p class="text-slate-300 max-w-3xl mx-auto text-sm sm:text-base font-['Space_Grotesk',monospace] leading-relaxed">
-          De tiragens sob demanda para cervejarias e vinícolas até rótulos químicos ultrarresistentes BS5609 e embalagens flexíveis pouch/Mylar. Encontre a tecnologia exata para a sua operação.
+          De tiradas bajo demanda para cervecerías y vitivinícolas hasta etiquetas químicas ultrarresistentes BS5609 y empaques flexibles pouch/Mylar. Encuentre la tecnología exacta para su operación.
         </p>
 
         <!-- Quick Filter Badges / Navigation Tabs -->
@@ -80,7 +80,7 @@ const industries = await getIndustries();
               <div class="absolute bottom-6 left-6 right-6 text-white space-y-2">
                 <div class="flex items-center gap-2 text-[#00aeef]">
                   <span class="material-symbols-outlined text-3xl">{ind.icon}</span>
-                  <span class="font-['Space_Grotesk',monospace] text-xs font-bold uppercase tracking-wider">SETOR #{index + 1}</span>
+                  <span class="font-['Space_Grotesk',monospace] text-xs font-bold uppercase tracking-wider">SECTOR #{index + 1}</span>
                 </div>
                 <h2 class="font-['Plus_Jakarta_Sans',sans-serif] text-2xl sm:text-3xl font-extrabold text-white">
                   {ind.title}
@@ -95,7 +95,7 @@ const industries = await getIndustries();
               <div class="space-y-4">
                 <h3 class="font-['Plus_Jakarta_Sans',sans-serif] text-xl font-bold text-slate-900 border-b border-slate-100 pb-3 flex items-center gap-2">
                   <span class="w-2 h-2 bg-[#00aeef] inline-block"></span>
-                  Requisitos Técnicos e Vantagens Competitivas
+                  Requisitos Técnicos y Ventajas Competitivas
                 </h3>
                 
                 <p class="text-slate-700 text-sm sm:text-base leading-relaxed font-['Space_Grotesk',monospace]">
@@ -107,7 +107,7 @@ const industries = await getIndustries();
               {ind.subsections && ind.subsections.length > 0 && (
                 <div class="space-y-3 bg-slate-50 p-4 border border-slate-200 rounded-none">
                   <span class="font-['Space_Grotesk',monospace] text-xs font-bold text-slate-500 uppercase tracking-wider block">
-                    DESTAQUES E APLICAÇÕES ESPECÍFICAS:
+                    DESTACADOS Y APLICACIONES ESPECÍFICAS:
                   </span>
                   <div class="flex flex-wrap gap-2">
                     {ind.subsections.map(sub => (
@@ -124,7 +124,7 @@ const industries = await getIndustries();
               {ind.recommendedMachines && ind.recommendedMachines.length > 0 && (
                 <div class="space-y-3 pt-2">
                   <span class="font-['Space_Grotesk',monospace] text-xs font-bold text-slate-900 uppercase tracking-wider block">
-                    TECNOLOGIAS HOMOLOGADAS KATUN DPS:
+                    TECNOLOGÍAS HOMOLOGADAS KATUN DPS:
                   </span>
                   <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     {ind.recommendedMachines.map(machineName => {
@@ -138,7 +138,7 @@ const industries = await getIndustries();
                             {machineName}
                           </div>
                           <div class="mt-2 text-[10px] text-slate-500 font-['Space_Grotesk',monospace] flex items-center gap-1">
-                            Ver Especificações <span class="material-symbols-outlined text-[12px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+                            Ver Especificaciones <span class="material-symbols-outlined text-[12px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
                           </div>
                         </a>
                       );
@@ -150,20 +150,20 @@ const industries = await getIndustries();
               <!-- Action Bar -->
               <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
                 <a 
-                  href={`https://wa.me/5511945222069?text=Ol%C3%A1%20C%C3%A1ssio%2C%20tenho%20interesse%20em%20uma%20solu%C3%A7%C3%A3o%20Katun%20DPS%20para%20o%20setor%20${encodeURIComponent(ind.title)}`}
+                  href={`https://wa.me/5214492133887?text=Hola%2C%20tengo%20inter%C3%A9s%20en%20una%20soluci%C3%B3n%20Katun%20DPS%20para%20el%20sector%20${encodeURIComponent(ind.title)}`}
                   target="_blank" 
                   rel="noopener" 
                   class="w-full sm:w-auto bg-slate-900 hover:bg-[#00aeef] text-white text-xs font-bold font-['Space_Grotesk',monospace] px-5 py-3 transition-colors flex items-center justify-center gap-2 shadow-xs rounded-none uppercase"
                 >
                   <span class="material-symbols-outlined text-base">chat</span>
-                  COTAR SOLUÇÃO COM CÁSSIO (WHATSAPP)
+                  COTIZAR POR WHATSAPP
                 </a>
 
                 <a 
                   href="/contacto" 
                   class="text-xs font-bold text-slate-600 hover:text-[#00aeef] font-['Space_Grotesk',monospace] flex items-center gap-1 transition-colors uppercase"
                 >
-                  SOLICITAR AMOSTRA IMPRESSA <span class="material-symbols-outlined text-sm">navigate_next</span>
+                  SOLICITAR MUESTRA IMPRESA <span class="material-symbols-outlined text-sm">navigate_next</span>
                 </a>
               </div>
 
@@ -179,13 +179,13 @@ const industries = await getIndustries();
       <div class="bg-gradient-to-r from-slate-900 via-slate-850 to-slate-900 border border-slate-800 p-8 sm:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 shadow-xl rounded-none">
         <div class="space-y-3 text-center md:text-left">
           <span class="font-['Space_Grotesk',monospace] text-xs font-bold text-[#00aeef] uppercase tracking-wider">
-            NÃO ENCONTROU SUA APLICAÇÃO ESPECÍFICA?
+            ¿NO ENCONTRÓ SU APLICACIÓN ESPECÍFICA?
           </span>
           <h2 class="font-['Plus_Jakarta_Sans',sans-serif] text-2xl sm:text-3xl font-extrabold text-white">
-            Desenvolvemos Soluções Sob Medida
+            Desarrollamos Soluciones a la Medida
           </h2>
           <p class="text-slate-300 text-xs sm:text-sm max-w-xl font-['Space_Grotesk',monospace]">
-            Nossos engenheiros analisam seu substrato, requisitos de adesão e volume produtivo para recomendar a combinação ideal de impressora e acabamento.
+            Nuestros ingenieros analizan su sustrato, requisitos de adherencia y volumen productivo para recomendar la combinación ideal de impresora y acabado.
           </p>
         </div>
 
@@ -194,7 +194,7 @@ const industries = await getIndustries();
             href="/contacto" 
             class="bg-[#00aeef] hover:bg-[#0096d1] text-white text-xs font-bold font-['Space_Grotesk',monospace] px-6 py-3.5 text-center transition-all shadow-md uppercase tracking-wider rounded-none"
           >
-            Falar com um Especialista
+            Hablar con un Especialista
           </a>
           <a 
             href="/catalogo" 

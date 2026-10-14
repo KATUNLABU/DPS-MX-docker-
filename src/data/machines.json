@@ -2,14 +2,14 @@
   {
     "id": "vipcolor-vp660",
     "name": "VIP Color VP660",
-    "subtitle": "Impressora digital de rótulos por injeção direta de tinta, acabamento brilhante e resistente à água",
+    "subtitle": "Impresora digital de etiquetas por inyección directa de tinta, acabado brillante y resistente al agua",
     "category": "impresoras",
     "technology": "Memjet Versapass®",
-    "speed": "Até 18 m/min (305 mm/s)",
+    "speed": "Hasta 18 m/min (305 mm/s)",
     "resolution": "1600 x 1600 dpi",
     "maxWidth": "20 cm (8\")",
-    "description": "Impressora digital de mesa de alto desempenho para rótulos e etiquetas coloridas sob demanda. Cabeçote com 70.000 bicos de microinjeção, ideal para tiragens curtas e médias sem custo de pré-impressão ou clichês.",
-    "badge": "MAIS POPULAR",
+    "description": "Impresora digital de escritorio de alto rendimiento para etiquetas a color bajo demanda. Cabezal con 70,000 boquillas de microinyección, ideal para tirajes cortos y medianos sin costos de preimpresión ni clichés.",
+    "badge": "MÁS POPULAR",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/01_VIP_Color_VP660_VP610/vipcolor-vp660-roll-to-roll-principal.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/01_VIP_Color_VP660_VP610/vipcolor-vp660-roll-to-roll-principal.webp",
@@ -22,47 +22,47 @@
     "videoUrl": "/videos/vipcolor-vp660.mp4",
     "videoTeaserUrl": "/videos/teaser-vipcolor-vp660.mp4",
     "features": [
-      "Cabeçote industrial com 70.000 bicos de microinjeção",
-      "Imprime até 2.400 etiquetas (4x6\") em apenas 10 minutos",
-      "Cartuchos individuais CMYK de alta capacidade (250 ml)",
-      "Design de mesa compacto para laboratório ou linha de envase",
-      "Zero tempo de preparação comparado à flexografia tradicional"
+      "Cabezal industrial con 70,000 boquillas de microinyección",
+      "Imprime hasta 2,400 etiquetas (4x6\") en solo 10 minutos",
+      "Cartuchos individuales CMYK de alta capacidad (250 ml)",
+      "Diseño compacto de escritorio para laboratorio o línea de envasado",
+      "Cero tiempos de preparación comparado con la flexografía tradicional"
     ],
     "specs": [
       {
-        "label": "TECNOLOGIA",
+        "label": "TECNOLOGÍA",
         "value": "Memjet Versapass Single Pass"
       },
       {
-        "label": "VELOCIDADE ALTA RES.",
+        "label": "VELOCIDAD ALTA RES.",
         "value": "9 m/min a 1600x1600 dpi"
       },
       {
-        "label": "LARGURA DE IMPRESSÃO",
+        "label": "ANCHO DE IMPRESIÓN",
         "value": "20 cm (8\")"
       },
       {
-        "label": "CAPACIDADE TINTA",
-        "value": "Tanques individuais de 250ml CMYK"
+        "label": "CAPACIDAD DE TINTA",
+        "value": "Tanques individuales de 250ml CMYK"
       }
     ],
     "industries": [
       "Alimentos Refrigerados",
-      "Saúde e Nutrição",
-      "Cuidados Pessoais",
+      "Salud y Nutrición",
+      "Cuidado Personal",
       "Cosméticos"
     ]
   },
   {
     "id": "aquajet-330-hybrid-pro-m",
     "name": "ArrowJet Aqua 330R - Hybrid PRO M",
-    "subtitle": "Prensa digital híbrida para rótulos de alta resolução e embalagens flexíveis com primer e verniz",
+    "subtitle": "Prensa digital híbrida para etiquetas de alta resolución y empaque flexible con primer y barniz",
     "category": "impresoras",
     "technology": "Memjet DuraFlex® Híbrida",
-    "speed": "Até 21 m/min",
+    "speed": "Hasta 21 m/min",
     "resolution": "1600 x 1600 dpi",
     "maxWidth": "32,4 cm (12.75\")",
-    "description": "O sistema 'tudo-em-um' definitivo para conversão de rótulos. Imprime digitalmente em altíssima definição, aplica laminação a frio, corta em contorno e remove a matriz de refile em uma única passagem contínua.",
+    "description": "El sistema 'todo en uno' definitivo para la conversión de etiquetas. Imprime digitalmente en altísima definición, aplica laminación en frío, corta a contorno y retira la matriz de descarte en una sola pasada continua.",
     "badge": "HÍBRIDA PRO",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/02_ArrowJet_Aqua_330R_Hybrid_PRO_M/arrowjet-aqua-330r-hybrid-pro-m-principal.webp",
     "gallery": [
@@ -75,47 +75,47 @@
     "videoUrl": "/videos/aquajet-330-hybrid-pro-m.mp4",
     "videoTeaserUrl": "/videos/teaser-aquajet-330-hybrid-pro-m.mp4",
     "features": [
-      "Processo completo: da bobina virgem ao rótulo acabado e rebobinado",
-      "Módulo de laminação a frio e despalilhador sincronizado",
-      "Sistema de corte de contorno de alta precisão integrado",
+      "Proceso integral: desde bobina virgen hasta etiqueta terminada y rebobinada",
+      "Módulo de laminación en frío y desmallador sincronizado",
+      "Sistema de corte a contorno de alta precisión integrado",
       "Rebobinador de matriz residual incorporado"
     ],
     "specs": [
       {
-        "label": "IMPRESSÃO",
+        "label": "IMPRESIÓN",
         "value": "Digital CMYK Memjet DuraFlex"
       },
       {
-        "label": "LAMINAÇÃO",
-        "value": "Laminador a frio automático integrado"
+        "label": "LAMINACIÓN",
+        "value": "Laminador en frío automático integrado"
       },
       {
-        "label": "LARGURA MÁXIMA",
-        "value": "32,4 cm (12.75\")"
+        "label": "ANCHO MÁXIMO",
+        "value": "32.4 cm (12.75\")"
       },
       {
-        "label": "VELOCIDADE",
-        "value": "Até 21 m/min"
+        "label": "VELOCIDAD",
+        "value": "Hasta 21 m/min"
       }
     ],
     "industries": [
-      "Vinhos e Destilados",
-      "Farmacêutica",
+      "Vinos y Destilados",
+      "Farmacéutica",
       "Químicos GHS",
-      "Rótulos Premium"
+      "Etiquetas Premium"
     ]
   },
   {
     "id": "katun-lt330",
     "name": "Katun DPS LT330",
-    "subtitle": "Impressora digital de rótulos CMYK + Branco em bobina contínua",
+    "subtitle": "Impresora digital de etiquetas CMYK + Blanco en bobina continua",
     "category": "impresoras",
     "technology": "Digital LED HD (Toner Seco)",
-    "speed": "9,14 m/min",
+    "speed": "9.14 m/min",
     "resolution": "1200 x 1200 dpi",
     "maxWidth": "32 cm (12.6\")",
-    "description": "Solução versátil e econômica com tecnologia toner seco LED HD para impressão CMYK + Branco sobre materiais transparentes, metalizados, papéis texturizados e filmes sintéticos sem necessidade de pré-tratamento (primer).",
-    "badge": "CMYK + BRANCO",
+    "description": "Solución versátil y económica con tecnología de tóner seco LED HD para impresión CMYK + Blanco sobre materiales transparentes, metalizados y texturizados.",
+    "badge": "CMYK + BLANCO",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/04_Katun_DPS_LT330/katun-dps-lt330-principal.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/04_Katun_DPS_LT330/katun-dps-lt330-principal.webp",
@@ -129,47 +129,47 @@
     "videoUrl": "/videos/katun-lt330.mp4",
     "videoTeaserUrl": "/videos/teaser-katun-lt330.mp4",
     "features": [
-      "Fusão seca LED de alta definição com excelente ancoragem",
-      "Branco de alta opacidade para fundos em materiais transparentes e metálicos",
-      "Operação intuitiva sem necessidade de técnico especializado",
-      "Registro micrométrico em rótulos multicoloridos"
+      "Fusión seca LED de alta definición con excelente anclaje",
+      "Blanco de alta opacidad para fondos en materiales transparentes y metálicos",
+      "Operación intuitiva sin requerir técnico especializado",
+      "Registro micrométrico en etiquetas multicolor"
     ],
     "specs": [
       {
-        "label": "CONFIGURAÇÃO",
-        "value": "CMYK + Branco de alta opacidade"
+        "label": "CONFIGURACIÓN",
+        "value": "CMYK + Blanco de alta opacidad"
       },
       {
-        "label": "RESOLUÇÃO",
+        "label": "RESOLUCIÓN",
         "value": "1200 x 1200 dpi"
       },
       {
-        "label": "LARGURA DA BANDA",
+        "label": "ANCHO DE BANDA",
         "value": "330 mm (13\")"
       },
       {
-        "label": "VELOCIDADE",
-        "value": "9,14 m/min"
+        "label": "VELOCIDAD",
+        "value": "9.14 m/min"
       }
     ],
     "industries": [
-      "Rótulos Industriais",
-      "Sinalização",
-      "Bebidas e Cervejarias",
-      "Pequenas e Médias Tiragens"
+      "Etiquetas Industriales",
+      "Señalización",
+      "Bebidas y Cervecerías",
+      "Pequeños y Medianos Tirajes"
     ]
   },
   {
     "id": "katun-klt3",
     "name": "Katun DPS KLT3",
-    "subtitle": "Impressora industrial de rótulos rolo a rolo CMYK de alta produtividade",
+    "subtitle": "Impresora industrial de etiquetas rollo a rollo CMYK de alta productividad",
     "category": "impresoras",
     "technology": "Inkjet Piezoelétrico UV / Água",
-    "speed": "Até 30 m/min",
+    "speed": "Hasta 30 m/min",
     "resolution": "1200 x 1200 dpi",
     "maxWidth": "33 cm (13\")",
-    "description": "Prensa digital industrial robusta projetada para regime contínuo 24/7. Cabeçotes piezoelétricos industriais com cura UV LED de baixa temperatura, oferecendo máxima vivacidade de cor e durabilidade extrema aos elementos.",
-    "badge": "INDÚSTRIA 24/7",
+    "description": "Prensa digital industrial robusta diseñada para operación continua 24/7. Cabezales piezoeléctricos industriales y curado UV LED en frío para una resistencia inigualable.",
+    "badge": "INDUSTRIA 24/7",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/05_Katun_DPS_KLT3/katun-dps-klt3-uv-principal.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/05_Katun_DPS_KLT3/katun-dps-klt3-uv-principal.webp",
@@ -183,47 +183,47 @@
     "videoUrl": "/videos/katun-klt3.mp4",
     "videoTeaserUrl": "/videos/teaser-katun-klt3.mp4",
     "features": [
-      "Cabeçotes piezoelétricos industriais com tecnologia de gota variável",
-      "Cura UV LED fria compatível com filmes termo-sensíveis",
-      "Excelente resistência química e à radiação solar",
-      "Construção em aço usinado de padrão industrial para operação contínua"
+      "Cabezales piezoeléctricos industriales con tecnología de gota variable",
+      "Curado UV LED en frío compatible con películas termosensibles",
+      "Excelente resistencia química y a la intemperie/radiación solar",
+      "Construcción en acero maquinado de grado industrial para trabajo continuo"
     ],
     "specs": [
       {
-        "label": "CABEÇOTES",
-        "value": "Piezoelétricos industriais"
+        "label": "CABEZALES",
+        "value": "Piezoeléctricos industriales"
       },
       {
-        "label": "CURA",
+        "label": "CURADO",
         "value": "UV LED Cold-Cure"
       },
       {
-        "label": "LARGURA DA BANDA",
+        "label": "ANCHO DE BANDA",
         "value": "330 mm"
       },
       {
-        "label": "VELOCIDADE",
-        "value": "Até 30 m/min"
+        "label": "VELOCIDAD",
+        "value": "Hasta 30 m/min"
       }
     ],
     "industries": [
-      "Químicos e Lubrificantes",
+      "Químicos y Lubricantes",
       "Cosméticos",
-      "Decoração",
-      "Vinhos e Destilados"
+      "Decoración",
+      "Vinos y Destilados"
     ]
   },
   {
     "id": "arrowjet-aqua-330r",
     "name": "ArrowJet Aqua 330R",
-    "subtitle": "Impressora digital de injeção de tinta pigmentada de alta velocidade para rótulos e embalagens flexíveis",
+    "subtitle": "Impresora digital de inyección de tinta pigmentada de alta velocidad para etiquetas y empaque flexible",
     "category": "impresoras",
     "technology": "Memjet DuraFlex®",
-    "speed": "Até 21 m/min (69 ft/min)",
+    "speed": "Hasta 21 m/min (69 ft/min)",
     "resolution": "1600 x 1600 dpi",
     "maxWidth": "32,4 cm (12.75\")",
-    "description": "Prensa digital líder para bobinas de rótulos e embalagens flexíveis pouch/Mylar. Equipada com cabeçote Memjet DuraFlex de alta durabilidade e secador infravermelho próximo (NIR) instantâneo para tintas pigmentadas à base de água resistentes à luz e água.",
-    "badge": "MÁXIMA VELOCIDADE",
+    "description": "Prensa digital líder para bobinas de etiquetas y empaques flexibles pouch/Mylar. Equipada con cabezal Memjet DuraFlex de una sola pasada y secado por infrarrojo cercano (NIR).",
+    "badge": "MÁXIMA VELOCIDAD",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/03_ArrowJet_Aqua_330R/arrowjet-aqua-330r-principal-2025.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/01_Impresoras_Digitales/03_ArrowJet_Aqua_330R/arrowjet-aqua-330r-principal-2025.webp",
@@ -236,56 +236,56 @@
     "videoUrl": "/videos/arrowjet-aqua-330r.mp4",
     "videoTeaserUrl": "/videos/teaser-arrowjet-aqua-330r.mp4",
     "features": [
-      "Cabeçote único CMYK Memjet DuraFlex com vida útil prolongada",
-      "Secagem ultra-rápida por Infravermelho Próximo (NIR)",
-      "Tintas pigmentadas base água resistentes à umidade, atrito e luz UV",
-      "Homologada para rótulos alimentícios e químicos conforme normas internacionais",
-      "Tanques industriais de tinta de 2L a 10L para produção ininterrupta"
+      "Cabezal único CMYK Memjet DuraFlex de vida útil extendida",
+      "Secado ultrarrápido por Infrarrojo Cercano (NIR)",
+      "Tintas pigmentadas base agua resistentes a humedad, fricción y rayos UV",
+      "Certificada para etiquetas alimentarias y químicas bajo normas internacionales",
+      "Tanques industriales de tinta de 2L a 10L para producción ininterrumpida"
     ],
     "specs": [
       {
-        "label": "TIPO IMPRESSÃO",
-        "value": "CMYK em cabeçote único Single Pass"
+        "label": "TIPO DE IMPRESIÓN",
+        "value": "CMYK en cabezal único Single Pass"
       },
       {
-        "label": "RESOLUÇÃO",
-        "value": "1600x1600 dpi ou 1600x954 dpi"
+        "label": "RESOLUCIÓN",
+        "value": "1600x1600 dpi o 1600x954 dpi"
       },
       {
-        "label": "LARGURA MÁXIMA ROLO",
-        "value": "38,1 cm (15\")"
+        "label": "ANCHO MÁXIMO DE ROLLO",
+        "value": "38.1 cm (15\")"
       },
       {
-        "label": "LARGURA ÚTIL IMPRESSÃO",
-        "value": "32,4 cm (12.75\")"
+        "label": "ANCHO ÚTIL DE IMPRESIÓN",
+        "value": "32.4 cm (12.75\")"
       },
       {
-        "label": "DIÂMETRO DO ROLO",
+        "label": "DIÁMETRO DEL ROLLO",
         "value": "50 cm (19.7\")"
       },
       {
-        "label": "SUBSTRATOS",
-        "value": "Papel couché/brilhante, PP, PET, PVC, BOPP, Mylar"
+        "label": "SUSTRATOS",
+        "value": "Papel couché/brillante, PP, PET, PVC, BOPP, Mylar"
       }
     ],
     "industries": [
-      "Alimentos e Bebidas",
-      "Químicos e Industriais",
-      "Farmacêutica",
-      "Limpeza e Higiene"
+      "Alimentos y Bebidas",
+      "Químicos e Industriales",
+      "Farmacéutica",
+      "Limpieza e Higiene"
     ]
   },
   {
     "id": "kf30x",
     "name": "Cortadora KF30X",
-    "subtitle": "Cortadora digital de rótulos rolo a rolo com 1 lâmina tangencial de alta precisão",
+    "subtitle": "Cortadora digital de etiquetas rollo a rollo con 1 cuchilla tangencial de alta precisión",
     "category": "cortadoras",
     "technology": "Lâmina Tangencial Digital (1 Lâmina)",
-    "speed": "Cerca de 1 m/min",
+    "speed": "Aprox. 1 m/min",
     "resolution": "< ±0.08 mm (Câmera CCD)",
     "maxWidth": "33 cm (12.9\")",
-    "description": "Cortadora e finalizadora digital rolo a rolo compacta e precisa. Equipada com 1 lâmina tangencial digital de altíssima definição (sem custo de matrizes mecânicas), câmera CCD para alinhamento automático de marcas de registro, laminação a frio e rebobinamento de matriz residual.",
-    "badge": "1 LÂMINA TANGENCIAL",
+    "description": "Cortadora y finalizadora digital rollo a rollo compacta y precisa. Equipada con 1 cuchilla tangencial de alta definición, cámara CCD para lectura de marcas de registro, laminación y desmallado en un solo paso.",
+    "badge": "1 CUCHILLA TANGENCIAL",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/01_Cortadora_KF30X/cortadora-kf30x-principal-hq.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/01_Cortadora_KF30X/cortadora-kf30x-principal-hq.webp",
@@ -300,51 +300,51 @@
     "videoUrl": "/videos/kf30x.mp4",
     "videoTeaserUrl": "/videos/teaser-kf30x.mp4",
     "features": [
-      "Sistema de 1 lâmina tangencial digital de altíssima precisão de corte",
-      "Velocidade de trabalho próxima a 1 m/min para máxima definição de bordas e curvas complexas",
-      "Câmera CCD para reconhecimento automático de marcas de corte",
-      "Laminador a frio e removedor automático de matriz de refile",
-      "Estrutura robusta antivibração com tela touchscreen de 7 polegadas"
+      "Sistema de 1 cuchilla tangencial digital de máxima precisión de corte",
+      "Velocidad de trabajo cercana a 1 m/min para óptima definición en curvas complejas",
+      "Cámara CCD para reconocimiento automático de marcas de registro",
+      "Laminador en frío y extractor automático de matriz de descarte",
+      "Estructura robusta antivibración con pantalla táctil de 7 pulgadas"
     ],
     "specs": [
       {
         "label": "SISTEMA DE CORTE",
-        "value": "1 lâmina tangencial digital de alta precisão"
+        "value": "1 cuchilla tangencial digital de alta precisión"
       },
       {
-        "label": "VELOCIDADE REAL",
-        "value": "Cerca de 1 m/min (15 cm/min passo a passo)"
+        "label": "VELOCIDAD REAL",
+        "value": "Aprox. 1 m/min (15 cm/min paso a paso)"
       },
       {
         "label": "ÁREA MÁX. CORTE",
         "value": "33 cm x 33 cm (12.9\" x 12.9\")"
       },
       {
-        "label": "DIÂMETRO MÁX. ROLO",
-        "value": "35,5 cm (14\")"
+        "label": "DIÁMETRO MÁX. ROLLO",
+        "value": "35.5 cm (14\")"
       },
       {
         "label": "SENSOR DE REGISTRO",
-        "value": "Câmera CCD de alta definição"
+        "value": "Cámara CCD de alta definición"
       }
     ],
     "industries": [
-      "Rótulos Adesivos",
-      "Rotulagem Sob Demanda",
-      "Pequenas e Médias Tiragens"
+      "Etiquetas Autoadhesivas",
+      "Etiquetado Bajo Demanda",
+      "Pequeños y Medianos Tirajes"
     ]
   },
   {
     "id": "arrow-ezcut-vr-240x",
     "name": "Arrow EzCut VR 240 X",
-    "subtitle": "Cortadora digital de mesa para rótulos rolo a rolo",
+    "subtitle": "Cortadora digital de escritorio para etiquetas rollo a rollo",
     "category": "cortadoras",
     "technology": "Plotter de Lâmina Drag Knife",
-    "speed": "Até 6 m/min",
+    "speed": "Hasta 6 m/min",
     "resolution": "±0.1 mm",
     "maxWidth": "24 cm (9.4\")",
-    "description": "Solução de acabamento compacta e acessível de mesa para gráficas rápidas, convertedores e fabricantes que desejam automatizar o corte de rótulos em bobina com laminação integrada.",
-    "badge": "COMPACTA DE MESA",
+    "description": "Solución de acabado compacta y accesible de escritorio para talleres de impresión rápida, convertidores y fabricantes de marcas propias. Permite cortar cualquier geometría sin troqueles mecánicos.",
+    "badge": "COMPACTA DE ESCRITORIO",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/02_Arrow_EzCut_VR_240_X/arrow-ezcut-vr-240x-principal.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/02_Arrow_EzCut_VR_240_X/arrow-ezcut-vr-240x-principal.webp",
@@ -356,42 +356,42 @@
     "pdfUrl": "/maquinas/arrow-ezcut-vr-240xbrochure-web_compressed brasil 1 página.pdf",
     "webUrl": "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/vr-240-x-cortadora-rollo-a-rollo/",
     "features": [
-      "Design de mesa ultracompacto para qualquer ambiente produtivo",
-      "Laminação a frio e rebobinamento de desperdício em um só passo",
-      "Importação direta de arquivos vetoriais DXF / PLT",
-      "Operação silenciosa com manutenção simplificada"
+      "Diseño de escritorio ultracompacto para cualquier entorno productivo",
+      "Laminación en frío y rebobinado de merma en un solo paso",
+      "Importación directa de archivos vectoriales DXF / PLT",
+      "Operación silenciosa con mantenimiento simplificado"
     ],
     "specs": [
       {
-        "label": "LARGURA DO ROLO",
+        "label": "ANCHO DEL ROLLO",
         "value": "240 mm (9.4\")"
       },
       {
-        "label": "VELOCIDADE CORTE",
-        "value": "Até 6 m/min"
+        "label": "VELOCIDAD DE CORTE",
+        "value": "Hasta 6 m/min"
       },
       {
-        "label": "TIPO DE LÂMINA",
-        "value": "Drag Knife orientada por sensor óptico"
+        "label": "TIPO DE CUCHILLA",
+        "value": "Drag Knife guiada por sensor óptico"
       }
     ],
     "industries": [
-      "Pequenas Empresas",
-      "Marcas Próprias",
-      "Laboratórios de Teste"
+      "Pequeñas Empresas",
+      "Marcas Propias",
+      "Laboratorios de Pruebas"
     ]
   },
   {
     "id": "arrow-ezcut-330rx",
     "name": "Arrow EzCut 330 RX",
-    "subtitle": "Troqueladora digital de rótulos rolo a rolo com facas pneumáticas contínuas",
+    "subtitle": "Troqueladora digital de etiquetas rollo a rollo con cuchillas neumáticas continuas",
     "category": "cortadoras",
     "technology": "Lâminas Pneumáticas Digitais",
-    "speed": "Até 18 m/min",
+    "speed": "Hasta 18 m/min",
     "resolution": "Precisão 0.05 mm",
     "maxWidth": "33 cm (13\")",
-    "description": "Estação de acabamento digital avançada que integra laminação a frio, corte contínuo de contorno sem matrizes físicas através de lâminas com regulagem pneumática, refile longitudinal de bordas e rebobinamento duplo.",
-    "badge": "MULTI-LÂMINAS",
+    "description": "Estación de acabado digital avanzada que integra laminación en frío, corte continuo a contorno sin troqueles, desmallado de desperdicio y corte longitudinal en bobinas individuales listas para etiquetadoras automáticas.",
+    "badge": "MULTI-CUCHILLAS",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/03_Arrow_EzCut_330_RX/arrow-ezcut-330-rx-principal-2025.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/03_Arrow_EzCut_330_RX/arrow-ezcut-330-rx-principal-2025.webp",
@@ -405,42 +405,42 @@
     "pdfUrl": "/maquinas/arrow-ezcut-330rx-brochure-web_compressed brasil 1página A4.pdf",
     "webUrl": "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/arrow-ezcut-330-rx/",
     "features": [
-      "Corte contínuo a partir de arquivo vetorial digital sem necessidade de facas de corte mecânicas",
-      "Cabeçotes de corte com ajuste pneumático digital de pressão",
-      "Laminação a frio de proteção e transparência integrada",
-      "Extração e rebobinamento automático do esqueleto de rótulo excedente"
+      "Corte continuo a partir de archivo vectorial digital sin necesidad de suajes mecánicos",
+      "Cabezales de corte con ajuste neumático digital de presión",
+      "Laminación en frío de protección y brillo integrado",
+      "Extracción y rebobinado automático de la matriz de descarte"
     ],
     "specs": [
       {
-        "label": "LARGURA DA BANDA",
+        "label": "ANCHO DE BANDA",
         "value": "330 mm (13\")"
       },
       {
         "label": "SISTEMA DE CORTE",
-        "value": "Lâminas de corte contínuo pneumáticas"
+        "value": "Cuchillas de corte continuo neumáticas"
       },
       {
-        "label": "VELOCIDADE MÁXIMA",
-        "value": "Até 18 m/min"
+        "label": "VELOCIDAD MÁXIMA",
+        "value": "Hasta 18 m/min"
       }
     ],
     "industries": [
-      "Rótulos sob Demanda",
-      "Cervejarias Artesanais",
+      "Etiquetas bajo Demanda",
+      "Cervecerías Artesanales",
       "Cosméticos"
     ]
   },
   {
     "id": "arrow-ezcut-350r",
     "name": "Arrow EzCut 350R",
-    "subtitle": "Cortadora digital de rótulos rolo a rolo de lâminas múltiplas de alta produtividade",
+    "subtitle": "Cortadora digital de etiquetas rollo a rollo de cuchillas múltiples de alta productividad",
     "category": "cortadoras",
     "technology": "Corte Digital Multi-Lâmina (4 a 8 Lâminas)",
-    "speed": "Até 9 m/min",
+    "speed": "Hasta 9 m/min",
     "resolution": "Precisão < ±0.1 mm",
     "maxWidth": "33 cm (13\")",
-    "description": "Cortadora digital de etiquetas e rótulos de lâminas múltiplas de rolo a rolo. Sistema completo com 4 a 8 cabeçotes de corte que operam simultaneamente com ajuste automático de distância entre facas, remoção de matriz, corte longitudinal até 100 m/min e computador integrado.",
-    "badge": "MULTI-LÂMINAS (4-8)",
+    "description": "Cortadora digital de etiquetas autoadhesivas de cuchillas múltiples de rollo a rollo. Sistema integral con 4 a 8 cabezales de corte simultáneo, cámara CCD de alta velocidad, laminado y corte longitudinal (slitting) hasta 100 m/min.",
+    "badge": "MULTI-CUCHILLAS (4-8)",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/04_Arrow_EzCut_350R/arrow-ezcut-350r-principal-hd.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/04_Arrow_EzCut_350R/arrow-ezcut-350r-principal-hd.webp",
@@ -449,51 +449,51 @@
     "pdfUrl": "/maquinas/arrow-ezcut-350R-brochure-web-_compressed brasil correcion.pdf",
     "webUrl": "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/vr-230-cortadora-rollo-a-rollo-dps/",
     "features": [
-      "Sistema de corte simultâneo com 4 a 8 cabeçotes de lâminas de corte",
-      "Ajuste automático motorizado da distância entre todos os cabeçotes",
-      "Leitor óptico de alinhamento com câmera CCD de alta velocidade",
-      "Módulo de laminação a frio e rebobinador de matriz residual integrado",
-      "Corte longitudinal de tiras (slitting) em alta velocidade até 100 m/min"
+      "Sistema de corte simultáneo con 4 a 8 cabezales de cuchillas de corte",
+      "Ajuste automático motorizado de la distancia entre todos los cabezales",
+      "Lector óptico de alineación con cámara CCD de alta velocidad",
+      "Módulo de laminación en frío y rebobinador de matriz residual integrado",
+      "Corte longitudinal de tiras (slitting) en alta velocidad hasta 100 m/min"
     ],
     "specs": [
       {
-        "label": "CABEÇOTES DE CORTE",
-        "value": "4 a 8 cabeçotes com facas de alta precisão"
+        "label": "CABEZALES DE CORTE",
+        "value": "4 a 8 cabezales con cuchillas de alta precisión"
       },
       {
-        "label": "VELOCIDADE DE CORTE",
-        "value": "9 m/min (29.5 pés/min)"
+        "label": "VELOCIDAD DE CORTE",
+        "value": "9 m/min (29.5 pies/min)"
       },
       {
-        "label": "LARGURA MÁXIMA",
-        "value": "33 cm (13\") - Comprimento até 80 cm"
+        "label": "ANCHO MÁXIMO",
+        "value": "33 cm (13\") - Largo hasta 80 cm"
       },
       {
         "label": "CORTE LONGITUDINAL",
-        "value": "Até 100 m/min com facas rotativas"
+        "value": "Hasta 100 m/min con cuchillas rotativas"
       },
       {
-        "label": "SISTEMA OPERACIONAL",
-        "value": "Computador industrial integrado com tela LCD"
+        "label": "SISTEMA OPERATIVO",
+        "value": "Computadora industrial integrada con pantalla LCD"
       }
     ],
     "industries": [
-      "Farmacêutica",
-      "Rótulos de Segurança",
-      "Eletrônicos",
+      "Farmacéutica",
+      "Etiquetas de Seguridad",
+      "Electrónica",
       "Cosméticos"
     ]
   },
   {
     "id": "aries-35pl",
     "name": "Aries 35 PL",
-    "subtitle": "Finalizadora de rótulos semirrotativa servo-acionada de alta capacidade",
+    "subtitle": "Finalizadora de etiquetas semirrotativa servoaccionada de alta capacidad",
     "category": "cortadoras",
     "technology": "Troquelagem Semirrotativa Servo",
-    "speed": "Até 60 m/min",
+    "speed": "Hasta 60 m/min",
     "resolution": "Tolerância ±0.1 mm",
     "maxWidth": "35 cm (13.7\")",
-    "description": "Finalizadora semirrotativa de alta performance para convertedores industriais. Integra troquelagem magnética semirrotativa servomotorizada, alinhamento por marca de registro, laminação, despalilhamento e corte longitudinal.",
+    "description": "Finalizadora semirrotativa de alto rendimiento para convertidores industriales. Integra troquelado magnético de alta velocidad, barniz UV, laminación y desmallado con registro electrónico de máxima precisión.",
     "badge": "SEMIRROTATIVA",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/05_Aries_35_PL/aries-35-pl-principal-hd.webp",
     "gallery": [
@@ -509,42 +509,42 @@
     "videoUrl": "/videos/aries-35pl.mp4",
     "videoTeaserUrl": "/videos/teaser-aries-35pl.mp4",
     "features": [
-      "Velocidade de até 60 m/min em modo semirrotativo sincronizado",
-      "Alinhamento óptico por leitura contínua de marca de registro",
-      "Unidade de laminação de proteção e despalilhador de matriz",
-      "Lâminas longitudinais para divisão de pistas (slitting) em múltiplos rolos"
+      "Velocidad de hasta 60 m/min en modo semirrotativo sincronizado",
+      "Alineación óptica por lectura continua de marcas de registro",
+      "Unidad de laminación de protección y desmallador de matriz",
+      "Cuchillas longitudinales para división de pistas (slitting) en múltiples rollos"
     ],
     "specs": [
       {
-        "label": "LARGURA DO SUBSTRATO",
+        "label": "ANCHO DEL SUSTRATO",
         "value": "350 mm (13.7\")"
       },
       {
-        "label": "VELOCIDADE MÁXIMA",
+        "label": "VELOCIDAD MÁXIMA",
         "value": "60 m/min"
       },
       {
-        "label": "ACIONAMENTO",
-        "value": "Servomotores digitais de alta resposta"
+        "label": "ACCIONAMIENTO",
+        "value": "Servomotores digitales de alta respuesta"
       }
     ],
     "industries": [
-      "Convertedores de Rótulos",
-      "Gráficas Comerciais",
-      "Indústria de Bebidas"
+      "Convertidores de Etiquetas",
+      "Imprentas Comerciales",
+      "Industria de Bebidas"
     ]
   },
   {
     "id": "taurus-pl-series",
     "name": "Taurus 35 PL Plus Laser CO2",
-    "subtitle": "Finalizadora de rótulos com corte a laser CO2, laminação e mesa de vácuo",
+    "subtitle": "Finalizadora de etiquetas con corte láser CO2, laminación y mesa de vacío",
     "category": "cortadoras",
     "technology": "Corte a Laser CO2 Galvanométrico Industrial",
-    "speed": "Até 70 m/min",
+    "speed": "Hasta 70 m/min",
     "resolution": "Submicrônica (Ponto laser 250 - 350 µm)",
     "maxWidth": "35 cm (13.7\")",
-    "description": "Finalizadora digital industrial de rótulos e etiquetas com corte a laser CO2 de alta potência (150W a 350W). Elimina totalmente matrizes e clichês mecânicos, permitindo trocas instantâneas de formato, micropolimento de bordas, gravação e meio-corte a até 70 m/min.",
-    "badge": "LASER CO2 70 M/MIN",
+    "description": "Finalizadora digital industrial de etiquetas con corte láser CO2 de alta potencia (150W a 350W). Sin matrices mecánicas, corta a velocidades de hasta 70 m/min con sistema óptico galvanométrico de ultraprecisión.",
+    "badge": "LÁSER CO2 70 M/MIN",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/06_Taurus_35_PL_Plus_Laser_CO2/taurus-35-pl-plus-laser-co2-principal.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/06_Taurus_35_PL_Plus_Laser_CO2/taurus-35-pl-plus-laser-co2-principal.webp",
@@ -560,52 +560,52 @@
     "videoUrl": "/videos/taurus-pl-series.mp4",
     "videoTeaserUrl": "/videos/teaser-taurus-pl-series.mp4",
     "features": [
-      "Fonte de laser CO2 selada de alta frequência com cabeçote galvanométrico",
-      "Velocidade de corte contínuo a laser de até 70 m/min",
-      "Mesa de sucção por vácuo multizona para perfeito assentamento da fita",
-      "Corte de contornos complexos, microperfuração, vinco e meio-corte óptico",
-      "Módulo de laminação e extração de esqueleto residual incorporados"
+      "Fuente de láser CO2 sellada de alta frecuencia con cabezal galvanométrico",
+      "Velocidad de corte continuo por láser de hasta 70 m/min",
+      "Mesa de succión por vacío multizona para perfecto asentamiento de la banda",
+      "Corte a contornos complejos, microperforación, plecado y medio corte óptico",
+      "Módulo de laminación y extracción de matriz residual incorporados"
     ],
     "specs": [
       {
-        "label": "FONTE LASER",
-        "value": "Laser CO2 RF de 150W a 350W (Sem lâminas mecânicas)"
+        "label": "FUENTE LÁSER",
+        "value": "Láser CO2 RF de 150W a 350W (Sin cuchillas mecánicas)"
       },
       {
-        "label": "VELOCIDADE MÁXIMA",
-        "value": "Até 70 m/min"
+        "label": "VELOCIDAD MÁXIMA",
+        "value": "Hasta 70 m/min"
       },
       {
-        "label": "LARGURA DE TRABALHO",
+        "label": "ANCHO DE TRABAJO",
         "value": "Taurus 25 PL (250mm) / 35 PL Plus (350mm)"
       },
       {
-        "label": "MESA DE VÁCUO",
-        "value": "Platen servo-controlado de sucção contínua"
+        "label": "MESA DE VACÍO",
+        "value": "Plancha servocontrolada de succión continua"
       },
       {
         "label": "TIPOS DE CORTE",
-        "value": "Meio-corte, corte total, perfuração e gravação"
+        "value": "Medio corte, corte total, perforación y grabado"
       }
     ],
     "industries": [
-      "Convertedores Industriais",
-      "Farmacêutica de Grande Escala",
-      "Indústria Automotiva",
-      "Cosméticos High-End"
+      "Convertidores Industriales",
+      "Farmacéutica de Gran Escala",
+      "Industria Automotriz",
+      "Cosméticos de Alta Gama"
     ]
   },
   {
     "id": "gemini-40",
     "name": "Gemini 40",
-    "subtitle": "Finalizadora de corte e acabamento de rótulos e embalagens por folha solta (Formato Máx. B3)",
+    "subtitle": "Finalizadora de corte y acabado de etiquetas y empaques en hoja suelta (Formato Máx. B3)",
     "category": "cortadoras",
     "technology": "Corte Digital por Folha com Plotter Graphtec",
-    "speed": "Até 12 m/min",
+    "speed": "Hasta 12 m/min",
     "resolution": "Câmera CCD Óptica",
     "maxWidth": "35 cm x 50 cm (Formato B3)",
-    "description": "Equipamento compacto de mesa desenvolvido com tecnologia de plotter Graphtec para cortar contornos de rótulos adesivos, embalagens, cartões e impressos digitais em folhas avulsas. Conta com bandeja de alimentação automática estilo rampa para até 150 folhas e software Gemini Cutting Manager.",
-    "badge": "CORTE EM FOLHA (B3)",
+    "description": "Equipo compacto de escritorio desarrollado con tecnología de plotter Graphtec para cortar contornos de etiquetas y cajas plegadizas en hojas de hasta formato B3 con alimentación automática de hojas continuas.",
+    "badge": "CORTE EN HOJA (B3)",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/07_Gemini_40/gemini-40-cortadora-pliego-principal.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/07_Gemini_40/gemini-40-cortadora-pliego-principal.webp",
@@ -616,47 +616,47 @@
     "pdfUrl": "/maquinas/brochue-cortadora-de-etiquetas-gemini-40-BRASIL.pdf",
     "webUrl": "https://katundps.com/katun-dps-home/maquinas-de-corte-y-finalizado-de-etiquetas-digitales/dpr-gemini-40-60-corte-yacabado-de-etiquetas-por-pliego/",
     "features": [
-      "Plotter Graphtec de precisão integrado para corte de folhas adesivas e cartão",
-      "Bandeja de alimentação automática em rampa para até 150 folhas",
-      "Câmera CCD integrada para leitura automática de marcas de registro em segundos",
-      "Corte total, meio-corte de etiquetas e vinco para dobras de embalagens",
-      "Software intuitivo Gemini Cutting Manager compatível com arquivos vetoriais"
+      "Plotter Graphtec de precisión integrado para corte de hojas adhesivas y cartón",
+      "Bandeja de alimentación automática en rampa para hasta 150 hojas",
+      "Cámara CCD integrada para lectura automática de marcas de registro en segundos",
+      "Corte total, medio corte de etiquetas y plecado para dobleces de empaque",
+      "Software intuitivo Gemini Cutting Manager compatible con archivos vectoriales"
     ],
     "specs": [
       {
-        "label": "FORMATO MÁX. FOLHA",
+        "label": "FORMATO MÁX. HOJA",
         "value": "B3 (353 mm x 500 mm / 19.69\" x 13.89\")"
       },
       {
-        "label": "GRAMATURA SUPORTADA",
-        "value": "Cartão 200 a 350 g/m² e folhas adesivas desde 170 g/m²"
+        "label": "GRAMAJE SOPORTADO",
+        "value": "Cartulina de 200 a 350 g/m² y hojas adhesivas desde 170 g/m²"
       },
       {
         "label": "ALIMENTADOR",
-        "value": "Automático com capacidade para 150 folhas"
+        "value": "Automático con capacidad para 150 hojas"
       },
       {
-        "label": "TECNOLOGIA PLOTTER",
-        "value": "Graphtec industrial de lâmina orientada"
+        "label": "TECNOLOGÍA PLOTTER",
+        "value": "Graphtec industrial de cuchilla guiada"
       }
     ],
     "industries": [
-      "Gráficas Digitais Sheetfed",
-      "Design e Prototipagem",
-      "Embalagens Promocionais"
+      "Imprentas Digitales Sheetfed",
+      "Diseño y Prototipado",
+      "Empaques Promocionales"
     ]
   },
   {
     "id": "lc-350-pm",
-    "name": "Cortadora de Rótulos por Folha LC 350 PM",
-    "subtitle": "Cortadora digital por folha com alimentação automática e 2 lâminas (corte e vinco)",
+    "name": "Cortadora de Etiquetas en Hoja LC 350 PM",
+    "subtitle": "Cortadora digital en hoja con alimentación automática y 2 cuchillas (corte y plecado)",
     "category": "cortadoras",
     "technology": "Corte Digital por Folha com Dupla Lâmina (Corte + Vinco)",
-    "speed": "Até 12 cm/s (1,2 m/s)",
+    "speed": "Hasta 12 cm/s (1.2 m/s)",
     "resolution": "Menor que ±0.05 mm (Câmera CCD HD)",
     "maxWidth": "35 cm (Largura Máx. da Folha)",
-    "description": "Cortadora digital de rótulos e embalagens por folha solta com alimentação automática contínua e motor de passo com encoder. Equipada com 1 lâmina para corte e 1 lâmina para vinco, câmera CCD HD para leitura de marcas de registro e QR code, operando com precisão nanométrica em papéis e sintéticos.",
-    "badge": "CORTE EM FOLHA (2 LÂMINAS)",
+    "description": "Cortadora digital de etiquetas y empaque en hoja suelta con alimentación automática continua y motores servo de alta velocidad. Equipada con doble herramienta para cortar y marcar líneas de doblez simultáneamente.",
+    "badge": "CORTE EN HOJA (2 CUCHILLAS)",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/08_Cortadora_LC_350_PM/cortadora-lc-350-pm-principal.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/02_Cortadoras_y_Finalizadoras/08_Cortadora_LC_350_PM/cortadora-lc-350-pm-principal.webp",
@@ -671,56 +671,56 @@
     "videoUrl": "/videos/lc-350-pm.mp4",
     "videoTeaserUrl": "/videos/teaser-lc-350-pm.mp4",
     "features": [
-      "Sistema de dupla ferramenta: 1 lâmina para corte contorno e 1 lâmina para vinco de embalagens",
-      "Alimentação automática de folhas com rolos de tração de longa durabilidade",
-      "Câmera CCD HD para alinhamento e leitura de código QR de troca automática de trabalho",
-      "Display touchscreen LCD colorido de 4.3 polegadas com interface intuitiva",
-      "Conectividade versátil via USB, Pen Drive, Wi-Fi e rede Ethernet"
+      "Sistema de doble herramienta: 1 cuchilla para corte a contorno y 1 punzón para plecado de empaque",
+      "Alimentación automática de hojas con rodillos de tracción de alta durabilidad",
+      "Cámara CCD HD para alineación y lectura de código QR de cambio automático de trabajo",
+      "Pantalla táctil LCD a color de 4.3 pulgadas con interfaz intuitiva",
+      "Conectividad versátil vía USB, memoria USB, Wi-Fi y red Ethernet"
     ],
     "specs": [
       {
-        "label": "LÂMINAS DE TRABALHO",
-        "value": "1 lâmina para corte e 1 lâmina para vinco (dupla ferramenta)"
+        "label": "HERRAMIENTAS DE TRABAJO",
+        "value": "1 cuchilla para corte y 1 para plecado (doble herramienta)"
       },
       {
-        "label": "LARGURA MÁX. FOLHA",
-        "value": "35 cm (largura máxima de corte útil 32 cm)"
+        "label": "ANCHO MÁX. HOJA",
+        "value": "35 cm (ancho máximo de corte útil 32 cm)"
       },
       {
-        "label": "VELOCIDADE MÁXIMA",
-        "value": "12 cm/s (1,2 m/s)"
+        "label": "VELOCIDAD MÁXIMA",
+        "value": "12 cm/s (1.2 m/s)"
       },
       {
-        "label": "ESPESSURA SUPORTADA",
-        "value": "80g a 400g / até 1 mm de espessura"
+        "label": "ESPESOR SOPORTADO",
+        "value": "80g a 400g / hasta 1 mm de espesor"
       },
       {
-        "label": "PRESSÃO DA LÂMINA",
-        "value": "Regulável de 50g a 800g"
+        "label": "PRESIÓN DE CUCHILLA",
+        "value": "Ajustable de 50g a 800g"
       },
       {
-        "label": "LEITURA DE REGISTRO",
-        "value": "Câmera HD para marcas em L, circulares ou QR Code"
+        "label": "LECTURA DE REGISTRO",
+        "value": "Cámara HD para marcas en L, circulares o código QR"
       }
     ],
     "industries": [
-      "Gráficas Digitais",
-      "Embalagens Rápidas",
-      "Rótulos para Cosméticos e Alimentos",
-      "Etiquetas por Folha"
+      "Imprentas Digitales",
+      "Empaque Rápido",
+      "Etiquetas para Cosméticos y Alimentos",
+      "Etiquetas en Hoja"
     ]
   },
   {
     "id": "contador-automatico",
-    "name": "Contador Automático de Rótulos Rolo a Rolo",
-    "subtitle": "Estação de contagem e inspeção de qualidade rolo a rolo",
+    "name": "Contador Automático de Etiquetas Rollo a Rollo",
+    "subtitle": "Estación de conteo e inspección de calidad rollo a rollo",
     "category": "especiales",
     "technology": "Sensor Ultrassônico + Fotoelétrico de Alta Frequência",
-    "speed": "Até 300 m/min",
+    "speed": "Hasta 300 m/min",
     "resolution": "100% de Precisão na Contagem",
     "maxWidth": "35 cm (13.7\")",
-    "description": "Unidade indispensável para o controle de qualidade final e expedição de rótulos. Conta com precisão absoluta rótulos opacos, transparentes (clear-on-clear) e metalizados em altíssima velocidade, com parada automática pré-programada.",
-    "badge": "CONTROLE QA",
+    "description": "Unidad indispensable para el control de calidad final y despacho de etiquetas. Cuenta con precisión milimétrica por sensor óptico u ultrasónico, inspección de defectos y rebobinado de alta tensión a velocidades de hasta 300 m/min.",
+    "badge": "CONTROL DE CALIDAD QA",
     "image": "/imagenes/CATALOGO_IMAGENES_WEB/03_Especiales_y_Control_Calidad/01_Contador_Automatico_de_Rotulos/contador-automatico-rotulos-principal.webp",
     "gallery": [
       "/imagenes/CATALOGO_IMAGENES_WEB/03_Especiales_y_Control_Calidad/01_Contador_Automatico_de_Rotulos/contador-automatico-rotulos-principal.webp",
@@ -734,33 +734,33 @@
     "videoUrl": "/videos/contador-automatico.mp4",
     "videoTeaserUrl": "/videos/teaser-contador-automatico.mp4",
     "features": [
-      "Detecção ultrassônica de lacuna ideal para materiais transparentes sobre liner transparente",
-      "Contagem dupla por número de etiquetas ou metragem linear percorrida",
-      "Sistema de desaceleração suave e parada automática ao atingir a meta estipulada",
-      "Rebobinador de alta tensão para carretéis firmes e prontos para aplicação industrial"
+      "Detección ultrasónica de gap ideal para materiales transparentes sobre liner transparente",
+      "Conteo dual por número de etiquetas o metraje lineal recorrido",
+      "Sistema de desaceleración suave y paro automático al alcanzar la meta programada",
+      "Rebobinador de alta tensión para bobinas firmes listas para etiquetadoras automáticas"
     ],
     "specs": [
       {
-        "label": "VELOCIDADE MÁXIMA",
+        "label": "VELOCIDAD MÁXIMA",
         "value": "300 m/min"
       },
       {
         "label": "SENSORES",
-        "value": "Óptico fotoelétrico + Ultrassônico de fenda"
+        "value": "Óptico fotoeléctrico + Ultrasónico de ranura"
       },
       {
-        "label": "DIÂMETRO MÁX. ROLO",
+        "label": "DIÁMETRO MÁX. ROLLO",
         "value": "400 mm"
       },
       {
-        "label": "LARGURA DA BANDA",
-        "value": "Até 350 mm"
+        "label": "ANCHO DE BANDA",
+        "value": "Hasta 350 mm"
       }
     ],
     "industries": [
-      "Controle de Qualidade",
-      "Expedição Final",
-      "Indústria Farmacêutica GXP"
+      "Control de Calidad",
+      "Despacho Final",
+      "Industria Farmacéutica GXP"
     ]
   }
 ]

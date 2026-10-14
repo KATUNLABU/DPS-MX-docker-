@@ -23,7 +23,7 @@ const relatedPosts = allPosts.filter(p => p.slug !== post.slug).slice(0, 3);
 ---
 
 <Layout
-  title={`${post.seo_title || post.title} | Katun DPS Blog`}
+  title={`${post.seo_title || post.title} | Blog Katun DPS México`}
   description={post.seo_description || post.summary}
 >
   <Header />
@@ -32,13 +32,13 @@ const relatedPosts = allPosts.filter(p => p.slug !== post.slug).slice(0, 3);
   <div id="reading-progress-bar" class="fixed top-16 left-0 h-1 bg-[#00aeef] z-40 transition-all duration-75 w-0"></div>
 
   <main class="min-h-screen pt-20 pb-24 bg-[#fafafc]">
-    <!-- CABEÇALHO DO ARTIGO -->
+    <!-- CABECERA DEL ARTÍCULO -->
     <header class="bg-white border-b border-slate-200/80 py-10 sm:py-14">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
         
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-xs text-slate-500 font-medium">
-          <a href="/" class="hover:text-[#00aeef] transition-colors">Início</a>
+          <a href="/" class="hover:text-[#00aeef] transition-colors">Inicio</a>
           <span>/</span>
           <a href="/blog" class="hover:text-[#00aeef] transition-colors">Blog</a>
           <span>/</span>
@@ -52,11 +52,11 @@ const relatedPosts = allPosts.filter(p => p.slug !== post.slug).slice(0, 3);
             </span>
             <span class="text-slate-500 flex items-center gap-1 font-mono">
               <span class="material-symbols-outlined text-sm text-[#00aeef]">schedule</span>
-              {post.reading_time} min de leitura
+              {post.reading_time} min de lectura
             </span>
             <span class="text-slate-300">•</span>
             <span class="text-slate-500 font-mono">
-              {post.published_at ? new Date(post.published_at).toLocaleDateString('pt-BR', { year: 'numeric', month: 'long', day: 'numeric' }) : 'Recente'}
+              {post.published_at ? new Date(post.published_at).toLocaleDateString('es-MX', { year: 'numeric', month: 'long', day: 'numeric' }) : 'Reciente'}
             </span>
           </div>
 
@@ -68,7 +68,7 @@ const relatedPosts = allPosts.filter(p => p.slug !== post.slug).slice(0, 3);
             {post.summary}
           </p>
 
-          <!-- Autor e Interações -->
+          <!-- Autor e Interacciones -->
           <div class="pt-4 mt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
             <div class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-full bg-slate-100 border border-slate-200 overflow-hidden flex items-center justify-center text-slate-700 font-bold text-sm">
@@ -80,34 +80,34 @@ const relatedPosts = allPosts.filter(p => p.slug !== post.slug).slice(0, 3);
               </div>
               <div>
                 <p class="text-sm font-bold text-slate-900">{post.author_name}</p>
-                <p class="text-[11px] text-slate-500">Katun Digital Process Systems</p>
+                <p class="text-[11px] text-slate-500">Katun Digital Process Systems México</p>
               </div>
             </div>
 
-            <!-- Botões para compartilhar -->
+            <!-- Botones para compartir -->
             <div class="flex items-center gap-2">
-              <span class="text-xs text-slate-500 font-medium hidden sm:inline">Compartilhar:</span>
+              <span class="text-xs text-slate-500 font-medium hidden sm:inline">Compartir:</span>
               <button
                 id="share-whatsapp"
                 class="p-2 bg-slate-100 hover:bg-emerald-600 hover:text-white text-slate-700 rounded-lg transition-colors cursor-pointer"
-                title="Compartilhar no WhatsApp"
-                aria-label="Compartilhar no WhatsApp"
+                title="Compartir en WhatsApp"
+                aria-label="Compartir en WhatsApp"
               >
                 <span class="material-symbols-outlined text-base">chat</span>
               </button>
               <button
                 id="share-linkedin"
                 class="p-2 bg-slate-100 hover:bg-[#0077b5] hover:text-white text-slate-700 rounded-lg transition-colors cursor-pointer"
-                title="Compartilhar no LinkedIn"
-                aria-label="Compartilhar no LinkedIn"
+                title="Compartir en LinkedIn"
+                aria-label="Compartir en LinkedIn"
               >
                 <span class="material-symbols-outlined text-base">share</span>
               </button>
               <button
                 id="share-copy"
                 class="p-2 bg-slate-100 hover:bg-[#00aeef] hover:text-white text-slate-700 rounded-lg transition-colors cursor-pointer"
-                title="Copiar link"
-                aria-label="Copiar link"
+                title="Copiar enlace"
+                aria-label="Copiar enlace"
               >
                 <span class="material-symbols-outlined text-base">link</span>
               </button>
@@ -246,7 +246,7 @@ const relatedPosts = allPosts.filter(p => p.slug !== post.slug).slice(0, 3);
         <!-- TAGS -->
         <div class="pt-6 border-t border-slate-100">
           <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider font-mono mb-2.5">
-            Palavras-chave
+            Palabras clave
           </h4>
           <div class="flex flex-wrap gap-2">
             {post.tags.map(tag => (
@@ -260,7 +260,7 @@ const relatedPosts = allPosts.filter(p => p.slug !== post.slug).slice(0, 3);
           </div>
         </div>
 
-        <!-- CARTÃO DO AUTOR -->
+        <!-- TARJETA DEL AUTOR -->
         <div class="p-6 bg-slate-50 border border-slate-200 rounded-xl flex items-center gap-4">
           <div class="w-14 h-14 rounded-full bg-slate-200 overflow-hidden shrink-0">
             {post.author_avatar ? (
@@ -273,7 +273,7 @@ const relatedPosts = allPosts.filter(p => p.slug !== post.slug).slice(0, 3);
           </div>
           <div>
             <h4 class="text-sm font-bold text-slate-900">{post.author_name}</h4>
-            <p class="text-xs text-slate-500">Autor de Conteúdo Técnico • Katun DPS</p>
+            <p class="text-xs text-slate-500">Autor de Contenido Técnico • Katun DPS México</p>
           </div>
         </div>
       </div>

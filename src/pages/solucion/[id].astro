@@ -17,8 +17,8 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
 ---
 
 <Layout 
-  title={`${machine.name} - ${machine.subtitle} | KATUN DPS`}
-  description={`${machine.description} Conheça as especificações técnicas, velocidade, resolução e faça o download da ficha técnica em PDF.`}
+  title={`${machine.name} - ${machine.subtitle} | KATUN DPS México`}
+  description={`${machine.description} Conoce las especificaciones técnicas, velocidad, resolución y descarga la ficha técnica en PDF.`}
 >
   <Header />
 
@@ -27,9 +27,9 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
     <!-- Breadcrumb Navigation -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
       <nav class="flex items-center gap-2 text-xs font-['Space_Grotesk',monospace] text-slate-500">
-        <a href="/" class="hover:text-[#00aeef] transition-colors">Início</a>
+        <a href="/" class="hover:text-[#00aeef] transition-colors">Inicio</a>
         <span>/</span>
-        <a href="/catalogo" class="hover:text-[#00aeef] transition-colors">Catálogo de Equipamentos</a>
+        <a href="/catalogo" class="hover:text-[#00aeef] transition-colors">Catálogo de Equipos</a>
         <span>/</span>
         <span class="text-slate-900 font-bold">{machine.name}</span>
       </nav>
@@ -71,9 +71,9 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
               <div class="flex items-center justify-between text-[11px] font-['Space_Grotesk',monospace] text-slate-500">
                 <span class="uppercase font-bold tracking-wider text-slate-600 flex items-center gap-1.5">
                   <span class="material-symbols-outlined text-sm text-[#00aeef]">photo_library</span>
-                  Vistas e Detalhes ({machine.gallery.length} fotos)
+                  Vistas y Detalles ({machine.gallery.length} fotos)
                 </span>
-                <span class="text-[10px] text-slate-400">Clique para alternar vista</span>
+                <span class="text-[10px] text-slate-400">Clic para alternar vista</span>
               </div>
               <div class="flex gap-2.5 overflow-x-auto pb-2 scrollbar-thin">
                 {machine.gallery.map((thumbUrl, idx) => (
@@ -95,7 +95,7 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
         <div class="lg:col-span-6 space-y-6">
           <div class="space-y-3">
             <span class="font-['Space_Grotesk',monospace] text-xs font-bold px-3 py-1 bg-[#00aeef]/10 text-[#00aeef] inline-block uppercase tracking-widest rounded-none">
-              SOLUÇÃO INDUSTRIAL KATUN DPS
+              SOLUCIÓN INDUSTRIAL KATUN DPS
             </span>
             <h1 class="font-['Plus_Jakarta_Sans',sans-serif] text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
               {machine.name}
@@ -112,42 +112,51 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
           <!-- Highlight Key Specs -->
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
             <div class="bg-slate-50 p-3 border border-slate-200 rounded-none">
-              <span class="text-[10px] text-slate-400 font-['Space_Grotesk',monospace] block uppercase font-medium">VELOCIDADE</span>
+              <span class="text-[10px] text-slate-400 font-['Space_Grotesk',monospace] block uppercase font-medium">VELOCIDAD</span>
               <span class="font-['Plus_Jakarta_Sans',sans-serif] text-sm font-extrabold text-slate-900">{machine.speed}</span>
             </div>
             <div class="bg-slate-50 p-3 border border-slate-200 rounded-none">
-              <span class="text-[10px] text-slate-400 font-['Space_Grotesk',monospace] block uppercase font-medium">RESOLUÇÃO</span>
+              <span class="text-[10px] text-slate-400 font-['Space_Grotesk',monospace] block uppercase font-medium">RESOLUCIÓN</span>
               <span class="font-['Plus_Jakarta_Sans',sans-serif] text-sm font-extrabold text-slate-900">{machine.resolution}</span>
             </div>
             <div class="bg-slate-50 p-3 border border-slate-200 rounded-none">
-              <span class="text-[10px] text-slate-400 font-['Space_Grotesk',monospace] block uppercase font-medium">LARGURA MÁX.</span>
+              <span class="text-[10px] text-slate-400 font-['Space_Grotesk',monospace] block uppercase font-medium">ANCHO MÁX.</span>
               <span class="font-['Plus_Jakarta_Sans',sans-serif] text-sm font-extrabold text-[#00aeef]">{machine.maxWidth}</span>
             </div>
           </div>
 
           <!-- CTAs -->
-          <div class="flex flex-col sm:flex-row gap-3 pt-4">
+          <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-4">
             <a 
-              href={`https://wa.me/5511945222069?text=${encodeURIComponent(`Olá Cássio, gostaria de obter cotação e assessoria técnica para o equipamento ${machine.name}`)}`}
+              href={`https://wa.me/5214492133887?text=${encodeURIComponent(`Hola Obed, me interesa obtener cotización y asesoría técnica para el equipo ${machine.name} en México`)}`}
               target="_blank" 
               rel="noopener" 
-              class="bg-slate-900 hover:bg-[#00aeef] text-white px-6 py-3.5 text-xs font-bold font-['Space_Grotesk',monospace] transition-colors flex items-center justify-center gap-2 shadow-xs uppercase rounded-none"
+              class="bg-slate-900 hover:bg-[#00aeef] text-white px-5 py-3.5 text-xs font-bold font-['Space_Grotesk',monospace] transition-colors flex items-center justify-center gap-2 shadow-xs uppercase rounded-none"
             >
               <span class="material-symbols-outlined text-base">chat</span>
-              COTAR COM CÁSSIO (WHATSAPP)
+              COTIZAR CON OBED (MÉXICO)
             </a>
 
-
+            <a 
+              href={`https://wa.me/5511945222069?text=${encodeURIComponent(`Hola Cássio, quisiera consultar detalles técnicos para el equipo ${machine.name}`)}`}
+              target="_blank" 
+              rel="noopener" 
+              class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-3.5 text-xs font-bold font-['Space_Grotesk',monospace] transition-colors flex items-center justify-center gap-2 uppercase rounded-none"
+              title="Soporte Técnico Especializado LATAM"
+            >
+              <span class="material-symbols-outlined text-base text-[#00aeef]">engineering</span>
+              SOPORTE TÉCNICO (LATAM)
+            </a>
 
             {machine.pdfUrl && (
               <a 
                 href={machine.pdfUrl}
                 target="_blank"
                 download 
-                class="border border-slate-300 hover:border-[#00aeef] hover:text-[#00aeef] text-slate-700 px-6 py-3.5 text-xs font-bold font-['Space_Grotesk',monospace] transition-colors flex items-center justify-center gap-2 uppercase rounded-none"
+                class="border border-slate-300 hover:border-[#00aeef] hover:text-[#00aeef] text-slate-700 px-5 py-3.5 text-xs font-bold font-['Space_Grotesk',monospace] transition-colors flex items-center justify-center gap-2 uppercase rounded-none"
               >
                 <span class="material-symbols-outlined text-base text-rose-500">picture_as_pdf</span>
-                BAIXAR FICHA PDF
+                DESCARGAR FICHA PDF
               </a>
             )}
           </div>
@@ -162,10 +171,10 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
         <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-slate-800 pb-6">
           <div>
             <span class="font-['Space_Grotesk',monospace] text-xs font-bold text-[#00aeef] bg-[#00aeef]/10 px-3 py-1 border border-[#00aeef]/30 uppercase tracking-widest inline-block mb-2 rounded-none">
-              DEMONSTRAÇÃO EM VÍDEO
+              DEMOSTRACIÓN EN VIDEO
             </span>
             <h2 class="font-['Plus_Jakarta_Sans',sans-serif] text-2xl sm:text-3xl font-extrabold text-white">
-              Operação em Tempo Real: {machine.name}
+              Operación en Tiempo Real: {machine.name}
             </h2>
           </div>
         </div>
@@ -175,7 +184,7 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
             machine.videoUrl.includes('youtube.com') ? (
             <iframe 
               src={machine.videoUrl} 
-              title={`Video Demonstração ${machine.name}`}
+              title={`Video Demostración ${machine.name}`}
               class="w-full h-full border-0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowfullscreen
@@ -197,19 +206,19 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
                 <span class="material-symbols-outlined text-3xl text-[#00aeef]">play_circle</span>
               </div>
               <h3 class="font-['Plus_Jakarta_Sans',sans-serif] text-lg font-bold text-white mb-2">
-                Vídeo Demonstrativo de {machine.name}
+                Video Demostrativo de {machine.name}
               </h3>
               <p class="font-['Space_Grotesk',monospace] text-xs text-slate-400 max-w-md mb-4">
-                Confira a precisão de impressão e acabamento ao vivo. Entre em contato com o especialista Eng. Cássio Rodrigues para receber vídeos técnicos ou agendar um teste com seus próprios arquivos.
+                Comprueba la precisión de impresión y acabado en vivo. Ponte en contacto con nuestro equipo de ingeniería (Obed Guardado en México / Ing. Cássio Rodrigues en LATAM) para recibir videos técnicos o agendar una prueba con tus propios archivos.
               </p>
               <a 
-                href={`https://wa.me/5511945222069?text=${encodeURIComponent(`Olá Cássio, gostaria de ver o vídeo demonstrativo de operação do equipamento ${machine.name}`)}`}
+                href={`https://wa.me/5214492133887?text=${encodeURIComponent(`Hola Obed, me interesa ver el video demostrativo de operación del equipo ${machine.name}`)}`}
                 target="_blank" 
                 rel="noopener"
                 class="bg-slate-800 hover:bg-slate-700 text-[#00aeef] border border-[#00aeef]/40 px-5 py-2.5 text-xs font-bold font-['Space_Grotesk',monospace] transition-colors flex items-center gap-2 uppercase rounded-none"
               >
                 <span class="material-symbols-outlined text-sm">smart_display</span>
-                SOLICITAR VÍDEO NO WHATSAPP
+                SOLICITAR VIDEO POR WHATSAPP
               </a>
             </div>
           )}
@@ -225,7 +234,7 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
         <div class="lg:col-span-6 bg-white p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6 rounded-none">
           <h2 class="font-['Plus_Jakarta_Sans',sans-serif] text-2xl font-bold text-slate-900 flex items-center gap-2 border-b border-slate-100 pb-4">
             <span class="material-symbols-outlined text-[#00aeef]">verified</span>
-            Recursos & Diferenciais Principais
+            Características y Ventajas Principales
           </h2>
           
           <ul class="space-y-4 font-['Space_Grotesk',monospace] text-sm text-slate-700">
@@ -240,7 +249,7 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
           {machine.industries && machine.industries.length > 0 && (
             <div class="pt-4 space-y-3">
               <span class="font-['Space_Grotesk',monospace] text-xs font-bold text-slate-400 uppercase tracking-wider block">
-                SETORES COMPATÍVEIS:
+                SECTORES COMPATIBLES:
               </span>
               <div class="flex flex-wrap gap-2">
                 {machine.industries.map(ind => (
@@ -257,7 +266,7 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
         <div class="lg:col-span-6 bg-slate-900 text-white p-6 sm:p-8 border border-slate-800 shadow-xl space-y-6 rounded-none">
           <h2 class="font-['Plus_Jakarta_Sans',sans-serif] text-2xl font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-4">
             <span class="material-symbols-outlined text-[#00aeef]">settings</span>
-            Especificações Técnicas
+            Especificaciones Técnicas
           </h2>
 
           <div class="divide-y divide-slate-800 font-['Space_Grotesk',monospace] text-xs">
@@ -276,7 +285,7 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
     <!-- Related Equipment Section -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-t border-slate-200">
       <h2 class="font-['Plus_Jakarta_Sans',sans-serif] text-2xl font-bold text-slate-900 mb-6">
-        Outras Soluções Katun DPS que podem interessar a você
+        Otras Soluciones Katun DPS que te pueden interesar
       </h2>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -311,7 +320,7 @@ const relatedMachines = allMachines.filter(m => m.id !== machine.id && m.status 
               </p>
             </div>
             <div class="pt-4 mt-2 border-t border-slate-100 text-xs font-bold text-[#00aeef] font-['Space_Grotesk',monospace] flex items-center gap-1 uppercase">
-              Ver Detalhes <span class="material-symbols-outlined text-sm">arrow_forward</span>
+              Ver Detalles <span class="material-symbols-outlined text-sm">arrow_forward</span>
             </div>
           </a>
         ))}

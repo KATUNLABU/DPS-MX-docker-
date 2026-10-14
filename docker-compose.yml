@@ -3,19 +3,19 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    # MUY IMPORTANTE: Nombre único acorde al Caddyfile (br.katundps.com)
-    container_name: dps_br_web
+    # MUY IMPORTANTE: Nombre único acorde al Caddyfile (mx.katundps.com)
+    container_name: dps_mx_web
     restart: unless-stopped
     environment:
       - NODE_ENV=production
       - DATABASE_URL=postgresql://katunadmin:katun_secret_123@db:5432/katundps
     ports:
-      - "4323:4321"
+      - "4324:4321"
     volumes:
       # Volumen persistente para imágenes, catálogos y PDFs subidos por el CMS
-      - uploads_data:/app/dist/client/uploads
+      - dps_mx_uploads_data:/app/dist/client/uploads
     networks:
-      - dps_internal
+      - dps_mx_internal
       - shared_kws_net
     depends_on:
       - db
@@ -27,27 +27,27 @@ services:
 
   db:
     image: postgres:15-alpine
-    container_name: dps_br_db
+    container_name: dps_mx_db
     restart: unless-stopped
     environment:
       POSTGRES_USER: katunadmin
       POSTGRES_PASSWORD: katun_secret_123
       POSTGRES_DB: katundps
     ports:
-      - "5432:5432" # Expone el puerto localmente para herramientas como DBeaver
+      - "5433:5432" # Expone el puerto localmente en el 5433 para evitar conflicto con Brasil (5432)
     volumes:
-      - pgdata:/var/lib/postgresql/data
+      - dps_mx_pgdata:/var/lib/postgresql/data
       # Inicialización automática con todas las tablas del CMS al primer arranque:
       - ./supabase/vultr_postgres_schema.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
     networks:
-      - dps_internal
+      - dps_mx_internal
 
 volumes:
-  pgdata:
-  uploads_data:
+  dps_mx_pgdata:
+  dps_mx_uploads_data:
 
 networks:
-  dps_internal:
+  dps_mx_internal:
     driver: bridge
   shared_kws_net:
     external: true
