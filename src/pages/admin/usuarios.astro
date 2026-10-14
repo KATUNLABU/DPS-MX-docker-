@@ -8,7 +8,7 @@ const profiles = await getBlogProfiles();
 
 <Layout
   title="Gestión de Usuarios & Roles | Katun DPS CMS"
-  description="Control de usuarios y permisos de acceso para el blog de Katun DPS."
+  description="Control de usuarios, asignación de contraseñas y permisos de acceso para el CMS de Katun DPS."
 >
   <div class="min-h-screen bg-[#f8fafc] text-slate-900 flex flex-col md:flex-row">
     
@@ -76,65 +76,83 @@ const profiles = await getBlogProfiles();
 
     <!-- CONTENIDO PRINCIPAL -->
     <main class="flex-1 p-6 sm:p-8 lg:p-10 space-y-6 overflow-y-auto">
+      <!-- HEADER CON ACCIÓN DE CREAR USUARIO -->
       <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pb-6 border-b border-slate-200">
         <div>
-          <h1 class="text-2xl font-extrabold text-slate-900">
-            Usuarios y Roles
-          </h1>
+          <div class="flex items-center gap-2">
+            <h1 class="text-2xl font-extrabold text-slate-900">
+              Usuarios y Roles
+            </h1>
+            <span id="user-count-badge" class="px-2 py-0.5 bg-sky-100 text-[#00aeef] text-xs font-bold rounded-full">
+              {profiles.length} activos
+            </span>
+          </div>
           <p class="text-xs text-slate-500 mt-1">
-            Administra los roles de acceso y permisos de publicación del equipo.
+            Administra accesos, contraseñas y permisos del equipo editorial y administrativo.
           </p>
         </div>
 
         <button
-          id="add-user-btn"
-          class="px-4 py-2 bg-[#00aeef] hover:bg-[#0098d4] text-white text-xs font-bold rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
+          id="btn-open-create-modal"
+          class="px-4 py-2.5 bg-[#00aeef] hover:bg-[#0098d4] text-white text-xs font-bold rounded-lg flex items-center gap-2 transition-all shadow-xs hover:shadow-md cursor-pointer"
         >
-          <span class="material-symbols-outlined text-sm">person_add</span>
-          <span>Nuevo Usuario</span>
+          <span class="material-symbols-outlined text-base">person_add</span>
+          <span>Nuevo Colaborador</span>
         </button>
       </div>
 
       <!-- TARJETAS DE ROLES -->
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
         <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-1 shadow-xs">
-          <div class="flex items-center gap-1 text-[#00aeef] font-bold uppercase font-mono text-[11px]">
+          <div class="flex items-center gap-1.5 text-[#00aeef] font-bold uppercase font-mono text-[11px]">
             <span class="material-symbols-outlined text-base">shield_person</span>
             SUPERADMIN / ADMIN
           </div>
-          <p class="text-slate-500 text-xs">
-            Acceso total para publicar, editar, borrar y administrar usuarios.
+          <p class="text-slate-500 text-xs leading-relaxed">
+            Acceso total para publicar, editar, borrar y administrar usuarios y contraseñas.
           </p>
         </div>
 
         <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-1 shadow-xs">
-          <div class="flex items-center gap-1 text-emerald-600 font-bold uppercase font-mono text-[11px]">
+          <div class="flex items-center gap-1.5 text-emerald-600 font-bold uppercase font-mono text-[11px]">
             <span class="material-symbols-outlined text-base">draw</span>
             EDITOR
           </div>
-          <p class="text-slate-500 text-xs">
-            Puede crear, editar y estructurar publicaciones en el editor visual.
+          <p class="text-slate-500 text-xs leading-relaxed">
+            Puede redactar, publicar y diseñar artículos en el Editor Visual Canva y gestionar catálogo.
           </p>
         </div>
 
         <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-1 shadow-xs">
-          <div class="flex items-center gap-1 text-purple-600 font-bold uppercase font-mono text-[11px]">
+          <div class="flex items-center gap-1.5 text-purple-600 font-bold uppercase font-mono text-[11px]">
             <span class="material-symbols-outlined text-base">edit_note</span>
             AUTOR
           </div>
-          <p class="text-slate-500 text-xs">
-            Redacción de borradores propios para revisión y aprobación.
+          <p class="text-slate-500 text-xs leading-relaxed">
+            Redacción de borradores propios para revisión y aprobación previa a publicación.
           </p>
         </div>
       </div>
 
-      <!-- TABLA DE USUARIOS -->
+      <!-- TABLA DE USUARIOS Y BUSCADOR -->
       <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs">
-        <div class="p-5 border-b border-slate-100 bg-slate-50/50">
-          <h2 class="text-base font-bold text-slate-900">
-            Equipo Registrado
-          </h2>
-          <p class="text-xs text-slate-500">Asigna o cambia el rol de los colaboradores.</p>
+        <div class="p-4 sm:p-5 border-b border-slate-100 flex flex-col sm:flex-row justify-between items-stretch sm:items-center gap-3 bg-slate-50/50">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">
+              Equipo Registrado
+            </h2>
+            <p class="text-xs text-slate-500">Asigna o actualiza roles, datos y contraseñas de acceso.</p>
+          </div>
+
+          <div class="relative w-full sm:w-72">
+            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-base">search</span>
+            <input
+              type="text"
+              id="search-user-input"
+              placeholder="Buscar por nombre o correo..."
+              class="w-full pl-9 pr-3 py-1.5 bg-white border border-slate-200 rounded-lg text-xs text-slate-900 focus:outline-none focus:border-[#00aeef] focus:ring-1 focus:ring-[#00aeef]"
+            />
+          </div>
         </div>
 
         <div class="overflow-x-auto">
@@ -145,204 +163,868 @@ const profiles = await getBlogProfiles();
                 <th class="p-4">Rol</th>
                 <th class="p-4">Permisos</th>
                 <th class="p-4">Estado</th>
-                <th class="p-4 text-right">Acción</th>
+                <th class="p-4 text-right">Acciones</th>
               </tr>
             </thead>
             <tbody id="users-table-body" class="divide-y divide-slate-100 text-slate-700">
-              <!-- Inyectado por JS -->
+              <!-- Renderizado dinámicamente -->
             </tbody>
           </table>
         </div>
       </div>
     </main>
 
-    <!-- MODAL DE EDICIÓN DE ROL -->
-    <div id="role-modal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-2xs z-50 flex items-center justify-center p-4 hidden">
-      <div class="bg-white border border-slate-200 rounded-xl w-full max-w-md p-6 space-y-4 shadow-xl relative">
-        <div class="flex justify-between items-center pb-3 border-b border-slate-100">
-          <h3 class="text-base font-bold text-slate-900">
-            Modificar Rol de Usuario
-          </h3>
-          <button id="close-role-modal-btn" class="text-slate-400 hover:text-slate-600 cursor-pointer">
-            <span class="material-symbols-outlined">close</span>
+    <!-- ========================================== -->
+    <!-- MODAL: REGISTRAR NUEVO USUARIO             -->
+    <!-- ========================================== -->
+    <div id="create-user-modal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-2xs z-50 flex items-center justify-center p-4 hidden">
+      <div class="bg-white border border-slate-200 rounded-2xl w-full max-w-lg p-6 sm:p-7 space-y-5 shadow-2xl relative animate-in fade-in zoom-in-95 duration-150">
+        <div class="flex justify-between items-start pb-3 border-b border-slate-100">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-sky-50 text-[#00aeef] flex items-center justify-center">
+              <span class="material-symbols-outlined text-xl">person_add</span>
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">
+                Registrar Nuevo Colaborador
+              </h3>
+              <p class="text-xs text-slate-500">
+                Crea una cuenta y asígnale su contraseña de acceso al CMS.
+              </p>
+            </div>
+          </div>
+          <button id="btn-close-create-modal" class="text-slate-400 hover:text-slate-600 cursor-pointer p-1 rounded-md hover:bg-slate-100">
+            <span class="material-symbols-outlined text-lg">close</span>
           </button>
         </div>
 
-        <div class="space-y-3.5 text-xs">
+        <form id="create-user-form" class="space-y-4 text-xs">
+          <!-- Nombre completo -->
           <div>
-            <label class="block font-bold text-slate-700 uppercase font-mono mb-1">Nombre</label>
-            <input type="text" id="modal-user-name" disabled class="w-full p-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-600" />
+            <label class="block font-bold text-slate-700 uppercase tracking-wider text-[11px] mb-1.5">
+              Nombre Completo <span class="text-rose-500">*</span>
+            </label>
+            <div class="relative">
+              <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-base">person</span>
+              <input
+                type="text"
+                id="create-full-name"
+                required
+                placeholder="Ej: Roberto Morales"
+                class="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-xs focus:bg-white focus:border-[#00aeef] focus:outline-none focus:ring-1 focus:ring-[#00aeef]"
+              />
+            </div>
           </div>
 
+          <!-- Correo electrónico -->
           <div>
-            <label class="block font-bold text-slate-700 uppercase font-mono mb-1">Correo Electrónico</label>
-            <input type="text" id="modal-user-email" disabled class="w-full p-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-600" />
+            <label class="block font-bold text-slate-700 uppercase tracking-wider text-[11px] mb-1.5">
+              Correo Electrónico (Usuario de inicio de sesión) <span class="text-rose-500">*</span>
+            </label>
+            <div class="relative">
+              <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-base">mail</span>
+              <input
+                type="email"
+                id="create-email"
+                required
+                placeholder="ejemplo@katundps.com"
+                class="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-xs focus:bg-white focus:border-[#00aeef] focus:outline-none focus:ring-1 focus:ring-[#00aeef]"
+              />
+            </div>
           </div>
 
+          <!-- Rol en el CMS -->
           <div>
-            <label class="block font-bold text-slate-700 uppercase font-mono mb-1">Rol</label>
-            <select id="modal-user-role-select" class="w-full p-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 focus:border-[#00aeef]">
-              <option value="superadmin">SuperAdmin (Acceso Total)</option>
-              <option value="admin">Admin (Gestión y Publicación)</option>
-              <option value="editor">Editor (Edición de Artículos)</option>
-              <option value="author">Autor (Borradores Propios)</option>
+            <label class="block font-bold text-slate-700 uppercase tracking-wider text-[11px] mb-1.5">
+              Rol de Acceso <span class="text-rose-500">*</span>
+            </label>
+            <select
+              id="create-role"
+              class="w-full p-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-xs font-medium focus:bg-white focus:border-[#00aeef] focus:outline-none"
+            >
+              <option value="editor" selected>Editor (Recomendado - Crear y diseñar publicaciones)</option>
+              <option value="admin">Administrador (Gestión total de blog y catálogo)</option>
+              <option value="superadmin">SuperAdmin (Acceso completo y gestión de usuarios)</option>
+              <option value="author">Autor (Solo redacción de borradores propios)</option>
             </select>
+          </div>
+
+          <!-- Contraseña de Acceso -->
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <label class="block font-bold text-slate-700 uppercase tracking-wider text-[11px]">
+                Contraseña Inicial <span class="text-rose-500">*</span>
+              </label>
+              <button
+                type="button"
+                id="btn-generate-create-pwd"
+                class="text-[11px] text-[#00aeef] hover:text-[#0098d4] font-bold flex items-center gap-1 cursor-pointer hover:underline"
+              >
+                <span class="material-symbols-outlined text-xs">bolt</span>
+                <span>Generar Contraseña Segura</span>
+              </button>
+            </div>
+
+            <div class="relative">
+              <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-base">lock</span>
+              <input
+                type="password"
+                id="create-password"
+                required
+                minlength="6"
+                placeholder="Mínimo 6 caracteres"
+                class="w-full pl-9 pr-20 py-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-xs focus:bg-white focus:border-[#00aeef] focus:outline-none focus:ring-1 focus:ring-[#00aeef] font-mono"
+              />
+              <div class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-1">
+                <button
+                  type="button"
+                  id="btn-toggle-create-pwd"
+                  class="text-slate-400 hover:text-slate-600 p-1 cursor-pointer"
+                  title="Ver / Ocultar Contraseña"
+                >
+                  <span class="material-symbols-outlined text-base">visibility</span>
+                </button>
+                <button
+                  type="button"
+                  id="btn-copy-create-pwd"
+                  class="text-slate-400 hover:text-[#00aeef] p-1 cursor-pointer"
+                  title="Copiar contraseña"
+                >
+                  <span class="material-symbols-outlined text-base">content_copy</span>
+                </button>
+              </div>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-1">
+              Esta es la contraseña con la que el usuario ingresará en <span class="font-mono text-slate-600">/admin/login</span>.
+            </p>
+          </div>
+
+          <!-- Alerta de error -->
+          <div id="create-error-alert" class="hidden p-3 bg-rose-50 border border-rose-200 rounded-lg text-rose-700 text-xs flex items-center gap-2">
+            <span class="material-symbols-outlined text-base shrink-0">error</span>
+            <span id="create-error-msg">Error al crear usuario.</span>
+          </div>
+
+          <!-- Botones de Acción -->
+          <div class="pt-3 border-t border-slate-100 flex justify-end gap-2.5">
+            <button
+              type="button"
+              id="btn-cancel-create-modal"
+              class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-lg transition-colors cursor-pointer"
+            >
+              Cancelar
+            </button>
+            <button
+              type="submit"
+              id="btn-submit-create-user"
+              class="px-5 py-2 bg-[#00aeef] hover:bg-[#0098d4] text-white font-bold rounded-lg flex items-center gap-1.5 transition-colors shadow-xs cursor-pointer"
+            >
+              <span class="material-symbols-outlined text-sm">check</span>
+              <span id="btn-submit-create-text">Crear Usuario</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL: ÉXITO Y COPIAR CREDENCIALES         -->
+    <!-- ========================================== -->
+    <div id="success-credentials-modal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-2xs z-50 flex items-center justify-center p-4 hidden">
+      <div class="bg-white border border-slate-200 rounded-2xl w-full max-w-md p-6 space-y-4 shadow-2xl relative animate-in fade-in zoom-in-95 duration-150">
+        <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-2xl">check_circle</span>
+          </div>
+          <div>
+            <h3 class="text-base font-bold text-slate-900">
+              ¡Usuario Creado Exitosamente!
+            </h3>
+            <p class="text-xs text-slate-500">
+              Copia las credenciales para enviarlas a tu colaborador.
+            </p>
           </div>
         </div>
 
-        <div class="pt-3 border-t border-slate-100 flex justify-end gap-2">
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2.5 text-xs font-mono">
+          <div class="flex justify-between items-center pb-2 border-b border-slate-200/60">
+            <span class="text-slate-400 font-sans text-[11px] uppercase font-bold">Portal de Acceso:</span>
+            <span class="text-[#00aeef] font-semibold" id="cred-login-url">/admin/login</span>
+          </div>
+          <div class="flex justify-between items-center pb-2 border-b border-slate-200/60">
+            <span class="text-slate-400 font-sans text-[11px] uppercase font-bold">Correo:</span>
+            <span class="text-slate-900 font-bold" id="cred-email">-</span>
+          </div>
+          <div class="flex justify-between items-center pb-2 border-b border-slate-200/60">
+            <span class="text-slate-400 font-sans text-[11px] uppercase font-bold">Contraseña:</span>
+            <span class="text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded" id="cred-password">-</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="text-slate-400 font-sans text-[11px] uppercase font-bold">Rol:</span>
+            <span class="text-slate-700 font-bold uppercase" id="cred-role">-</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2 pt-2">
           <button
-            id="save-user-perms-btn"
-            class="px-4 py-2 bg-[#00aeef] hover:bg-[#0098d4] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-colors cursor-pointer"
+            type="button"
+            id="btn-copy-all-creds"
+            class="flex-1 py-2 px-3 bg-[#00aeef] hover:bg-[#0098d4] text-white font-bold text-xs rounded-lg flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
           >
-            Guardar
+            <span class="material-symbols-outlined text-sm">content_copy</span>
+            <span id="btn-copy-all-text">Copiar Datos de Acceso</span>
+          </button>
+          <button
+            type="button"
+            id="btn-close-creds-modal"
+            class="py-2 px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs rounded-lg transition-colors cursor-pointer"
+          >
+            Listo, cerrar
           </button>
         </div>
       </div>
     </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL: EDITAR USUARIO & CONTRASEÑA         -->
+    <!-- ========================================== -->
+    <div id="edit-user-modal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-2xs z-50 flex items-center justify-center p-4 hidden">
+      <div class="bg-white border border-slate-200 rounded-2xl w-full max-w-md p-6 space-y-4 shadow-xl relative animate-in fade-in zoom-in-95 duration-150">
+        <div class="flex justify-between items-center pb-3 border-b border-slate-100">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-lg bg-sky-50 text-[#00aeef] flex items-center justify-center">
+              <span class="material-symbols-outlined text-lg">manage_accounts</span>
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">
+                Editar Colaborador
+              </h3>
+              <p class="text-xs text-slate-500">Actualiza rol, nombre o asigna una nueva contraseña.</p>
+            </div>
+          </div>
+          <button id="btn-close-edit-modal" class="text-slate-400 hover:text-slate-600 cursor-pointer p-1">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <form id="edit-user-form" class="space-y-3.5 text-xs">
+          <div>
+            <label class="block font-bold text-slate-700 uppercase tracking-wider text-[11px] mb-1">Nombre Completo</label>
+            <input
+              type="text"
+              id="edit-user-name"
+              required
+              class="w-full p-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 focus:bg-white focus:border-[#00aeef] focus:outline-none"
+            />
+          </div>
+
+          <div>
+            <label class="block font-bold text-slate-700 uppercase tracking-wider text-[11px] mb-1">Correo Electrónico</label>
+            <input
+              type="text"
+              id="edit-user-email"
+              disabled
+              class="w-full p-2 bg-slate-100 border border-slate-200 rounded-lg text-slate-500 cursor-not-allowed font-mono text-[11px]"
+            />
+          </div>
+
+          <div>
+            <label class="block font-bold text-slate-700 uppercase tracking-wider text-[11px] mb-1">Rol en el CMS</label>
+            <select
+              id="edit-user-role"
+              class="w-full p-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 focus:bg-white focus:border-[#00aeef] focus:outline-none"
+            >
+              <option value="superadmin">SuperAdmin (Acceso Total)</option>
+              <option value="admin">Admin (Gestión y Publicación)</option>
+              <option value="editor">Editor (Crear y Diseñar)</option>
+              <option value="author">Autor (Borradores Propios)</option>
+            </select>
+          </div>
+
+          <!-- ASIGNAR NUEVA CONTRASEÑA -->
+          <div class="p-3 bg-amber-50/70 border border-amber-200 rounded-xl space-y-2">
+            <div class="flex items-center justify-between">
+              <label class="font-bold text-amber-900 uppercase tracking-wider text-[11px] flex items-center gap-1">
+                <span class="material-symbols-outlined text-sm text-amber-600">lock_reset</span>
+                Asignar Nueva Contraseña
+              </label>
+              <button
+                type="button"
+                id="btn-generate-edit-pwd"
+                class="text-[11px] text-amber-800 hover:text-amber-950 font-bold flex items-center gap-1 cursor-pointer hover:underline"
+              >
+                <span class="material-symbols-outlined text-xs">bolt</span>
+                <span>Generar</span>
+              </button>
+            </div>
+            <div class="relative">
+              <input
+                type="password"
+                id="edit-user-password"
+                placeholder="Dejar en blanco para no modificarla"
+                minlength="6"
+                class="w-full pl-3 pr-10 py-1.5 bg-white border border-amber-300 rounded-lg text-slate-900 text-xs focus:outline-none focus:border-amber-500 font-mono"
+              />
+              <button
+                type="button"
+                id="btn-toggle-edit-pwd"
+                class="absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1 cursor-pointer"
+              >
+                <span class="material-symbols-outlined text-base">visibility</span>
+              </button>
+            </div>
+            <p class="text-[10px] text-amber-700">
+              Solo escribe una contraseña si deseas restablecer la clave del usuario.
+            </p>
+          </div>
+
+          <div id="edit-error-alert" class="hidden p-2.5 bg-rose-50 border border-rose-200 rounded-lg text-rose-700 text-xs">
+            <span id="edit-error-msg">Error actualizando colaborador.</span>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 flex justify-between items-center">
+            <button
+              type="button"
+              id="btn-delete-user"
+              class="px-3 py-1.5 text-rose-600 hover:bg-rose-50 rounded-lg text-xs font-bold transition-colors cursor-pointer flex items-center gap-1"
+            >
+              <span class="material-symbols-outlined text-sm">delete</span>
+              <span>Eliminar</span>
+            </button>
+
+            <div class="flex gap-2">
+              <button
+                type="button"
+                id="btn-cancel-edit-modal"
+                class="px-3.5 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-lg transition-colors cursor-pointer"
+              >
+                Cancelar
+              </button>
+              <button
+                type="submit"
+                id="btn-submit-edit-user"
+                class="px-4 py-1.5 bg-[#00aeef] hover:bg-[#0098d4] text-white font-bold rounded-lg transition-colors shadow-xs cursor-pointer flex items-center gap-1"
+              >
+                <span>Guardar Cambios</span>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
   </div>
 
-  <script is:inline define:vars={{ profiles }}>
+  <script is:inline define:vars={{ initialProfiles: profiles }}>
     document.addEventListener('DOMContentLoaded', () => {
+      // 1. Verificación de Sesión
       const sessionStr = localStorage.getItem('dps_admin_session');
       if (!sessionStr) {
         window.location.href = '/admin/login';
         return;
       }
 
-      const storedProfiles = localStorage.getItem('dps_custom_profiles');
-      let userList = storedProfiles ? JSON.parse(storedProfiles) : profiles;
+      let currentSession = null;
+      try {
+        currentSession = JSON.parse(sessionStr);
+      } catch (e) {
+        window.location.href = '/admin/login';
+        return;
+      }
 
+      // Estado de usuarios
+      let userList = Array.isArray(initialProfiles) ? [...initialProfiles] : [];
+
+      // Sincronizar perfiles actualizados desde el servidor
+      async function syncProfilesFromServer() {
+        try {
+          const res = await fetch('/api/users');
+          if (res.ok) {
+            const data = await res.json();
+            if (Array.isArray(data) && data.length > 0) {
+              userList = data;
+              renderUsers();
+            }
+          }
+        } catch (err) {
+          console.warn('Usando perfiles locales de inicio:', err);
+        }
+      }
+
+      // Elementos del DOM
       const tableBody = document.getElementById('users-table-body');
-      const roleModal = document.getElementById('role-modal');
-      const closeRoleModalBtn = document.getElementById('close-role-modal-btn');
-      const saveUserPermsBtn = document.getElementById('save-user-perms-btn');
+      const searchInput = document.getElementById('search-user-input');
+      const userCountBadge = document.getElementById('user-count-badge');
 
-      const modalName = document.getElementById('modal-user-name');
-      const modalEmail = document.getElementById('modal-user-email');
-      const modalRole = document.getElementById('modal-user-role-select');
+      // Modales
+      const createModal = document.getElementById('create-user-modal');
+      const editModal = document.getElementById('edit-user-modal');
+      const credsModal = document.getElementById('success-credentials-modal');
 
-      let currentEditingId = null;
+      // Botón abrir modal de creación
+      const btnOpenCreateModal = document.getElementById('btn-open-create-modal');
+      const btnCloseCreateModal = document.getElementById('btn-close-create-modal');
+      const btnCancelCreateModal = document.getElementById('btn-cancel-create-modal');
+      const createForm = document.getElementById('create-user-form');
 
-      function renderUsers() {
+      // Campos de creación
+      const createFullName = document.getElementById('create-full-name');
+      const createEmail = document.getElementById('create-email');
+      const createRole = document.getElementById('create-role');
+      const createPassword = document.getElementById('create-password');
+      const btnGenerateCreatePwd = document.getElementById('btn-generate-create-pwd');
+      const btnToggleCreatePwd = document.getElementById('btn-toggle-create-pwd');
+      const btnCopyCreatePwd = document.getElementById('btn-copy-create-pwd');
+      const createErrorAlert = document.getElementById('create-error-alert');
+      const createErrorMsg = document.getElementById('create-error-msg');
+      const btnSubmitCreate = document.getElementById('btn-submit-create-user');
+      const btnSubmitCreateText = document.getElementById('btn-submit-create-text');
+
+      // Campos de éxito / credenciales
+      const credLoginUrl = document.getElementById('cred-login-url');
+      const credEmail = document.getElementById('cred-email');
+      const credPassword = document.getElementById('cred-password');
+      const credRole = document.getElementById('cred-role');
+      const btnCopyAllCreds = document.getElementById('btn-copy-all-creds');
+      const btnCopyAllText = document.getElementById('btn-copy-all-text');
+      const btnCloseCredsModal = document.getElementById('btn-close-creds-modal');
+
+      // Campos de edición
+      const editForm = document.getElementById('edit-user-form');
+      const editName = document.getElementById('edit-user-name');
+      const editEmail = document.getElementById('edit-user-email');
+      const editRole = document.getElementById('edit-user-role');
+      const editPassword = document.getElementById('edit-user-password');
+      const btnGenerateEditPwd = document.getElementById('btn-generate-edit-pwd');
+      const btnToggleEditPwd = document.getElementById('btn-toggle-edit-pwd');
+      const btnCloseEditModal = document.getElementById('btn-close-edit-modal');
+      const btnCancelEditModal = document.getElementById('btn-cancel-edit-modal');
+      const btnDeleteUser = document.getElementById('btn-delete-user');
+      const editErrorAlert = document.getElementById('edit-error-alert');
+      const editErrorMsg = document.getElementById('edit-error-msg');
+
+      let currentEditingUser = null;
+
+      // Generador de contraseñas amigables y seguras
+      function generateFriendlyPassword() {
+        const words = ['Katun', 'Dps', 'Color', 'Print', 'Press', 'Media', 'Flexo'];
+        const symbols = ['*', '#', '$', '!', '&'];
+        const word = words[Math.floor(Math.random() * words.length)];
+        const symbol = symbols[Math.floor(Math.random() * symbols.length)];
+        const num = Math.floor(1000 + Math.random() * 9000);
+        return `${word}${symbol}${num}`;
+      }
+
+      // Renderizar tabla
+      function renderUsers(filterText = '') {
         if (!tableBody) return;
         tableBody.innerHTML = '';
 
-        userList.forEach(user => {
+        const filter = filterText.toLowerCase().trim();
+        const filtered = userList.filter(u => {
+          if (!filter) return true;
+          return (
+            (u.full_name && u.full_name.toLowerCase().includes(filter)) ||
+            (u.email && u.email.toLowerCase().includes(filter)) ||
+            (u.role && u.role.toLowerCase().includes(filter))
+          );
+        });
+
+        if (userCountBadge) {
+          userCountBadge.textContent = `${userList.length} activo${userList.length === 1 ? '' : 's'}`;
+        }
+
+        if (filtered.length === 0) {
+          const emptyTr = document.createElement('tr');
+          emptyTr.innerHTML = `
+            <td colspan="5" class="p-8 text-center text-slate-400">
+              <span class="material-symbols-outlined text-3xl mb-1 text-slate-300">person_search</span>
+              <p>No se encontraron colaboradores coincidentes.</p>
+            </td>
+          `;
+          tableBody.appendChild(emptyTr);
+          return;
+        }
+
+        filtered.forEach(user => {
           const tr = document.createElement('tr');
           tr.className = 'hover:bg-slate-50/80 transition-colors';
 
           let roleBadge = 'bg-slate-100 text-slate-700';
-          if (user.role === 'superadmin') roleBadge = 'bg-sky-50 text-[#00aeef] font-bold';
-          else if (user.role === 'admin') roleBadge = 'bg-emerald-50 text-emerald-700 font-bold';
-          else if (user.role === 'editor') roleBadge = 'bg-amber-50 text-amber-700 font-bold';
-          else if (user.role === 'author') roleBadge = 'bg-purple-50 text-purple-700 font-bold';
+          let roleTitle = 'Autor';
+          let permissionsText = 'Solo Borrador';
+
+          if (user.role === 'superadmin') {
+            roleBadge = 'bg-sky-50 text-[#00aeef] font-bold border border-sky-100';
+            roleTitle = 'SuperAdmin';
+            permissionsText = 'Acceso Total (Usuarios, Publicar, Borrar)';
+          } else if (user.role === 'admin') {
+            roleBadge = 'bg-emerald-50 text-emerald-700 font-bold border border-emerald-100';
+            roleTitle = 'Admin';
+            permissionsText = 'Gestión Total (Publicar y Catálogo)';
+          } else if (user.role === 'editor') {
+            roleBadge = 'bg-amber-50 text-amber-700 font-bold border border-amber-100';
+            roleTitle = 'Editor';
+            permissionsText = 'Crear, Redactar y Diseñar Notas';
+          } else if (user.role === 'author') {
+            roleBadge = 'bg-purple-50 text-purple-700 font-bold border border-purple-100';
+            roleTitle = 'Autor';
+            permissionsText = 'Borradores Propios para Aprobación';
+          }
+
+          const initial = (user.full_name || user.email || 'U').charAt(0).toUpperCase();
 
           tr.innerHTML = `
             <td class="p-4">
-              <div class="font-bold text-slate-900">${user.full_name}</div>
-              <div class="text-[11px] text-slate-400 font-mono">${user.email}</div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-slate-100 border border-slate-200 text-slate-700 font-bold flex items-center justify-center shrink-0">
+                  ${initial}
+                </div>
+                <div>
+                  <div class="font-bold text-slate-900">${user.full_name || 'Sin Nombre'}</div>
+                  <div class="text-[11px] text-slate-400 font-mono">${user.email}</div>
+                </div>
+              </div>
             </td>
             <td class="p-4">
               <span class="px-2.5 py-1 text-[10px] uppercase font-mono rounded-md ${roleBadge}">
-                ${user.role}
+                ${roleTitle}
               </span>
             </td>
             <td class="p-4 text-slate-600 text-xs">
-              ${user.role === 'superadmin' || user.role === 'admin' ? 'Total (Publicar y Borrar)' : (user.role === 'editor' ? 'Crear y Editar' : 'Solo Borrador')}
+              ${permissionsText}
             </td>
             <td class="p-4">
-              <span class="inline-flex items-center gap-1.5 text-xs text-emerald-600 font-medium">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Activo
+              <span class="inline-flex items-center gap-1.5 text-xs ${user.is_active !== false ? 'text-emerald-600' : 'text-slate-400'} font-medium">
+                <span class="w-1.5 h-1.5 rounded-full ${user.is_active !== false ? 'bg-emerald-500' : 'bg-slate-300'}"></span>
+                ${user.is_active !== false ? 'Activo' : 'Inactivo'}
               </span>
             </td>
             <td class="p-4 text-right">
-              <button
-                class="edit-user-btn px-2.5 py-1.5 bg-slate-100 hover:bg-[#00aeef] hover:text-white text-slate-700 text-xs font-semibold rounded-md transition-colors cursor-pointer"
-                data-id="${user.id}"
-              >
-                Cambiar Rol
-              </button>
+              <div class="flex items-center justify-end gap-1.5">
+                <button
+                  class="edit-user-btn px-2.5 py-1.5 bg-slate-100 hover:bg-[#00aeef] hover:text-white text-slate-700 text-xs font-semibold rounded-lg transition-colors cursor-pointer flex items-center gap-1"
+                  data-email="${user.email}"
+                >
+                  <span class="material-symbols-outlined text-sm">edit</span>
+                  <span>Editar / Clave</span>
+                </button>
+              </div>
             </td>
           `;
 
           tableBody.appendChild(tr);
         });
 
+        // Event listener para editar
         document.querySelectorAll('.edit-user-btn').forEach(btn => {
           btn.addEventListener('click', (e) => {
-            const id = e.currentTarget.getAttribute('data-id');
-            const target = userList.find(u => u.id === id);
+            const email = e.currentTarget.getAttribute('data-email');
+            const target = userList.find(u => u.email === email);
             if (target) {
-              currentEditingId = id;
-              modalName.value = target.full_name;
-              modalEmail.value = target.email;
-              modalRole.value = target.role;
-              roleModal.classList.remove('hidden');
+              currentEditingUser = target;
+              editName.value = target.full_name || '';
+              editEmail.value = target.email || '';
+              editRole.value = target.role || 'editor';
+              editPassword.value = '';
+              editErrorAlert.classList.add('hidden');
+              editModal.classList.remove('hidden');
             }
           });
         });
       }
 
-      if (closeRoleModalBtn && roleModal) {
-        closeRoleModalBtn.addEventListener('click', () => roleModal.classList.add('hidden'));
-      }
-
-      if (saveUserPermsBtn) {
-        saveUserPermsBtn.addEventListener('click', async () => {
-          const target = userList.find(u => u.id === currentEditingId);
-          if (target) {
-            target.role = modalRole.value;
-            localStorage.setItem('dps_custom_profiles', JSON.stringify(userList));
-            renderUsers();
-            roleModal.classList.add('hidden');
-
-            try {
-              await fetch('/api/users', {
-                method: 'PATCH',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ id: currentEditingId, role: modalRole.value, email: target.email })
-              });
-            } catch (err) {
-              console.error('Error actualizando rol en servidor:', err);
-            }
-          }
+      // Buscador
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          renderUsers(e.target.value);
         });
       }
 
-      const addUserBtn = document.getElementById('add-user-btn');
-      if (addUserBtn) {
-        addUserBtn.addEventListener('click', async () => {
-          const email = prompt('Introduce el correo del colaborador:');
-          if (email) {
-            const name = prompt('Nombre completo:') || email.split('@')[0];
-            const newUser = {
-              id: 'usr_' + Date.now(),
+      // --- FLUJO CREAR USUARIO ---
+      if (btnOpenCreateModal) {
+        btnOpenCreateModal.addEventListener('click', () => {
+          createFullName.value = '';
+          createEmail.value = '';
+          createRole.value = 'editor';
+          // Generar contraseña inicial por defecto para agilizar al superadmin
+          createPassword.value = generateFriendlyPassword();
+          createPassword.type = 'text'; // Visible para que el admin la vea de inmediato
+          createErrorAlert.classList.add('hidden');
+          createModal.classList.remove('hidden');
+          createFullName.focus();
+        });
+      }
+
+      function closeCreateModal() {
+        createModal.classList.add('hidden');
+      }
+
+      if (btnCloseCreateModal) btnCloseCreateModal.addEventListener('click', closeCreateModal);
+      if (btnCancelCreateModal) btnCancelCreateModal.addEventListener('click', closeCreateModal);
+
+      // Botón generar contraseña en creación
+      if (btnGenerateCreatePwd) {
+        btnGenerateCreatePwd.addEventListener('click', () => {
+          createPassword.value = generateFriendlyPassword();
+          createPassword.type = 'text';
+          const icon = btnToggleCreatePwd.querySelector('span');
+          if (icon) icon.textContent = 'visibility_off';
+        });
+      }
+
+      // Toggle visibilidad contraseña en creación
+      if (btnToggleCreatePwd) {
+        btnToggleCreatePwd.addEventListener('click', () => {
+          const isPass = createPassword.type === 'password';
+          createPassword.type = isPass ? 'text' : 'password';
+          btnToggleCreatePwd.querySelector('span').textContent = isPass ? 'visibility_off' : 'visibility';
+        });
+      }
+
+      // Copiar contraseña en creación
+      if (btnCopyCreatePwd) {
+        btnCopyCreatePwd.addEventListener('click', () => {
+          if (!createPassword.value) return;
+          navigator.clipboard.writeText(createPassword.value);
+          const icon = btnCopyCreatePwd.querySelector('span');
+          icon.textContent = 'check';
+          setTimeout(() => { icon.textContent = 'content_copy'; }, 1500);
+        });
+      }
+
+      // Enviar formulario de creación
+      if (createForm) {
+        createForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          createErrorAlert.classList.add('hidden');
+
+          const fullName = createFullName.value.trim();
+          const email = createEmail.value.trim().toLowerCase();
+          const role = createRole.value;
+          const password = createPassword.value.trim();
+
+          if (!fullName || !email || !password) {
+            createErrorMsg.textContent = 'Todos los campos son obligatorios.';
+            createErrorAlert.classList.remove('hidden');
+            return;
+          }
+
+          if (password.length < 6) {
+            createErrorMsg.textContent = 'La contraseña debe contener al menos 6 caracteres.';
+            createErrorAlert.classList.remove('hidden');
+            return;
+          }
+
+          btnSubmitCreate.disabled = true;
+          btnSubmitCreateText.textContent = 'Guardando...';
+
+          try {
+            const res = await fetch('/api/users', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                full_name: fullName,
+                email: email,
+                role: role,
+                password: password,
+                is_active: true
+              })
+            });
+
+            const data = await res.json();
+
+            if (!res.ok || !data.success) {
+              createErrorMsg.textContent = data.error || 'Error al crear usuario en la base de datos.';
+              createErrorAlert.classList.remove('hidden');
+              btnSubmitCreate.disabled = false;
+              btnSubmitCreateText.textContent = 'Crear Usuario';
+              return;
+            }
+
+            // Actualizar lista local de usuarios
+            const existingIndex = userList.findIndex(u => u.email === email);
+            const newUserObj = {
+              id: data.user?.id || 'usr_' + Date.now(),
               email: email,
-              full_name: name,
-              role: 'author',
-              permissions: { can_publish: false, can_delete: false, can_manage_users: false, can_edit_all: false },
+              full_name: fullName,
+              role: role,
+              permissions: data.user?.permissions || {
+                can_publish: role === 'superadmin' || role === 'admin' || role === 'editor',
+                can_delete: role === 'superadmin',
+                can_manage_users: role === 'superadmin',
+                can_edit_all: role === 'superadmin' || role === 'admin' || role === 'editor'
+              },
               is_active: true,
               created_at: new Date().toISOString()
             };
-            userList.push(newUser);
-            localStorage.setItem('dps_custom_profiles', JSON.stringify(userList));
-            renderUsers();
 
-            try {
-              await fetch('/api/users', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(newUser)
-              });
-            } catch (err) {
-              console.error('Error guardando usuario en servidor:', err);
+            if (existingIndex >= 0) {
+              userList[existingIndex] = newUserObj;
+            } else {
+              userList.unshift(newUserObj);
             }
+
+            renderUsers();
+            closeCreateModal();
+
+            // Abrir modal de éxito con las credenciales
+            if (credLoginUrl) credLoginUrl.textContent = window.location.origin + '/admin/login';
+            if (credEmail) credEmail.textContent = email;
+            if (credPassword) credPassword.textContent = password;
+            if (credRole) credRole.textContent = role;
+
+            if (credsModal) credsModal.classList.remove('hidden');
+          } catch (err) {
+            createErrorMsg.textContent = 'Error de conexión con el servidor.';
+            createErrorAlert.classList.remove('hidden');
+          } finally {
+            btnSubmitCreate.disabled = false;
+            btnSubmitCreateText.textContent = 'Crear Usuario';
           }
         });
       }
 
+      // Modal de éxito - Copiar credenciales completas
+      if (btnCopyAllCreds) {
+        btnCopyAllCreds.addEventListener('click', () => {
+          const text = `Acceso Katun DPS CMS:\nPortal: ${window.location.origin}/admin/login\nCorreo: ${credEmail.textContent}\nContraseña: ${credPassword.textContent}\nRol: ${credRole.textContent}`;
+          navigator.clipboard.writeText(text);
+          btnCopyAllText.textContent = '¡Copiado al Portapapeles!';
+          setTimeout(() => {
+            btnCopyAllText.textContent = 'Copiar Datos de Acceso';
+          }, 2000);
+        });
+      }
+
+      if (btnCloseCredsModal) {
+        btnCloseCredsModal.addEventListener('click', () => {
+          credsModal.classList.add('hidden');
+        });
+      }
+
+      // --- FLUJO EDITAR USUARIO & RESTABLECER CONTRASEÑA ---
+      function closeEditModal() {
+        editModal.classList.add('hidden');
+        currentEditingUser = null;
+      }
+
+      if (btnCloseEditModal) btnCloseEditModal.addEventListener('click', closeEditModal);
+      if (btnCancelEditModal) btnCancelEditModal.addEventListener('click', closeEditModal);
+
+      if (btnGenerateEditPwd) {
+        btnGenerateEditPwd.addEventListener('click', () => {
+          editPassword.value = generateFriendlyPassword();
+          editPassword.type = 'text';
+          const icon = btnToggleEditPwd.querySelector('span');
+          if (icon) icon.textContent = 'visibility_off';
+        });
+      }
+
+      if (btnToggleEditPwd) {
+        btnToggleEditPwd.addEventListener('click', () => {
+          const isPass = editPassword.type === 'password';
+          editPassword.type = isPass ? 'text' : 'password';
+          btnToggleEditPwd.querySelector('span').textContent = isPass ? 'visibility_off' : 'visibility';
+        });
+      }
+
+      if (editForm) {
+        editForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          if (!currentEditingUser) return;
+
+          const updatedName = editName.value.trim();
+          const updatedRole = editRole.value;
+          const newPassword = editPassword.value.trim();
+
+          const payload = {
+            id: currentEditingUser.id,
+            email: currentEditingUser.email,
+            full_name: updatedName,
+            role: updatedRole
+          };
+
+          if (newPassword) {
+            if (newPassword.length < 6) {
+              editErrorMsg.textContent = 'La nueva contraseña debe tener al menos 6 caracteres.';
+              editErrorAlert.classList.remove('hidden');
+              return;
+            }
+            payload.password = newPassword;
+          }
+
+          try {
+            const res = await fetch('/api/users', {
+              method: 'PATCH',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload)
+            });
+
+            const data = await res.json();
+            if (!res.ok || !data.success) {
+              editErrorMsg.textContent = data.error || 'Error al actualizar usuario.';
+              editErrorAlert.classList.remove('hidden');
+              return;
+            }
+
+            // Actualizar localmente
+            currentEditingUser.full_name = updatedName;
+            currentEditingUser.role = updatedRole;
+            renderUsers();
+            closeEditModal();
+
+            if (newPassword) {
+              alert(`Contraseña actualizada con éxito para ${currentEditingUser.email}.\nNueva contraseña: ${newPassword}`);
+            }
+          } catch (err) {
+            editErrorMsg.textContent = 'Error de conexión con el servidor.';
+            editErrorAlert.classList.remove('hidden');
+          }
+        });
+      }
+
+      // Eliminar usuario
+      if (btnDeleteUser) {
+        btnDeleteUser.addEventListener('click', async () => {
+          if (!currentEditingUser) return;
+
+          if (currentEditingUser.email === 'admin@katundps.com') {
+            alert('No se puede eliminar la cuenta principal de administrador.');
+            return;
+          }
+
+          const confirmed = confirm(`¿Estás seguro de eliminar al colaborador ${currentEditingUser.full_name || currentEditingUser.email}? Esta acción no se puede deshacer.`);
+          if (!confirmed) return;
+
+          try {
+            const res = await fetch('/api/users', {
+              method: 'DELETE',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                id: currentEditingUser.id,
+                email: currentEditingUser.email
+              })
+            });
+
+            const data = await res.json();
+            if (!res.ok || !data.success) {
+              alert(data.error || 'Error al eliminar usuario.');
+              return;
+            }
+
+            userList = userList.filter(u => u.email !== currentEditingUser.email);
+            renderUsers();
+            closeEditModal();
+          } catch (err) {
+            alert('Error de conexión al eliminar usuario.');
+          }
+        });
+      }
+
+      // Render inicial
       renderUsers();
+      // Sincronizar en segundo plano
+      syncProfilesFromServer();
     });
   </script>
 </Layout>

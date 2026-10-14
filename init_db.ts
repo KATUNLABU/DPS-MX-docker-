@@ -69,15 +69,18 @@ async function initDb() {
         role VARCHAR(50) NOT NULL DEFAULT 'author',
         permissions JSONB NOT NULL DEFAULT '{"can_publish": false, "can_delete": false, "can_manage_users": false, "can_edit_all": false}'::jsonb,
         is_active BOOLEAN NOT NULL DEFAULT true,
+        password_hash TEXT DEFAULT NULL,
         created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
         updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
       );
     `;
+    await sql`ALTER TABLE blog_profiles ADD COLUMN IF NOT EXISTS password_hash TEXT;`;
     console.log('✅ Tabla "blog_profiles" lista.');
 
     const profileCount = await sql`SELECT COUNT(*) FROM blog_profiles`;
     if (profileCount[0].count === '0') {
       console.log('📥 Insertando usuarios administradores iniciales...');
+      // Hashes precalculados para AdminKatun2026! y EditorKatun2026!
       await sql`
         INSERT INTO blog_profiles (email, full_name, role, permissions, avatar_url)
         VALUES 
