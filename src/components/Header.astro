@@ -1,5 +1,5 @@
 ---
-import DpsLogo from './DpsLogo.astro';
+import DpsLogo from "./DpsLogo.astro";
 ---
 
 <header
@@ -18,7 +18,11 @@ import DpsLogo from './DpsLogo.astro';
         <span class="material-symbols-outlined text-2xl">menu</span>
       </button>
 
-      <a href="/" class="flex items-center group cursor-crosshair py-1" aria-label="Katun DPS Início">
+      <a
+        href="/"
+        class="flex items-center group cursor-crosshair py-1"
+        aria-label="Katun DPS Início"
+      >
         <DpsLogo class="h-9 sm:h-10 w-auto" theme="light" />
       </a>
     </div>
@@ -55,36 +59,37 @@ import DpsLogo from './DpsLogo.astro';
             href="/"
             class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-[#00aeef]/10 hover:text-[#00aeef] transition-colors cursor-crosshair font-semibold"
           >
-            <span class="material-symbols-outlined text-sm text-slate-400">home</span>
+            <span class="material-symbols-outlined text-sm text-slate-400"
+              >home</span
+            >
             <span>Página Principal</span>
           </a>
           <a
             href="/#specs"
             class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-[#00aeef]/10 hover:text-[#00aeef] transition-colors cursor-crosshair"
           >
-            <span class="material-symbols-outlined text-sm text-slate-400">memory</span>
+            <span class="material-symbols-outlined text-sm text-slate-400"
+              >memory</span
+            >
             <span>Tecnología Memjet & Láser</span>
           </a>
           <a
             href="/#industries"
             class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-[#00aeef]/10 hover:text-[#00aeef] transition-colors cursor-crosshair"
           >
-            <span class="material-symbols-outlined text-sm text-slate-400">factory</span>
+            <span class="material-symbols-outlined text-sm text-slate-400"
+              >factory</span
+            >
             <span>Sectores Industriales</span>
           </a>
           <a
             href="/#process"
             class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-[#00aeef]/10 hover:text-[#00aeef] transition-colors cursor-crosshair"
           >
-            <span class="material-symbols-outlined text-sm text-slate-400">precision_manufacturing</span>
+            <span class="material-symbols-outlined text-sm text-slate-400"
+              >precision_manufacturing</span
+            >
             <span>Proceso de Trabajo</span>
-          </a>
-          <a
-            href="/#calculator"
-            class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-[#00aeef]/10 hover:text-[#00aeef] transition-colors cursor-crosshair"
-          >
-            <span class="material-symbols-outlined text-sm text-slate-400">calculate</span>
-            <span>Simulador de ROI</span>
           </a>
         </div>
       </div>
@@ -129,7 +134,10 @@ import DpsLogo from './DpsLogo.astro';
     <!-- Header Actions (Region Flag + WhatsApp) -->
     <div class="flex items-center gap-3">
       <!-- Region Selector Badge -->
-      <div class="hidden sm:flex items-center gap-1.5 px-2.5 py-1 bg-slate-100 border border-slate-200 text-[11px] font-['Space_Grotesk',monospace] font-semibold text-slate-700" title="Katun DPS México & América Latina">
+      <div
+        class="hidden sm:flex items-center gap-1.5 px-2.5 py-1 bg-slate-100 border border-slate-200 text-[11px] font-['Space_Grotesk',monospace] font-semibold text-slate-700"
+        title="Katun DPS México & América Latina"
+      >
         <span>🇲🇽</span>
         <span>MX / ES</span>
       </div>
@@ -195,28 +203,33 @@ import DpsLogo from './DpsLogo.astro';
           href="/#specs"
           onclick="toggleDrawer()"
         >
-          <span class="material-symbols-outlined text-xs">memory</span> Tecnología Memjet & Láser
+          <span class="material-symbols-outlined text-xs">memory</span> Tecnología
+          Memjet & Láser
         </a>
         <a
           class="p-2 text-xs text-slate-600 hover:text-[#00aeef] flex items-center gap-2"
           href="/#industries"
           onclick="toggleDrawer()"
         >
-          <span class="material-symbols-outlined text-xs">factory</span> Sectores Industriales
+          <span class="material-symbols-outlined text-xs">factory</span> Sectores
+          Industriales
         </a>
         <a
           class="p-2 text-xs text-slate-600 hover:text-[#00aeef] flex items-center gap-2"
           href="/#process"
           onclick="toggleDrawer()"
         >
-          <span class="material-symbols-outlined text-xs">precision_manufacturing</span> Proceso de Trabajo
+          <span class="material-symbols-outlined text-xs"
+            >precision_manufacturing</span
+          > Proceso de Trabajo
         </a>
         <a
           class="p-2 text-xs text-slate-600 hover:text-[#00aeef] flex items-center gap-2"
           href="/#calculator"
           onclick="toggleDrawer()"
         >
-          <span class="material-symbols-outlined text-xs">calculate</span> Simulador de ROI
+          <span class="material-symbols-outlined text-xs">calculate</span> Simulador
+          de ROI
         </a>
       </div>
 
@@ -226,7 +239,8 @@ import DpsLogo from './DpsLogo.astro';
         href="/catalogo"
         onclick="toggleDrawer()"
       >
-        <span class="material-symbols-outlined text-slate-400">inventory_2</span> Catálogo Completo
+        <span class="material-symbols-outlined text-slate-400">inventory_2</span
+        > Catálogo Completo
       </a>
 
       <a
@@ -235,7 +249,8 @@ import DpsLogo from './DpsLogo.astro';
         href="/industrias"
         onclick="toggleDrawer()"
       >
-        <span class="material-symbols-outlined text-slate-400">factory</span> Industrias & Sectores
+        <span class="material-symbols-outlined text-slate-400">factory</span> Industrias
+        & Sectores
       </a>
 
       <a
@@ -244,7 +259,8 @@ import DpsLogo from './DpsLogo.astro';
         href="/blog"
         onclick="toggleDrawer()"
       >
-        <span class="material-symbols-outlined text-slate-400">article</span> Blog & Artículos
+        <span class="material-symbols-outlined text-slate-400">article</span> Blog
+        & Artículos
       </a>
 
       <a
@@ -253,7 +269,8 @@ import DpsLogo from './DpsLogo.astro';
         href="/contacto"
         onclick="toggleDrawer()"
       >
-        <span class="material-symbols-outlined text-slate-400">mail</span> Hablar con un Especialista
+        <span class="material-symbols-outlined text-slate-400">mail</span> Hablar
+        con un Especialista
       </a>
     </nav>
 
@@ -264,9 +281,9 @@ import DpsLogo from './DpsLogo.astro';
         ATENCIÓN KATUN DPS MÉXICO
       </p>
       <p class="text-xs text-slate-600">Asesoría Técnica y Comercial</p>
-      <a 
-        href="https://wa.me/5511945222069" 
-        target="_blank" 
+      <a
+        href="https://wa.me/5511945222069"
+        target="_blank"
         rel="noopener"
         class="text-xs text-[#00aeef] font-bold block hover:underline"
       >
@@ -306,18 +323,22 @@ import DpsLogo from './DpsLogo.astro';
     ];
 
     // Clear active states
-    [navInicio, navCatalogo, navIndustrias, navBlog, navContacto].forEach((el) => {
-      if (el) {
-        el.classList.remove(...activeClasses);
-        el.classList.add("text-slate-600");
-      }
-    });
+    [navInicio, navCatalogo, navIndustrias, navBlog, navContacto].forEach(
+      (el) => {
+        if (el) {
+          el.classList.remove(...activeClasses);
+          el.classList.add("text-slate-600");
+        }
+      },
+    );
 
-    [mNavInicio, mNavCatalogo, mNavIndustrias, mNavBlog, mNavContacto].forEach((el) => {
-      if (el) {
-        el.classList.remove(...mobileActiveClasses);
-      }
-    });
+    [mNavInicio, mNavCatalogo, mNavIndustrias, mNavBlog, mNavContacto].forEach(
+      (el) => {
+        if (el) {
+          el.classList.remove(...mobileActiveClasses);
+        }
+      },
+    );
 
     // Apply active highlight based on current route
     if (currentPath === "/blog" || currentPath.startsWith("/blog")) {
@@ -326,7 +347,10 @@ import DpsLogo from './DpsLogo.astro';
         navBlog.classList.remove("text-slate-600");
       }
       if (mNavBlog) mNavBlog.classList.add(...mobileActiveClasses);
-    } else if (currentPath === "/catalogo" || currentPath.startsWith("/catalogo")) {
+    } else if (
+      currentPath === "/catalogo" ||
+      currentPath.startsWith("/catalogo")
+    ) {
       if (navCatalogo) {
         navCatalogo.classList.add(...activeClasses);
         navCatalogo.classList.remove("text-slate-600");
