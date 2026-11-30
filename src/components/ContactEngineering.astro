@@ -1,7 +1,7 @@
 ---
 ---
 
-<section id="contact" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200 scroll-mt-20">
+<section id="contact" class="deferred-section py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200 scroll-mt-20">
   <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
     <!-- Left Column: Form (Square) -->
     <div class="lg:col-span-7 bg-white p-6 sm:p-10 border border-slate-200 shadow-sm space-y-6 flex flex-col justify-between rounded-none">
@@ -19,24 +19,30 @@
 
       <form class="space-y-5" id="contact-form">
         <div>
-          <label class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
+          <label for="contact-name" class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
             Nombre Completo *
           </label>
           <input 
+            id="contact-name"
+            name="name"
             type="text" 
             required 
+            autocomplete="name"
             placeholder="Ej.: Carlos Eduardo Morales" 
             class="w-full bg-slate-50 border border-slate-200 px-4 py-3 font-['Plus_Jakarta_Sans',sans-serif] text-sm text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#00aeef] focus:outline-none placeholder:text-slate-400 rounded-none cursor-crosshair"
           />
         </div>
 
         <div>
-          <label class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
+          <label for="contact-company" class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
             Empresa / Gráfica / Convertidor *
           </label>
           <input 
+            id="contact-company"
+            name="company"
             type="text" 
             required 
+            autocomplete="organization"
             placeholder="Ej.: Etiquetas & Empaques S.A. de C.V." 
             class="w-full bg-slate-50 border border-slate-200 px-4 py-3 font-['Plus_Jakarta_Sans',sans-serif] text-sm text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#00aeef] focus:outline-none placeholder:text-slate-400 rounded-none cursor-crosshair"
           />
@@ -44,23 +50,32 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
+            <label for="contact-email" class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
               Correo Electrónico Corporativo *
             </label>
             <input 
+              id="contact-email"
+              name="email"
               type="email" 
+              inputmode="email"
               required 
+              autocomplete="email"
+              spellcheck="false"
               placeholder="contacto@empresa.com.mx" 
               class="w-full bg-slate-50 border border-slate-200 px-4 py-3 font-['Plus_Jakarta_Sans',sans-serif] text-sm text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#00aeef] focus:outline-none placeholder:text-slate-400 rounded-none cursor-crosshair"
             />
           </div>
           <div>
-            <label class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
+            <label for="contact-phone" class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
               Teléfono / WhatsApp *
             </label>
             <input 
+              id="contact-phone"
+              name="phone"
               type="tel" 
+              inputmode="tel"
               required 
+              autocomplete="tel"
               placeholder="(55) 1234-5678" 
               class="w-full bg-slate-50 border border-slate-200 px-4 py-3 font-['Plus_Jakarta_Sans',sans-serif] text-sm text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#00aeef] focus:outline-none placeholder:text-slate-400 rounded-none cursor-crosshair"
             />
@@ -68,10 +83,10 @@
         </div>
 
         <div>
-          <label class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
+          <label for="contact-equipment" class="font-['Space_Grotesk',monospace] text-xs font-semibold text-slate-700 block mb-1.5">
             Equipo de Interés
           </label>
-          <select class="w-full bg-slate-50 border border-slate-200 px-4 py-3 font-['Plus_Jakarta_Sans',sans-serif] text-sm text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#00aeef] focus:outline-none cursor-crosshair rounded-none">
+          <select id="contact-equipment" name="equipment" class="w-full bg-slate-50 border border-slate-200 px-4 py-3 font-['Plus_Jakarta_Sans',sans-serif] text-sm text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#00aeef] focus:outline-none cursor-crosshair rounded-none">
             <option value="ArrowJet Aqua 330R">ArrowJet Aqua 330R (Prensa Memjet DuraFlex)</option>
             <option value="Taurus 35 PL Plus Laser">Taurus 35 PL Plus (Corte Láser CO2 Industrial)</option>
             <option value="VIPColor VP660">VIP Color VP660 (Impresora de Mesa)</option>
@@ -92,7 +107,7 @@
           <span class="material-symbols-outlined text-sm">send</span>
         </button>
 
-        <div id="form-status" class="hidden p-3 font-['Space_Grotesk',monospace] text-xs font-semibold bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-none">
+        <div id="form-status" role="status" aria-live="polite" class="hidden p-3 font-['Space_Grotesk',monospace] text-xs font-semibold bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-none">
           ✓ ¡Solicitud enviada con éxito! Un especialista de Katun DPS se pondrá en contacto a la brevedad.
         </div>
       </form>

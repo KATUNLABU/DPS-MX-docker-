@@ -343,10 +343,10 @@ const categories = BLOG_CATEGORIES;
       allPosts = allPosts.filter(p => p.slug !== 'revolucion-troquelado-laser-memjet-duraflex-2026' && p.author_name !== 'Roberto González');
       localStorage.setItem('dps_custom_posts', JSON.stringify(allPosts));
 
-      let currentPost = JSON.parse(JSON.stringify(allPosts[0]));
+      let currentPost = structuredClone(allPosts[0]);
       if (targetSlug) {
         const found = allPosts.find(p => p.slug === targetSlug);
-        if (found) currentPost = JSON.parse(JSON.stringify(found));
+        if (found) currentPost = structuredClone(found);
       }
 
       let selectedBlockId = currentPost.canvas_blocks[0]?.id || null;
@@ -397,7 +397,7 @@ const categories = BLOG_CATEGORIES;
       }
 
       function renderCanvas() {
-        canvasContainer.innerHTML = '';
+        canvasContainer.replaceChildren();
 
         currentPost.canvas_blocks.forEach((block, index) => {
           const isSelected = block.id === selectedBlockId;

@@ -10,6 +10,8 @@ const {
   title = "KATUN DPS - Katun Digital Process Systems | Soluciones en Impresión Digital y Corte de Etiquetas",
   description = "Especialistas en la distribución de equipos digitales de impresión y corte de etiquetas y rótulos para la industria en México y América Latina. Memjet DuraFlex, Versapass, corte láser CO2, cuchilla tangencial y acabado."
 } = Astro.props;
+
+const canonicalUrl = new URL(Astro.url.pathname, 'https://katundps.com').toString();
 ---
 
 <!DOCTYPE html>
@@ -27,8 +29,8 @@ const {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://katundps.com/" />
-    <link rel="canonical" href="https://katundps.com/" />
+    <meta property="og:url" content={canonicalUrl} />
+    <link rel="canonical" href={canonicalUrl} />
 
     <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -37,16 +39,7 @@ const {
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
   </head>
   <body class="bg-[#fafafc] text-[#0f172a] font-['Plus_Jakarta_Sans',sans-serif] selection:bg-[#00aeef]/20 selection:text-[#00aeef]">
+    <a href="#main-content" class="skip-link visually-hidden">Saltar al contenido principal</a>
     <slot />
-
-    <!-- Mobile Drawer Menu JavaScript -->
-    <script is:inline>
-      window.toggleDrawer = function() {
-        const drawer = document.getElementById('drawer');
-        if (drawer) {
-          drawer.classList.toggle('-translate-x-full');
-        }
-      }
-    </script>
   </body>
 </html>

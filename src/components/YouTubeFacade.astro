@@ -1,0 +1,48 @@
+---
+import { getYouTubeThumbnailUrl } from '../lib/youtube';
+
+interface Props {
+  videoId: string;
+  title: string;
+  posterFallback?: string;
+}
+
+const { videoId, title, posterFallback = '' } = Astro.props;
+const thumbUrl = getYouTubeThumbnailUrl(videoId, 'hqdefault');
+---
+
+<div
+  class="yt-facade relative aspect-video w-full h-full bg-slate-950 overflow-hidden group cursor-pointer select-none"
+  data-youtube-facade
+  data-video-id={videoId}
+  data-video-title={title}
+>
+  <img
+    src={thumbUrl}
+    alt={title}
+    loading="lazy"
+    decoding="async"
+    class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-500"
+    onerror={posterFallback ? `this.onerror=null;this.src='${posterFallback}';` : undefined}
+  />
+
+  <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/35 to-slate-950/20 pointer-events-none"></div>
+
+  <button
+    type="button"
+    class="yt-facade-btn absolute inset-0 w-full h-full flex flex-col items-center justify-center gap-3 p-4 text-center focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-[#00aeef] cursor-pointer"
+    aria-label={`Reproducir ${title}`}
+  >
+    <span class="w-16 h-16 sm:w-20 sm:h-20 bg-[#00aeef] group-hover:bg-[#ff0033] text-white flex items-center justify-center shadow-2xl border-2 border-white/80 transition-all duration-300 group-hover:scale-110">
+      <span class="material-symbols-outlined text-4xl sm:text-5xl translate-x-0.5">play_arrow</span>
+    </span>
+    <span class="bg-slate-950/90 border border-slate-700 px-3 py-1.5 text-[11px] font-['Space_Grotesk',monospace] font-bold uppercase tracking-wider text-white">
+      Reproducir Video Demostrativo
+    </span>
+  </button>
+</div>
+
+<script>
+  import { initYouTubeFacades } from '../lib/youtube-facade';
+  initYouTubeFacades();
+</script>

@@ -222,7 +222,7 @@ const initialPosts = await getAllBlogPostsAdmin();
 
       function renderPosts(filtered) {
         if (!tableBody) return;
-        tableBody.innerHTML = '';
+        tableBody.replaceChildren();
 
         if (filtered.length === 0) {
           tableBody.innerHTML = `

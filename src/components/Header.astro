@@ -11,17 +11,20 @@ import DpsLogo from "./DpsLogo.astro";
     <!-- Brand Logo Oficial DPS -->
     <div class="flex items-center gap-3">
       <button
+        id="drawer-open-btn"
+        type="button"
         class="md:hidden text-slate-700 hover:text-slate-900 transition-colors p-1 cursor-crosshair"
-        onclick="toggleDrawer()"
-        aria-label="Abrir Menu"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="drawer"
       >
-        <span class="material-symbols-outlined text-2xl">menu</span>
+        <span class="material-symbols-outlined text-2xl" aria-hidden="true">menu</span>
       </button>
 
       <a
         href="/"
         class="flex items-center group cursor-crosshair py-1"
-        aria-label="Katun DPS Início"
+        aria-label="Katun DPS Inicio"
       >
         <DpsLogo class="h-9 sm:h-10 w-auto" theme="light" />
       </a>
@@ -29,6 +32,7 @@ import DpsLogo from "./DpsLogo.astro";
 
     <!-- Desktop Navigation -->
     <nav
+      aria-label="Navegación principal"
       class="hidden md:flex items-center gap-7 font-['Plus_Jakarta_Sans',sans-serif] text-xs font-semibold"
     >
       <!-- INICIO Button with Dropdown Menu for Sections -->
@@ -161,6 +165,10 @@ import DpsLogo from "./DpsLogo.astro";
 <div
   class="fixed inset-y-0 left-0 w-80 bg-white border-r border-slate-200 z-[100] -translate-x-full transition-transform duration-300 md:hidden"
   id="drawer"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Menú de navegación"
+  inert
 >
   <div class="flex flex-col h-full">
     <div
@@ -177,21 +185,23 @@ import DpsLogo from "./DpsLogo.astro";
         >
       </div>
       <button
-        class="text-slate-500 hover:text-slate-900 cursor-crosshair"
-        onclick="toggleDrawer()"
+        id="drawer-close-btn"
+        type="button"
+        class="text-slate-500 hover:text-slate-900 cursor-crosshair p-1"
+        aria-label="Cerrar menú"
       >
-        <span class="material-symbols-outlined text-2xl">close</span>
+        <span class="material-symbols-outlined text-2xl" aria-hidden="true">close</span>
       </button>
     </div>
 
     <nav
+      aria-label="Navegación móvil"
       class="flex-grow flex flex-col p-4 space-y-1 font-['Plus_Jakarta_Sans',sans-serif] text-sm font-semibold text-slate-700"
     >
       <a
         id="mobile-nav-inicio"
         class="p-3 hover:bg-slate-100 transition-colors flex items-center gap-3 cursor-crosshair"
         href="/"
-        onclick="toggleDrawer()"
       >
         <span class="material-symbols-outlined text-slate-400">home</span> Inicio
       </a>
@@ -201,7 +211,6 @@ import DpsLogo from "./DpsLogo.astro";
         <a
           class="p-2 text-xs text-slate-600 hover:text-[#00aeef] flex items-center gap-2"
           href="/#specs"
-          onclick="toggleDrawer()"
         >
           <span class="material-symbols-outlined text-xs">memory</span> Tecnología
           Memjet & Láser
@@ -209,7 +218,6 @@ import DpsLogo from "./DpsLogo.astro";
         <a
           class="p-2 text-xs text-slate-600 hover:text-[#00aeef] flex items-center gap-2"
           href="/#industries"
-          onclick="toggleDrawer()"
         >
           <span class="material-symbols-outlined text-xs">factory</span> Sectores
           Industriales
@@ -217,7 +225,6 @@ import DpsLogo from "./DpsLogo.astro";
         <a
           class="p-2 text-xs text-slate-600 hover:text-[#00aeef] flex items-center gap-2"
           href="/#process"
-          onclick="toggleDrawer()"
         >
           <span class="material-symbols-outlined text-xs"
             >precision_manufacturing</span
@@ -226,7 +233,6 @@ import DpsLogo from "./DpsLogo.astro";
         <a
           class="p-2 text-xs text-slate-600 hover:text-[#00aeef] flex items-center gap-2"
           href="/#calculator"
-          onclick="toggleDrawer()"
         >
           <span class="material-symbols-outlined text-xs">calculate</span> Simulador
           de ROI
@@ -237,7 +243,6 @@ import DpsLogo from "./DpsLogo.astro";
         id="mobile-nav-catalogo"
         class="p-3 hover:bg-slate-100 transition-colors flex items-center gap-3 cursor-crosshair"
         href="/catalogo"
-        onclick="toggleDrawer()"
       >
         <span class="material-symbols-outlined text-slate-400">inventory_2</span
         > Catálogo Completo
@@ -247,7 +252,6 @@ import DpsLogo from "./DpsLogo.astro";
         id="mobile-nav-industrias"
         class="p-3 hover:bg-slate-100 transition-colors flex items-center gap-3 cursor-crosshair"
         href="/industrias"
-        onclick="toggleDrawer()"
       >
         <span class="material-symbols-outlined text-slate-400">factory</span> Industrias
         & Sectores
@@ -257,7 +261,6 @@ import DpsLogo from "./DpsLogo.astro";
         id="mobile-nav-blog"
         class="p-3 hover:bg-slate-100 transition-colors flex items-center gap-3 cursor-crosshair"
         href="/blog"
-        onclick="toggleDrawer()"
       >
         <span class="material-symbols-outlined text-slate-400">article</span> Blog
         & Artículos
@@ -267,7 +270,6 @@ import DpsLogo from "./DpsLogo.astro";
         id="mobile-nav-contacto"
         class="p-3 hover:bg-slate-100 transition-colors flex items-center gap-3 cursor-crosshair"
         href="/contacto"
-        onclick="toggleDrawer()"
       >
         <span class="material-symbols-outlined text-slate-400">mail</span> Hablar
         con un Especialista
@@ -383,17 +385,56 @@ import DpsLogo from "./DpsLogo.astro";
     }
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", highlightActiveNav);
-  } else {
-    highlightActiveNav();
+  function setDrawerOpen(isOpen) {
+    const drawer = document.getElementById("drawer");
+    const openBtn = document.getElementById("drawer-open-btn");
+    const closeBtn = document.getElementById("drawer-close-btn");
+    if (!drawer) return;
+
+    drawer.classList.toggle("-translate-x-full", !isOpen);
+    drawer.inert = !isOpen;
+    if (openBtn) openBtn.setAttribute("aria-expanded", String(isOpen));
+
+    if (isOpen && closeBtn) {
+      closeBtn.focus();
+    } else if (!isOpen && openBtn && drawer.contains(document.activeElement)) {
+      openBtn.focus();
+    }
   }
 
-  // Mobile Drawer Toggle
-  function toggleDrawer() {
+  function initHeaderNavigation() {
+    highlightActiveNav();
     const drawer = document.getElementById("drawer");
-    if (drawer) {
-      drawer.classList.toggle("-translate-x-full");
+    const openBtn = document.getElementById("drawer-open-btn");
+    const closeBtn = document.getElementById("drawer-close-btn");
+
+    if (openBtn) {
+      openBtn.addEventListener("click", () => {
+        const isClosed = drawer?.classList.contains("-translate-x-full");
+        setDrawerOpen(Boolean(isClosed));
+      });
     }
+
+    if (closeBtn) {
+      closeBtn.addEventListener("click", () => setDrawerOpen(false));
+    }
+
+    if (drawer) {
+      drawer.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => setDrawerOpen(false));
+      });
+    }
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && drawer && !drawer.classList.contains("-translate-x-full")) {
+        setDrawerOpen(false);
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initHeaderNavigation);
+  } else {
+    initHeaderNavigation();
   }
 </script>

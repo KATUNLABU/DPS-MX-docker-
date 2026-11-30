@@ -617,7 +617,7 @@ const profiles = await getBlogProfiles();
       // Renderizar tabla
       function renderUsers(filterText = '') {
         if (!tableBody) return;
-        tableBody.innerHTML = '';
+        tableBody.replaceChildren();
 
         const filter = filterText.toLowerCase().trim();
         const filtered = userList.filter(u => {

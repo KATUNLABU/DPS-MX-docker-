@@ -1,0 +1,46 @@
+---
+import { extractYouTubeId, getYouTubeThumbnailUrl } from '../lib/youtube';
+
+interface Props {
+  videoUrl?: string;
+  machineName: string;
+}
+
+const { videoUrl, machineName } = Astro.props;
+const youtubeId = extractYouTubeId(videoUrl);
+const isLegacyLocalMp4 = Boolean(videoUrl && videoUrl.startsWith('/videos/') && videoUrl.endsWith('.mp4'));
+const localSlug = isLegacyLocalMp4 ? videoUrl!.split('/').pop()?.replace('.mp4', '') : '';
+---
+
+{youtubeId ? (
+  <>
+    <div class="absolute inset-0 w-full h-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
+      <img
+        src={getYouTubeThumbnailUrl(youtubeId, 'hqdefault')}
+        class="w-full h-full object-cover"
+        alt={`Vista previa en video de ${machineName}`}
+        width="480"
+        height="360"
+        loading="lazy"
+        decoding="async"
+        fetchpriority="low"
+        onerror="this.style.display='none'"
+      />
+      <div class="absolute inset-0 bg-slate-950/30 flex items-center justify-center">
+        <span class="w-11 h-11 bg-[#00aeef]/95 text-white flex items-center justify-center shadow-lg border border-white/80">
+          <span class="material-symbols-outlined text-2xl translate-x-0.5">play_arrow</span>
+        </span>
+      </div>
+    </div>
+    <span class="absolute bottom-2.5 right-2.5 bg-slate-900/90 text-white text-[10px] font-['Space_Grotesk',monospace] font-bold px-2 py-0.5 border border-slate-700 flex items-center gap-1 uppercase pointer-events-none">
+      <span class="material-symbols-outlined text-xs text-[#00aeef]">smart_display</span>
+      VIDEO
+    </span>
+  </>
+) : isLegacyLocalMp4 && localSlug ? (
+  <div class="absolute inset-0 w-full h-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
+    <img src={`/videos/frames/${localSlug}_1.webp`} class="absolute inset-0 w-full h-full object-cover slide-1" alt={`${machineName} vista previa 1`} width="480" height="320" loading="lazy" decoding="async" fetchpriority="low" />
+    <img src={`/videos/frames/${localSlug}_2.webp`} class="absolute inset-0 w-full h-full object-cover slide-2 opacity-0" alt={`${machineName} vista previa 2`} width="480" height="320" loading="lazy" decoding="async" fetchpriority="low" />
+    <img src={`/videos/frames/${localSlug}_3.webp`} class="absolute inset-0 w-full h-full object-cover slide-3 opacity-0" alt={`${machineName} vista previa 3`} width="480" height="320" loading="lazy" decoding="async" fetchpriority="low" />
+  </div>
+) : null}

@@ -1,6 +1,6 @@
 ---
-import Layout from '../../layouts/Layout.astro';
-import DpsLogo from '../../components/DpsLogo.astro';
+import Layout from "../../layouts/Layout.astro";
+import DpsLogo from "../../components/DpsLogo.astro";
 ---
 
 <Layout
@@ -15,20 +15,77 @@ import DpsLogo from '../../components/DpsLogo.astro';
           <DpsLogo class="h-8 w-auto" theme="light" />
         </a>
         <div class="p-3 bg-slate-50 border border-slate-200 rounded-lg">
-          <div class="text-[10px] uppercase font-bold text-slate-400 font-mono tracking-wider">Usuario</div>
-          <div id="sidebar-user-name" class="text-xs font-bold text-slate-900 mt-0.5 truncate">Administrador</div>
-          <div class="mt-1 inline-flex items-center gap-1 px-2 py-0.5 bg-sky-50 text-[#00aeef] text-[10px] font-bold rounded-md uppercase font-mono" id="sidebar-user-role">SUPERADMIN</div>
+          <div class="text-[10px] uppercase font-bold text-slate-400 font-mono tracking-wider">
+            Usuario
+          </div>
+          <div
+            id="sidebar-user-name"
+            class="text-xs font-bold text-slate-900 mt-0.5 truncate"
+          >
+            Administrador
+          </div>
+          <div
+            class="mt-1 inline-flex items-center gap-1 px-2 py-0.5 bg-sky-50 text-[#00aeef] text-[10px] font-bold rounded-md uppercase font-mono"
+            id="sidebar-user-role"
+          >
+            SUPERADMIN
+          </div>
         </div>
         <nav class="space-y-1 text-xs font-semibold">
-          <a href="/admin" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-50 hover:text-slate-900 rounded-lg transition-colors"><span class="material-symbols-outlined text-base text-slate-400">dashboard</span><span>Publicaciones</span></a>
-          <a href="/admin/editor" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-50 hover:text-slate-900 rounded-lg transition-colors"><span class="material-symbols-outlined text-base text-slate-400">palette</span><span>Editor Visual Canva</span></a>
-          <a href="/admin/usuarios" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-50 hover:text-slate-900 rounded-lg transition-colors"><span class="material-symbols-outlined text-base text-slate-400">group</span><span>Usuarios & Roles</span></a>
-          <a href="/admin/maquinas" class="flex items-center gap-3 px-3 py-2.5 bg-sky-50 text-[#00aeef] rounded-lg font-bold transition-colors"><span class="material-symbols-outlined text-base">precision_manufacturing</span><span>Máquinas</span></a>
-          <a href="/blog" target="_blank" class="flex items-center gap-3 px-3 py-2.5 text-slate-500 hover:text-[#00aeef] rounded-lg transition-colors"><span class="material-symbols-outlined text-base">open_in_new</span><span>Ver Blog en Vivo</span></a>
+          <a
+            href="/admin"
+            class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-50 hover:text-slate-900 rounded-lg transition-colors"
+          >
+            <span class="material-symbols-outlined text-base text-slate-400">
+              dashboard
+            </span>
+            <span>Publicaciones</span>
+          </a>
+          <a
+            href="/admin/editor"
+            class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-50 hover:text-slate-900 rounded-lg transition-colors"
+          >
+            <span class="material-symbols-outlined text-base text-slate-400">
+              palette
+            </span>
+            <span>Editor Visual Canva</span>
+          </a>
+          <a
+            href="/admin/usuarios"
+            class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-50 hover:text-slate-900 rounded-lg transition-colors"
+          >
+            <span class="material-symbols-outlined text-base text-slate-400">
+              group
+            </span>
+            <span>Usuarios & Roles</span>
+          </a>
+          <a
+            href="/admin/maquinas"
+            class="flex items-center gap-3 px-3 py-2.5 bg-sky-50 text-[#00aeef] rounded-lg font-bold transition-colors"
+          >
+            <span class="material-symbols-outlined text-base">
+              precision_manufacturing
+            </span>
+            <span>Máquinas</span>
+          </a>
+          <a
+            href="/blog"
+            target="_blank"
+            class="flex items-center gap-3 px-3 py-2.5 text-slate-500 hover:text-[#00aeef] rounded-lg transition-colors"
+          >
+            <span class="material-symbols-outlined text-base">open_in_new</span>
+            <span>Ver Blog en Vivo</span>
+          </a>
         </nav>
       </div>
       <div class="pt-6 border-t border-slate-100">
-        <button id="admin-logout-btn" class="w-full py-2 px-3 bg-slate-50 hover:bg-rose-50 text-slate-600 hover:text-rose-600 text-xs rounded-lg border border-slate-200 hover:border-rose-200 flex items-center justify-center gap-2 transition-colors cursor-pointer"><span class="material-symbols-outlined text-sm">logout</span><span>Cerrar Sesión</span></button>
+        <button
+          id="admin-logout-btn"
+          class="w-full py-2 px-3 bg-slate-50 hover:bg-rose-50 text-slate-600 hover:text-rose-600 text-xs rounded-lg border border-slate-200 hover:border-rose-200 flex items-center justify-center gap-2 transition-colors cursor-pointer"
+        >
+          <span class="material-symbols-outlined text-sm">logout</span>
+          <span>Cerrar Sesión</span>
+        </button>
       </div>
     </aside>
 
@@ -36,27 +93,58 @@ import DpsLogo from '../../components/DpsLogo.astro';
     <main class="flex-1 p-6 sm:p-8 lg:p-10 space-y-6 overflow-y-auto">
       <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pb-6 border-b border-slate-200">
         <div>
-          <h1 class="text-2xl font-extrabold text-slate-900">Catálogo de Máquinas</h1>
-          <p class="text-xs text-slate-500 mt-1">Gestión integral de máquinas. Edita especificaciones, detalles y multimedia.</p>
+          <h1 class="text-2xl font-extrabold text-slate-900">
+            Catálogo de Máquinas
+          </h1>
+          <p class="text-xs text-slate-500 mt-1">
+            Gestión integral de máquinas. Edita especificaciones, detalles y
+            multimedia.
+          </p>
         </div>
-        <button id="btn-add-machine" class="px-4 py-2.5 bg-[#00aeef] hover:bg-[#0098d4] text-white font-bold text-xs uppercase tracking-wider rounded-lg flex items-center gap-2 transition-all shadow-xs cursor-pointer">
-          <span class="material-symbols-outlined text-sm">add_circle</span><span>Añadir Máquina</span>
+        <button
+          id="btn-add-machine"
+          class="px-4 py-2.5 bg-[#00aeef] hover:bg-[#0098d4] text-white font-bold text-xs uppercase tracking-wider rounded-lg flex items-center gap-2 transition-all shadow-xs cursor-pointer"
+        >
+          <span class="material-symbols-outlined text-sm">add_circle</span>
+          <span>Añadir Máquina</span>
         </button>
       </div>
       <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs">
         <div class="p-5 border-b border-slate-100 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 bg-slate-50/50">
-          <div><h2 class="text-base font-bold text-slate-900">Listado de Máquinas</h2></div>
-          <div class="w-full sm:w-auto"><input type="text" id="search-machine-input" placeholder="Buscar máquina..." class="w-full sm:w-64 px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-slate-900 text-xs placeholder-slate-400 focus:outline-none focus:border-[#00aeef]" /></div>
+          <div>
+            <h2 class="text-base font-bold text-slate-900">
+              Listado de Máquinas
+            </h2>
+          </div>
+          <div class="w-full sm:w-auto">
+            <input
+              type="text"
+              id="search-machine-input"
+              placeholder="Buscar máquina..."
+              class="w-full sm:w-64 px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-slate-900 text-xs placeholder-slate-400 focus:outline-none focus:border-[#00aeef]"
+            />
+          </div>
         </div>
         <div class="overflow-x-auto">
           <table class="w-full text-left text-xs">
             <thead class="bg-slate-50 text-slate-500 uppercase text-[10px] font-mono tracking-wider border-b border-slate-200">
               <tr>
-                <th class="p-4">Imagen</th><th class="p-4">Nombre</th><th class="p-4">Categoría</th><th class="p-4">Tecnología</th><th class="p-4 text-right">Acciones</th>
+                <th class="p-4">Imagen</th>
+                <th class="p-4">Nombre</th>
+                <th class="p-4">Categoría</th>
+                <th class="p-4">Tecnología</th>
+                <th class="p-4 text-right">Acciones</th>
               </tr>
             </thead>
-            <tbody id="machines-table-body" class="divide-y divide-slate-100 text-slate-700">
-              <tr><td colspan="5" class="p-8 text-center text-slate-400">Cargando máquinas...</td></tr>
+            <tbody
+              id="machines-table-body"
+              class="divide-y divide-slate-100 text-slate-700"
+            >
+              <tr>
+                <td colspan="5" class="p-8 text-center text-slate-400">
+                  Cargando máquinas...
+                </td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -64,39 +152,72 @@ import DpsLogo from '../../components/DpsLogo.astro';
     </main>
 
     <!-- MODAL EDITOR COMPLETO -->
-    <div id="machine-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
+    <div
+      id="machine-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4"
+    >
       <div class="bg-white rounded-xl shadow-xl w-full max-w-[95vw] h-[95vh] flex flex-col overflow-hidden">
         <div class="p-4 border-b border-slate-200 flex justify-between items-center bg-slate-50">
-          <h3 id="modal-title" class="text-lg font-bold text-slate-900">Editor Completo de Máquina</h3>
-          <button id="close-modal-btn" class="text-slate-400 hover:text-slate-600 transition-colors cursor-pointer"><span class="material-symbols-outlined text-xl">close</span></button>
+          <h3 id="modal-title" class="text-lg font-bold text-slate-900">
+            Editor Completo de Máquina
+          </h3>
+          <button
+            id="close-modal-btn"
+            class="text-slate-400 hover:text-slate-600 transition-colors cursor-pointer"
+          >
+            <span class="material-symbols-outlined text-xl">close</span>
+          </button>
         </div>
-        
+
         <div class="flex-1 flex flex-col md:flex-row overflow-hidden">
           <!-- FORMULARIO MULTI-SECCIÓN (IZQUIERDA) -->
           <div class="w-full md:w-1/2 lg:w-2/5 border-r border-slate-200 overflow-y-auto p-0 bg-slate-50/50 relative">
             <form id="machine-form">
               <input type="hidden" id="machine-id" name="id" />
-              
+              <input type="hidden" id="machine-webUrl" name="webUrl" />
+
               <div class="p-6 space-y-6">
                 <!-- INFO BÁSICA -->
                 <div class="bg-white p-5 border border-slate-200 rounded-xl space-y-4 shadow-sm">
-                  <h4 class="text-sm font-bold text-slate-900 border-b border-slate-100 pb-2">1. Información Básica</h4>
+                  <h4 class="text-sm font-bold text-slate-900 border-b border-slate-100 pb-2">
+                    1. Información Básica
+                  </h4>
                   <div>
-                    <label class="block text-xs font-bold text-slate-700 mb-1">Nombre</label>
-                    <input type="text" id="machine-name" name="name" required class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none" />
+                    <label class="block text-xs font-bold text-slate-700 mb-1">
+                      Nombre
+                    </label>
+                    <input
+                      type="text"
+                      id="machine-name"
+                      name="name"
+                      required
+                      class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                    />
                   </div>
                   <div class="grid grid-cols-2 gap-4">
                     <div>
-                      <label class="block text-xs font-bold text-slate-700 mb-1">Categoría</label>
-                      <select id="machine-category" name="category" required class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none">
+                      <label class="block text-xs font-bold text-slate-700 mb-1">
+                        Categoría
+                      </label>
+                      <select
+                        id="machine-category"
+                        name="category"
+                        required
+                        class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                      >
                         <option value="impresoras">Impresoras</option>
-                        <option value="cortadoras">Cortadoras</option>
-                        <option value="especiales">Especiales</option>
+                        <option value="finalizadoras">Finalizadoras</option>
                       </select>
                     </div>
                     <div>
-                      <label class="block text-xs font-bold text-slate-700 mb-1">Visibilidad (Status)</label>
-                      <select id="machine-status" name="status" class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none">
+                      <label class="block text-xs font-bold text-slate-700 mb-1">
+                        Visibilidad (Status)
+                      </label>
+                      <select
+                        id="machine-status"
+                        name="status"
+                        class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                      >
                         <option value="published">Publicado (Visible)</option>
                         <option value="draft">Borrador (Oculto)</option>
                       </select>
@@ -104,40 +225,113 @@ import DpsLogo from '../../components/DpsLogo.astro';
                   </div>
                   <div class="grid grid-cols-2 gap-4">
                     <div>
-                      <label class="block text-xs font-bold text-slate-700 mb-1">Subtítulo (Corto)</label>
-                      <input type="text" id="machine-subtitle" name="subtitle" class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none" />
+                      <label class="block text-xs font-bold text-slate-700 mb-1">
+                        Subtítulo (Corto)
+                      </label>
+                      <input
+                        type="text"
+                        id="machine-subtitle"
+                        name="subtitle"
+                        class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                      />
                     </div>
                     <div>
-                      <label class="block text-xs font-bold text-slate-700 mb-1">Etiqueta/Badge (Ej: NUEVO)</label>
-                      <input type="text" id="machine-badge" name="badge" class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none" />
+                      <label class="block text-xs font-bold text-slate-700 mb-1">
+                        Etiqueta/Badge (Ej: NUEVO)
+                      </label>
+                      <input
+                        type="text"
+                        id="machine-badge"
+                        name="badge"
+                        class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                      />
                     </div>
                   </div>
                   <div>
-                    <label class="block text-xs font-bold text-slate-700 mb-1">Descripción Larga</label>
-                    <textarea id="machine-description" name="description" rows="3" class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"></textarea>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">
+                      Descripción Larga
+                    </label>
+                    <textarea
+                      id="machine-description"
+                      name="description"
+                      rows="3"
+                      class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                    ></textarea>
                   </div>
                 </div>
 
                 <!-- ESPECIFICACIONES CLAVE -->
                 <div class="bg-white p-5 border border-slate-200 rounded-xl space-y-4 shadow-sm">
-                  <h4 class="text-sm font-bold text-slate-900 border-b border-slate-100 pb-2">2. Specs Principales</h4>
+                  <h4 class="text-sm font-bold text-slate-900 border-b border-slate-100 pb-2">
+                    2. Specs Principales
+                  </h4>
                   <div class="grid grid-cols-2 gap-4">
-                    <div><label class="block text-xs font-bold text-slate-700 mb-1">Tecnología</label><input type="text" id="machine-technology" name="technology" class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none" /></div>
-                    <div><label class="block text-xs font-bold text-slate-700 mb-1">Velocidad</label><input type="text" id="machine-speed" name="speed" class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none" /></div>
-                    <div><label class="block text-xs font-bold text-slate-700 mb-1">Resolución</label><input type="text" id="machine-resolution" name="resolution" class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none" /></div>
-                    <div><label class="block text-xs font-bold text-slate-700 mb-1">Ancho Máx</label><input type="text" id="machine-maxWidth" name="maxWidth" class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none" /></div>
+                    <div>
+                      <label class="block text-xs font-bold text-slate-700 mb-1">
+                        Tecnología
+                      </label>
+                      <input
+                        type="text"
+                        id="machine-technology"
+                        name="technology"
+                        class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                      />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-bold text-slate-700 mb-1">
+                        Velocidad
+                      </label>
+                      <input
+                        type="text"
+                        id="machine-speed"
+                        name="speed"
+                        class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                      />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-bold text-slate-700 mb-1">
+                        Resolución
+                      </label>
+                      <input
+                        type="text"
+                        id="machine-resolution"
+                        name="resolution"
+                        class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                      />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-bold text-slate-700 mb-1">
+                        Ancho Máx
+                      </label>
+                      <input
+                        type="text"
+                        id="machine-maxWidth"
+                        name="maxWidth"
+                        class="form-input w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:border-[#00aeef] focus:outline-none"
+                      />
+                    </div>
                   </div>
                 </div>
 
                 <!-- LISTAS DINÁMICAS -->
                 <div class="bg-white p-5 border border-slate-200 rounded-xl space-y-6 shadow-sm">
-                  <h4 class="text-sm font-bold text-slate-900 border-b border-slate-100 pb-2">3. Tablas y Listas</h4>
-                  
+                  <h4 class="text-sm font-bold text-slate-900 border-b border-slate-100 pb-2">
+                    3. Tablas y Listas
+                  </h4>
+
                   <!-- Features -->
                   <div>
                     <div class="flex justify-between items-center mb-2">
-                      <label class="block text-xs font-bold text-slate-700">Diferenciales (Features)</label>
-                      <button type="button" id="add-feature-btn" class="text-[10px] bg-slate-100 hover:bg-slate-200 px-2 py-1 rounded font-bold uppercase text-[#00aeef]">Añadir</button>
+                      <label class="block text-xs font-bold text-slate-700">
+                        Diferenciales (Features)
+                      </label>
+                      <button
+                        type="button"
+                        id="add-feature-btn"
+                        class="text-[10px] bg-slate-100 hover:bg-slate-200 px-2 py-1 rounded font-bold uppercase text-[#00aeef]"
+                      >
+                        Añadir
+                      </button>
                     </div>
                     <div id="features-container" class="space-y-2"></div>
                   </div>
@@ -145,8 +339,16 @@ import DpsLogo from '../../components/DpsLogo.astro';
                   <!-- Industries -->
                   <div>
                     <div class="flex justify-between items-center mb-2">
-                      <label class="block text-xs font-bold text-slate-700">Sectores Compatibles (Industries)</label>
-                      <button type="button" id="add-industry-btn" class="text-[10px] bg-slate-100 hover:bg-slate-200 px-2 py-1 rounded font-bold uppercase text-[#00aeef]">Añadir</button>
+                      <label class="block text-xs font-bold text-slate-700">
+                        Sectores Compatibles (Industries)
+                      </label>
+                      <button
+                        type="button"
+                        id="add-industry-btn"
+                        class="text-[10px] bg-slate-100 hover:bg-slate-200 px-2 py-1 rounded font-bold uppercase text-[#00aeef]"
+                      >
+                        Añadir
+                      </button>
                     </div>
                     <div id="industries-container" class="space-y-2"></div>
                   </div>
@@ -154,8 +356,16 @@ import DpsLogo from '../../components/DpsLogo.astro';
                   <!-- Specs Table -->
                   <div>
                     <div class="flex justify-between items-center mb-2">
-                      <label class="block text-xs font-bold text-slate-700">Tabla de Especificaciones (Specs)</label>
-                      <button type="button" id="add-spec-btn" class="text-[10px] bg-slate-100 hover:bg-slate-200 px-2 py-1 rounded font-bold uppercase text-[#00aeef]">Añadir</button>
+                      <label class="block text-xs font-bold text-slate-700">
+                        Tabla de Especificaciones (Specs)
+                      </label>
+                      <button
+                        type="button"
+                        id="add-spec-btn"
+                        class="text-[10px] bg-slate-100 hover:bg-slate-200 px-2 py-1 rounded font-bold uppercase text-[#00aeef]"
+                      >
+                        Añadir
+                      </button>
                     </div>
                     <div id="specs-container" class="space-y-2"></div>
                   </div>
@@ -163,67 +373,220 @@ import DpsLogo from '../../components/DpsLogo.astro';
 
                 <!-- MULTIMEDIA DROPZONES -->
                 <div class="bg-white p-5 border border-slate-200 rounded-xl space-y-4 shadow-sm pb-10">
-                  <h4 class="text-sm font-bold text-slate-900 border-b border-slate-100 pb-2">4. Multimedia (Drag & Drop)</h4>
-                  
+                  <h4 class="text-sm font-bold text-slate-900 border-b border-slate-100 pb-2">
+                    4. Multimedia (Drag & Drop)
+                  </h4>
+
                   <!-- Imagen Principal -->
-                  <div class="border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:bg-slate-50 transition-colors dropzone relative" id="dropzone-image">
-                    <span class="material-symbols-outlined text-3xl text-slate-400">image</span>
-                    <p class="text-xs font-bold text-slate-600 mt-2">Imagen Principal</p>
-                    <input type="file" id="file-image" class="hidden" accept="image/*" />
-                    <input type="hidden" id="machine-image" name="image" class="form-input" />
-                    <div id="preview-image-box" class="mt-2 hidden relative w-fit mx-auto group">
-                      <img id="preview-img" src="" class="h-16 object-contain border border-slate-200 rounded" />
-                      <button type="button" onclick="clearFile('image')" class="absolute -top-2 -right-2 bg-rose-500 text-white rounded-full p-1 shadow-md hidden group-hover:block"><span class="material-symbols-outlined text-[10px]">close</span></button>
+                  <div
+                    class="border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:bg-slate-50 transition-colors dropzone relative"
+                    id="dropzone-image"
+                  >
+                    <span class="material-symbols-outlined text-3xl text-slate-400">
+                      image
+                    </span>
+                    <p class="text-xs font-bold text-slate-600 mt-2">
+                      Imagen Principal
+                    </p>
+                    <input
+                      type="file"
+                      id="file-image"
+                      class="hidden"
+                      accept="image/*"
+                    />
+                    <input
+                      type="hidden"
+                      id="machine-image"
+                      name="image"
+                      class="form-input"
+                    />
+                    <div
+                      id="preview-image-box"
+                      class="mt-2 hidden relative w-fit mx-auto group"
+                    >
+                      <img
+                        id="preview-img"
+                        src=""
+                        class="h-16 object-contain border border-slate-200 rounded"
+                      />
+                      <button
+                        type="button"
+                        onclick="clearFile('image')"
+                        class="absolute -top-2 -right-2 bg-rose-500 text-white rounded-full p-1 shadow-md hidden group-hover:block"
+                      >
+                        <span class="material-symbols-outlined text-[10px]">
+                          close
+                        </span>
+                      </button>
                     </div>
                   </div>
 
                   <!-- PDF -->
-                  <div class="border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:bg-slate-50 transition-colors dropzone relative" id="dropzone-pdf">
-                    <span class="material-symbols-outlined text-3xl text-slate-400">picture_as_pdf</span>
-                    <p class="text-xs font-bold text-slate-600 mt-2">Ficha Técnica PDF</p>
-                    <input type="file" id="file-pdf" class="hidden" accept="application/pdf" />
-                    <input type="hidden" id="machine-pdf" name="pdfUrl" class="form-input" />
-                    
-                    <div id="preview-pdf-box" class="mt-3 hidden relative w-3/4 mx-auto group">
+                  <div
+                    class="border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:bg-slate-50 transition-colors dropzone relative"
+                    id="dropzone-pdf"
+                  >
+                    <span class="material-symbols-outlined text-3xl text-slate-400">
+                      picture_as_pdf
+                    </span>
+                    <p class="text-xs font-bold text-slate-600 mt-2">
+                      Ficha Técnica PDF
+                    </p>
+                    <input
+                      type="file"
+                      id="file-pdf"
+                      class="hidden"
+                      accept="application/pdf"
+                    />
+                    <input
+                      type="hidden"
+                      id="machine-pdf"
+                      name="pdfUrl"
+                      class="form-input"
+                    />
+
+                    <div
+                      id="preview-pdf-box"
+                      class="mt-3 hidden relative w-3/4 mx-auto group"
+                    >
                       <div class="flex items-center gap-2 p-2 bg-rose-50 border border-rose-200 rounded justify-center">
-                        <span class="material-symbols-outlined text-rose-500 text-xl">description</span>
-                        <span id="preview-pdf-name" class="text-[10px] font-mono font-bold text-rose-700 truncate">documento.pdf</span>
+                        <span class="material-symbols-outlined text-rose-500 text-xl">
+                          description
+                        </span>
+                        <span
+                          id="preview-pdf-name"
+                          class="text-[10px] font-mono font-bold text-rose-700 truncate"
+                        >
+                          documento.pdf
+                        </span>
                       </div>
-                      <button type="button" onclick="clearFile('pdf')" class="absolute -top-2 -right-2 bg-rose-500 text-white rounded-full p-1 shadow-md hidden group-hover:block"><span class="material-symbols-outlined text-[10px]">close</span></button>
+                      <button
+                        type="button"
+                        onclick="clearFile('pdf')"
+                        class="absolute -top-2 -right-2 bg-rose-500 text-white rounded-full p-1 shadow-md hidden group-hover:block"
+                      >
+                        <span class="material-symbols-outlined text-[10px]">
+                          close
+                        </span>
+                      </button>
                     </div>
                   </div>
 
-                  <!-- Video -->
-                  <div class="border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:bg-slate-50 transition-colors dropzone relative" id="dropzone-video">
-                    <span class="material-symbols-outlined text-3xl text-slate-400">movie</span>
-                    <p class="text-xs font-bold text-slate-600 mt-2">Video MP4 (Demo)</p>
-                    <input type="file" id="file-video" class="hidden" accept="video/mp4,video/webm" />
-                    <input type="hidden" id="machine-video" name="videoUrl" class="form-input" />
-                    
-                    <div id="preview-video-box" class="mt-3 hidden relative w-fit mx-auto group">
-                      <video id="preview-vid-elem" src="" class="h-24 border border-slate-200 rounded bg-black" autoplay muted loop playsinline></video>
-                      <button type="button" onclick="clearFile('video')" class="absolute -top-2 -right-2 bg-rose-500 text-white rounded-full p-1 shadow-md hidden group-hover:block"><span class="material-symbols-outlined text-[10px]">close</span></button>
+                  <!-- Video de YouTube (Embed / URL) -->
+                  <div
+                    class="border border-slate-200 rounded-lg p-4 bg-slate-50/70 space-y-3"
+                    id="youtube-video-box"
+                  >
+                    <div class="flex items-start justify-between gap-2">
+                      <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-xl text-rose-600">
+                          smart_display
+                        </span>
+                        <div>
+                          <label
+                            for="machine-video-input"
+                            class="block text-xs font-bold text-slate-800"
+                          >
+                            Video de YouTube (Código Embebido o Enlace)
+                          </label>
+                          <p class="text-[10px] text-slate-500">
+                            Pega el código &lt;iframe&gt; de YouTube, URL
+                            (youtube.com / youtu.be) o el ID del video. Carga
+                            rápida sin subir MP4 pesados.
+                          </p>
+                        </div>
+                      </div>
+                      <button
+                        type="button"
+                        id="clear-video-btn"
+                        onclick="clearFile('video')"
+                        class="hidden text-[10px] font-bold text-rose-600 hover:bg-rose-50 px-2 py-1 rounded border border-rose-200 shrink-0 cursor-pointer"
+                      >
+                        Quitar
+                      </button>
+                    </div>
+
+                    <textarea
+                      id="machine-video-input"
+                      rows="2"
+                      placeholder='<iframe src="https://www.youtube.com/embed/..." ...></iframe> o https://youtu.be/...'
+                      class="w-full px-3 py-2 bg-white border border-slate-200 rounded-lg text-xs font-mono focus:border-[#00aeef] focus:outline-none"
+                    ></textarea>
+                    <input
+                      type="hidden"
+                      id="machine-video"
+                      name="videoUrl"
+                      class="form-input"
+                    />
+
+                    <div
+                      id="video-status-pill"
+                      class="hidden text-[10px] font-mono px-2.5 py-1.5 rounded border"
+                    ></div>
+
+                    <div
+                      id="preview-video-box"
+                      class="hidden relative w-full max-w-xs mx-auto overflow-hidden rounded border border-slate-200 bg-slate-950 aspect-video"
+                    >
+                      <img
+                        id="preview-yt-thumb"
+                        src=""
+                        alt="Vista previa de YouTube"
+                        class="hidden w-full h-full object-cover"
+                      />
+                      <video
+                        id="preview-vid-elem"
+                        src=""
+                        class="hidden w-full h-full object-cover bg-black"
+                        controls
+                        muted
+                        loop
+                        playsinline
+                        preload="metadata"
+                      ></video>
                     </div>
                   </div>
 
                   <!-- Galería Múltiple -->
-                  <div class="border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:bg-slate-50 transition-colors dropzone" id="dropzone-gallery">
-                    <span class="material-symbols-outlined text-3xl text-slate-400">photo_library</span>
-                    <p class="text-xs font-bold text-slate-600 mt-2">Añadir a Galería Múltiple</p>
-                    <p class="text-[10px] text-slate-400">Sube varias fotos para la galería miniatura</p>
-                    <input type="file" id="file-gallery" class="hidden" accept="image/*" multiple />
-                    
-                    <div id="gallery-container" class="mt-3 flex flex-wrap gap-2 justify-center">
+                  <div
+                    class="border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:bg-slate-50 transition-colors dropzone"
+                    id="dropzone-gallery"
+                  >
+                    <span class="material-symbols-outlined text-3xl text-slate-400">
+                      photo_library
+                    </span>
+                    <p class="text-xs font-bold text-slate-600 mt-2">
+                      Añadir a Galería Múltiple
+                    </p>
+                    <p class="text-[10px] text-slate-400">
+                      Sube varias fotos para la galería miniatura
+                    </p>
+                    <input
+                      type="file"
+                      id="file-gallery"
+                      class="hidden"
+                      accept="image/*"
+                      multiple
+                    />
+
+                    <div
+                      id="gallery-container"
+                      class="mt-3 flex flex-wrap gap-2 justify-center"
+                    >
                       <!-- Imagenes se apendearán aquí visualmente y guardarán en un input escondido array -->
                     </div>
                   </div>
-
                 </div>
               </div>
 
               <!-- BOTÓN GUARDAR STICKY -->
-              <div class="sticky bottom-0 bg-white border-t border-slate-200 p-4 shadow-[0_-10px_20px_rgba(0,0,0,0.05)] z-20">
-                <button type="submit" id="save-machine-btn" class="w-full py-3 bg-[#00aeef] hover:bg-[#0098d4] disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold text-sm uppercase rounded-lg transition-colors flex items-center justify-center gap-2 shadow-xs cursor-pointer">
+              <div class="sticky bottom-0 bg-white border-t border-slate-200 p-4 shadow-[0_-10px_20px_rgba(0,0,0,0.05)] z-20 space-y-2">
+                <div id="save-error-alert" role="alert" class="hidden p-2.5 bg-rose-50 border border-rose-200 text-rose-700 text-xs rounded-lg font-medium"></div>
+                <button
+                  type="submit"
+                  id="save-machine-btn"
+                  class="w-full py-3 bg-[#00aeef] hover:bg-[#0098d4] disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold text-sm uppercase rounded-lg transition-colors flex items-center justify-center gap-2 shadow-xs cursor-pointer"
+                >
                   <span class="material-symbols-outlined">save</span>
                   Guardar Todos Los Cambios
                 </button>
@@ -234,31 +597,65 @@ import DpsLogo from '../../components/DpsLogo.astro';
           <!-- VISTA PREVIA COMPLETA (DERECHA) -->
           <div class="w-full md:w-1/2 lg:w-3/5 bg-slate-200 flex flex-col relative">
             <div class="bg-white border-b border-slate-200 p-2 flex gap-2 shadow-xs z-10 sticky top-0">
-              <button class="preview-tab active px-4 py-2 text-xs font-bold uppercase rounded text-white bg-slate-800" data-target="preview-product">Página Producto</button>
-              <button class="preview-tab px-4 py-2 text-xs font-bold uppercase rounded text-slate-600 hover:bg-slate-100" data-target="preview-catalog">Tarjeta Catálogo</button>
+              <button
+                class="preview-tab active px-4 py-2 text-xs font-bold uppercase rounded text-white bg-slate-800"
+                data-target="preview-product"
+              >
+                Página Producto
+              </button>
+              <button
+                class="preview-tab px-4 py-2 text-xs font-bold uppercase rounded text-slate-600 hover:bg-slate-100"
+                data-target="preview-catalog"
+              >
+                Tarjeta Catálogo
+              </button>
             </div>
-            
+
             <div class="flex-1 overflow-y-auto p-4 lg:p-8 flex justify-center items-start relative bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]">
-              
               <!-- PREVIEW PRODUCTO COMPLETO -->
-              <div id="preview-product" class="w-full max-w-4xl bg-slate-50 border border-slate-200 shadow-2xl rounded-none">
+              <div
+                id="preview-product"
+                class="w-full max-w-4xl bg-slate-50 border border-slate-200 shadow-2xl rounded-none"
+              >
                 <!-- HERO PRODUCTO -->
                 <div class="bg-white border-b border-slate-200 p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                   <!-- Lado izquierdo hero -->
                   <div class="lg:col-span-6 space-y-4">
                     <div class="relative bg-slate-100 aspect-[4/3] overflow-hidden border border-slate-200 p-4 flex items-center justify-center">
-                      <img id="pv-prod-img" src="/default-machine.png" class="w-full h-full object-contain" />
-                      <span id="pv-prod-badge" class="hidden absolute top-4 left-4 bg-[#00aeef] text-white text-[11px] font-mono font-bold px-3 py-1 uppercase tracking-wider"></span>
+                      <img
+                        id="pv-prod-img"
+                        src="/default-machine.png"
+                        class="w-full h-full object-contain"
+                      />
+                      <span
+                        id="pv-prod-badge"
+                        class="hidden absolute top-4 left-4 bg-[#00aeef] text-white text-[11px] font-mono font-bold px-3 py-1 uppercase tracking-wider"
+                      ></span>
                       <div class="absolute bottom-4 left-4 right-4 flex justify-between items-center text-white text-[10px] font-mono uppercase">
-                        <span id="pv-prod-cat" class="bg-slate-900/90 px-2 py-1 border border-slate-700">-</span>
-                        <span id="pv-prod-tech" class="bg-slate-900/90 px-2 py-1 border border-slate-700 text-[#00aeef] font-bold">-</span>
+                        <span
+                          id="pv-prod-cat"
+                          class="bg-slate-900/90 px-2 py-1 border border-slate-700"
+                        >
+                          -
+                        </span>
+                        <span
+                          id="pv-prod-tech"
+                          class="bg-slate-900/90 px-2 py-1 border border-slate-700 text-[#00aeef] font-bold"
+                        >
+                          -
+                        </span>
                       </div>
                     </div>
                     <!-- GALERÍA PV -->
                     <div class="space-y-2 pt-1">
-                      <span class="text-[11px] font-mono text-slate-500 font-bold uppercase">Vistas y Detalles</span>
-                      <div id="pv-prod-gallery" class="flex gap-2.5 overflow-x-auto pb-2">
-                         <!-- Inyectado x JS -->
+                      <span class="text-[11px] font-mono text-slate-500 font-bold uppercase">
+                        Vistas y Detalles
+                      </span>
+                      <div
+                        id="pv-prod-gallery"
+                        class="flex gap-2.5 overflow-x-auto pb-2"
+                      >
+                        <!-- Inyectado x JS -->
                       </div>
                     </div>
                   </div>
@@ -266,20 +663,71 @@ import DpsLogo from '../../components/DpsLogo.astro';
                   <!-- Lado derecho hero -->
                   <div class="lg:col-span-6 space-y-6">
                     <div class="space-y-3">
-                      <span class="font-mono text-xs font-bold px-3 py-1 bg-[#00aeef]/10 text-[#00aeef] uppercase tracking-widest">SOLUCIÓN INDUSTRIAL</span>
-                      <h1 id="pv-prod-name" class="font-sans text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">Nombre Máquina</h1>
-                      <p id="pv-prod-subtitle" class="font-mono text-base text-[#00aeef] font-bold">Subtítulo</p>
+                      <span class="font-mono text-xs font-bold px-3 py-1 bg-[#00aeef]/10 text-[#00aeef] uppercase tracking-widest">
+                        SOLUCIÓN INDUSTRIAL
+                      </span>
+                      <h1
+                        id="pv-prod-name"
+                        class="font-sans text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight"
+                      >
+                        Nombre Máquina
+                      </h1>
+                      <p
+                        id="pv-prod-subtitle"
+                        class="font-mono text-base text-[#00aeef] font-bold"
+                      >
+                        Subtítulo
+                      </p>
                     </div>
-                    <p id="pv-prod-desc" class="text-slate-600 text-sm leading-relaxed font-mono">Descripción larga...</p>
-                    
+                    <p
+                      id="pv-prod-desc"
+                      class="text-slate-600 text-sm leading-relaxed font-mono"
+                    >
+                      Descripción larga...
+                    </p>
+
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-                      <div class="bg-slate-50 p-3 border border-slate-200"><span class="text-[10px] text-slate-400 font-mono block uppercase">VELOCIDAD</span><span id="pv-prod-speed" class="text-sm font-extrabold">-</span></div>
-                      <div class="bg-slate-50 p-3 border border-slate-200"><span class="text-[10px] text-slate-400 font-mono block uppercase">RESOLUCIÓN</span><span id="pv-prod-res" class="text-sm font-extrabold">-</span></div>
-                      <div class="bg-slate-50 p-3 border border-slate-200"><span class="text-[10px] text-slate-400 font-mono block uppercase">ANCHO MÁX.</span><span id="pv-prod-width" class="text-sm font-extrabold text-[#00aeef]">-</span></div>
+                      <div class="bg-slate-50 p-3 border border-slate-200">
+                        <span class="text-[10px] text-slate-400 font-mono block uppercase">
+                          VELOCIDAD
+                        </span>
+                        <span id="pv-prod-speed" class="text-sm font-extrabold">
+                          -
+                        </span>
+                      </div>
+                      <div class="bg-slate-50 p-3 border border-slate-200">
+                        <span class="text-[10px] text-slate-400 font-mono block uppercase">
+                          RESOLUCIÓN
+                        </span>
+                        <span id="pv-prod-res" class="text-sm font-extrabold">
+                          -
+                        </span>
+                      </div>
+                      <div class="bg-slate-50 p-3 border border-slate-200">
+                        <span class="text-[10px] text-slate-400 font-mono block uppercase">
+                          ANCHO MÁX.
+                        </span>
+                        <span
+                          id="pv-prod-width"
+                          class="text-sm font-extrabold text-[#00aeef]"
+                        >
+                          -
+                        </span>
+                      </div>
                     </div>
                     <div class="pt-4 flex gap-2">
-                      <div class="bg-slate-900 text-white px-4 py-2 text-[10px] font-bold font-mono uppercase">COTIZAR (WHATSAPP)</div>
-                      <div id="pv-prod-pdfbtn" class="hidden border border-slate-300 text-rose-500 px-4 py-2 text-[10px] font-bold font-mono uppercase flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">picture_as_pdf</span>DESCARGAR PDF</div>
+                      <div class="bg-slate-900 text-white px-4 py-2 text-[10px] font-bold font-mono uppercase">
+                        COTIZAR (WHATSAPP)
+                      </div>
+                      <div
+                        id="pv-prod-pdfbtn"
+                        class="hidden border border-slate-300 text-rose-500 px-4 py-2 text-[10px] font-bold font-mono uppercase flex items-center gap-1"
+                      >
+                        <span class="material-symbols-outlined text-[14px]">
+                          picture_as_pdf
+                        </span>
+                        DESCARGAR PDF
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -287,22 +735,45 @@ import DpsLogo from '../../components/DpsLogo.astro';
                 <!-- DETALLES (Features, specs) -->
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-0 border-t border-slate-200">
                   <div class="lg:col-span-6 bg-white p-6 border-r border-slate-200 space-y-4">
-                    <h2 class="text-xl font-bold border-b border-slate-100 pb-2">Características Principales</h2>
-                    <ul id="pv-prod-features" class="space-y-3 text-xs font-mono text-slate-700"></ul>
+                    <h2 class="text-xl font-bold border-b border-slate-100 pb-2">
+                      Características Principales
+                    </h2>
+                    <ul
+                      id="pv-prod-features"
+                      class="space-y-3 text-xs font-mono text-slate-700"
+                    ></ul>
                     <div id="pv-prod-inds-box" class="pt-4 hidden">
-                      <span class="text-[10px] font-bold text-slate-400 uppercase mb-2 block">SECTORES COMPATIBLES</span>
-                      <div id="pv-prod-industries" class="flex flex-wrap gap-2"></div>
+                      <span class="text-[10px] font-bold text-slate-400 uppercase mb-2 block">
+                        SECTORES COMPATIBLES
+                      </span>
+                      <div
+                        id="pv-prod-industries"
+                        class="flex flex-wrap gap-2"
+                      ></div>
                     </div>
                   </div>
                   <div class="lg:col-span-6 bg-slate-900 text-white p-6 space-y-4">
-                    <h2 class="text-xl font-bold border-b border-slate-800 pb-2">Especificaciones Técnicas</h2>
-                    <div id="pv-prod-specs" class="divide-y divide-slate-800 text-xs font-mono"></div>
+                    <h2 class="text-xl font-bold border-b border-slate-800 pb-2">
+                      Especificaciones Técnicas
+                    </h2>
+                    <div
+                      id="pv-prod-specs"
+                      class="divide-y divide-slate-800 text-xs font-mono"
+                    ></div>
                   </div>
                 </div>
                 <!-- PREVIEW VIDEO (NUEVO) -->
-                <div id="pv-prod-video-container" class="bg-slate-900 border-t border-slate-800 p-6 hidden flex-col items-center">
-                  <span class="text-slate-400 font-mono text-[10px] font-bold uppercase tracking-widest mb-4">Video Demostrativo</span>
-                  <video id="pv-prod-video-player" src="" controls class="w-full max-w-2xl border border-slate-700 shadow-2xl bg-black rounded"></video>
+                <div
+                  id="pv-prod-video-container"
+                  class="bg-slate-900 border-t border-slate-800 p-6 hidden flex-col items-center"
+                >
+                  <span class="text-slate-400 font-mono text-[10px] font-bold uppercase tracking-widest mb-4">
+                    Video Demostrativo
+                  </span>
+                  <div
+                    id="pv-prod-video-stage"
+                    class="w-full max-w-2xl aspect-video border border-slate-700 shadow-2xl bg-black rounded overflow-hidden"
+                  ></div>
                 </div>
               </div>
 
@@ -310,25 +781,69 @@ import DpsLogo from '../../components/DpsLogo.astro';
               <div id="preview-catalog" class="hidden w-[350px] mx-auto mt-10">
                 <article class="bg-white border border-slate-200 shadow-xl flex flex-col justify-between rounded-none">
                   <div class="relative h-52 overflow-hidden bg-slate-100 p-2 flex items-center justify-center border-b border-slate-100">
-                    <img id="pv-cat-img" src="/default-machine.png" class="w-full h-full object-contain" />
-                    <span id="pv-cat-badge" class="hidden absolute top-3 right-3 bg-[#00aeef] text-white text-[10px] font-mono font-bold px-2 py-1 uppercase"></span>
+                    <img
+                      id="pv-cat-img"
+                      src="/default-machine.png"
+                      class="w-full h-full object-contain"
+                    />
+                    <span
+                      id="pv-cat-badge"
+                      class="hidden absolute top-3 right-3 bg-[#00aeef] text-white text-[10px] font-mono font-bold px-2 py-1 uppercase"
+                    ></span>
                   </div>
                   <div class="p-6 space-y-4">
                     <div>
-                      <h3 id="pv-cat-name" class="font-sans text-xl font-bold text-slate-900">Nueva Máquina</h3>
-                      <p id="pv-cat-subtitle" class="font-mono text-xs text-slate-500 mt-1 line-clamp-2">Subtítulo</p>
+                      <h3
+                        id="pv-cat-name"
+                        class="font-sans text-xl font-bold text-slate-900"
+                      >
+                        Nueva Máquina
+                      </h3>
+                      <p
+                        id="pv-cat-subtitle"
+                        class="font-mono text-xs text-slate-500 mt-1 line-clamp-2"
+                      >
+                        Subtítulo
+                      </p>
                     </div>
                     <div class="grid grid-cols-2 gap-2 p-3 bg-slate-50 border border-slate-100 text-[9px] font-mono rounded-none">
-                      <div><span class="text-slate-400 block">TECNOLOGÍA</span><span id="pv-cat-tech" class="font-bold">-</span></div>
-                      <div><span class="text-slate-400 block">VELOCIDAD</span><span id="pv-cat-speed" class="font-bold text-[#00aeef]">-</span></div>
-                      <div><span class="text-slate-400 block">PRECISIÓN</span><span id="pv-cat-res" class="font-bold">-</span></div>
-                      <div><span class="text-slate-400 block">ANCHO MÁX</span><span id="pv-cat-width" class="font-bold">-</span></div>
+                      <div>
+                        <span class="text-slate-400 block">TECNOLOGÍA</span>
+                        <span id="pv-cat-tech" class="font-bold">
+                          -
+                        </span>
+                      </div>
+                      <div>
+                        <span class="text-slate-400 block">VELOCIDAD</span>
+                        <span
+                          id="pv-cat-speed"
+                          class="font-bold text-[#00aeef]"
+                        >
+                          -
+                        </span>
+                      </div>
+                      <div>
+                        <span class="text-slate-400 block">PRECISIÓN</span>
+                        <span id="pv-cat-res" class="font-bold">
+                          -
+                        </span>
+                      </div>
+                      <div>
+                        <span class="text-slate-400 block">ANCHO MÁX</span>
+                        <span id="pv-cat-width" class="font-bold">
+                          -
+                        </span>
+                      </div>
                     </div>
-                    <p id="pv-cat-desc" class="text-xs text-slate-600 line-clamp-2 font-mono">Descripción</p>
+                    <p
+                      id="pv-cat-desc"
+                      class="text-xs text-slate-600 line-clamp-2 font-mono"
+                    >
+                      Descripción
+                    </p>
                   </div>
                 </article>
               </div>
-
             </div>
           </div>
         </div>
@@ -336,103 +851,154 @@ import DpsLogo from '../../components/DpsLogo.astro';
     </div>
   </div>
 
-    <!-- CUSTOM CONFIRM MODAL -->
-    <div id="confirm-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
-      <div class="bg-white rounded-2xl shadow-2xl w-full max-w-sm overflow-hidden transform scale-95 opacity-0 transition-all duration-200" id="confirm-modal-box">
-        <div class="p-6 text-center space-y-4">
-          <div class="w-16 h-16 bg-rose-100 rounded-full flex items-center justify-center mx-auto">
-            <span class="material-symbols-outlined text-3xl text-rose-500">warning</span>
-          </div>
-          <div>
-            <h3 class="text-xl font-extrabold text-slate-900">¿Eliminar Máquina?</h3>
-            <p class="text-sm text-slate-500 mt-2">Esta acción es permanente y no se puede deshacer. Se borrará de la base de datos inmediatamente.</p>
-          </div>
+  <!-- CUSTOM CONFIRM MODAL -->
+  <div
+    id="confirm-modal"
+    class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4"
+  >
+    <div
+      class="bg-white rounded-2xl shadow-2xl w-full max-w-sm overflow-hidden transform scale-95 opacity-0 transition-all duration-200"
+      id="confirm-modal-box"
+    >
+      <div class="p-6 text-center space-y-4">
+        <div class="w-16 h-16 bg-rose-100 rounded-full flex items-center justify-center mx-auto">
+          <span class="material-symbols-outlined text-3xl text-rose-500">
+            warning
+          </span>
         </div>
-        <div class="bg-slate-50 p-4 border-t border-slate-100 flex gap-3">
-          <button id="cancel-delete-btn" class="flex-1 py-2.5 bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold text-xs uppercase rounded-lg transition-colors">Cancelar</button>
-          <button id="confirm-delete-btn" class="flex-1 py-2.5 bg-rose-500 hover:bg-rose-600 text-white font-bold text-xs uppercase rounded-lg transition-colors shadow-xs">Sí, Eliminar</button>
+        <div>
+          <h3 class="text-xl font-extrabold text-slate-900">
+            ¿Eliminar Máquina?
+          </h3>
+          <p class="text-sm text-slate-500 mt-2">
+            Esta acción es permanente y no se puede deshacer. Se borrará de la
+            base de datos inmediatamente.
+          </p>
         </div>
       </div>
+      <div class="bg-slate-50 p-4 border-t border-slate-100 flex gap-3">
+        <button
+          id="cancel-delete-btn"
+          class="flex-1 py-2.5 bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold text-xs uppercase rounded-lg transition-colors"
+        >
+          Cancelar
+        </button>
+        <button
+          id="confirm-delete-btn"
+          class="flex-1 py-2.5 bg-rose-500 hover:bg-rose-600 text-white font-bold text-xs uppercase rounded-lg transition-colors shadow-xs"
+        >
+          Sí, Eliminar
+        </button>
+      </div>
     </div>
+  </div>
+
+  <script>
+    import {
+      extractYouTubeId,
+      normalizeVideoInput,
+      getYouTubeThumbnailUrl,
+      isLocalVideoPath,
+    } from "../../lib/youtube";
+    import { createYouTubeFacadeElement } from "../../lib/youtube-facade";
+
+    (window as any).__dpsYouTubeTools = {
+      extractYouTubeId,
+      normalizeVideoInput,
+      getYouTubeThumbnailUrl,
+      isLocalVideoPath,
+      createYouTubeFacadeElement,
+    };
+  </script>
 
   <script is:inline>
-    document.addEventListener('DOMContentLoaded', () => {
+    document.addEventListener("DOMContentLoaded", () => {
       let currentFeatures = [];
       let currentIndustries = [];
       let currentSpecs = [];
       let currentGallery = [];
 
       let allMachines = [];
-      const tableBody = document.getElementById('machines-table-body');
-      const modal = document.getElementById('machine-modal');
-      const form = document.getElementById('machine-form');
+      const tableBody = document.getElementById("machines-table-body");
+      const modal = document.getElementById("machine-modal");
+      const form = document.getElementById("machine-form");
 
-      const sessionStr = localStorage.getItem('dps_admin_session');
+      const sessionStr = localStorage.getItem("dps_admin_session");
       if (!sessionStr) {
-        window.location.href = '/admin/login';
+        window.location.href = "/admin/login";
         return;
       }
       const session = JSON.parse(sessionStr);
-      const userNameEl = document.getElementById('sidebar-user-name');
-      const userRoleEl = document.getElementById('sidebar-user-role');
-      if (userNameEl) userNameEl.textContent = session.fullName || session.email;
-      if (userRoleEl) userRoleEl.textContent = (session.role || 'author').toUpperCase();
+      const userNameEl = document.getElementById("sidebar-user-name");
+      const userRoleEl = document.getElementById("sidebar-user-role");
+      if (userNameEl)
+        userNameEl.textContent = session.fullName || session.email;
+      if (userRoleEl)
+        userRoleEl.textContent = (session.role || "author").toUpperCase();
 
-      const logoutBtn = document.getElementById('admin-logout-btn');
+      const logoutBtn = document.getElementById("admin-logout-btn");
       if (logoutBtn) {
-        logoutBtn.addEventListener('click', async () => {
-          try { await fetch('/api/auth/logout', { method: 'POST' }); } catch {}
-          localStorage.removeItem('dps_admin_session');
-          window.location.href = '/admin/login';
+        logoutBtn.addEventListener("click", async () => {
+          try {
+            await fetch("/api/auth/logout", { method: "POST" });
+          } catch {}
+          localStorage.removeItem("dps_admin_session");
+          window.location.href = "/admin/login";
         });
       }
 
       async function fetchMachines() {
         try {
-          const res = await fetch('/api/machines');
+          const res = await fetch("/api/machines");
           const data = await res.json();
           if (Array.isArray(data)) {
             allMachines = data;
             renderMachines(allMachines);
           } else {
-            console.error('API /api/machines devolvió error:', data);
+            console.error("API /api/machines devolvió error:", data);
           }
-        } catch(e) {
-          console.error('Error de red al consultar /api/machines:', e);
+        } catch (e) {
+          console.error("Error de red al consultar /api/machines:", e);
         }
       }
 
       function renderMachines(machines) {
-        tableBody.innerHTML = '';
-        
-        // Order by category
-        const sorted = [...machines].sort((a,b) => (a.category||'').localeCompare(b.category||''));
+        tableBody.replaceChildren();
+
+        const getNormCategory = (cat) =>
+          cat === "impresoras" ? "impresoras" : "finalizadoras";
+
+        // Order by category (impresoras first, then finalizadoras)
+        const sorted = machines.toSorted((a, b) =>
+          getNormCategory(b.category).localeCompare(getNormCategory(a.category)),
+        );
         let lastCat = null;
 
-        sorted.forEach(m => {
-          if(m.category !== lastCat) {
-            const catRow = document.createElement('tr');
-            catRow.innerHTML = `<td colspan="5" class="px-4 py-2 bg-slate-100 border-y border-slate-200 text-[10px] font-bold uppercase text-slate-500 tracking-wider">${m.category}</td>`;
+        sorted.forEach((m) => {
+          const normCat = getNormCategory(m.category);
+          if (normCat !== lastCat) {
+            const catRow = document.createElement("tr");
+            catRow.innerHTML = `<td colspan="5" class="px-4 py-2 bg-slate-100 border-y border-slate-200 text-[10px] font-bold uppercase text-slate-500 tracking-wider">${normCat === "impresoras" ? "Impresoras" : "Finalizadoras"}</td>`;
             tableBody.appendChild(catRow);
-            lastCat = m.category;
+            lastCat = normCat;
           }
 
-          const isDraft = m.status === 'draft';
+          const isDraft = m.status === "draft";
 
-          const tr = document.createElement('tr');
-          tr.className = `hover:bg-slate-50/80 transition-colors ${isDraft ? 'opacity-60' : ''}`;
+          const tr = document.createElement("tr");
+          tr.className = `hover:bg-slate-50/80 transition-colors ${isDraft ? "opacity-60" : ""}`;
           tr.innerHTML = `
             <td class="p-4 relative">
-              <img src="${m.image || '/default-machine.png'}" onerror="this.onerror=null; this.src='/favicon.svg';" class="w-12 h-12 object-contain bg-white rounded border border-slate-200" />
-              ${isDraft ? '<span class="absolute top-2 -right-1 bg-amber-100 text-amber-700 text-[8px] font-bold px-1 rounded uppercase">Oculto</span>' : ''}
+              <img src="${m.image || "/default-machine.png"}" onerror="this.onerror=null; this.src='/favicon.svg';" class="w-12 h-12 object-contain bg-white rounded border border-slate-200" />
+              ${isDraft ? '<span class="absolute top-2 -right-1 bg-amber-100 text-amber-700 text-[8px] font-bold px-1 rounded uppercase">Oculto</span>' : ""}
             </td>
             <td class="p-4 font-bold text-slate-900">${m.name}</td>
             <td class="p-4 flex gap-1 items-center h-full pt-6">
-              ${m.videoUrl ? '<span class="material-symbols-outlined text-[14px] text-[#00aeef]" title="Tiene Video">movie</span>' : ''}
-              ${m.pdfUrl ? '<span class="material-symbols-outlined text-[14px] text-rose-500" title="Tiene PDF">picture_as_pdf</span>' : ''}
-              ${m.gallery && m.gallery.length > 0 ? '<span class="material-symbols-outlined text-[14px] text-emerald-500" title="Tiene Galería">photo_library</span>' : ''}
+              ${m.videoUrl ? (window.__dpsYouTubeTools?.extractYouTubeId(m.videoUrl) ? '<span class="material-symbols-outlined text-[14px] text-rose-600" title="Video YouTube">smart_display</span>' : '<span class="material-symbols-outlined text-[14px] text-[#00aeef]" title="Video MP4">movie</span>') : ""}
+              ${m.pdfUrl ? '<span class="material-symbols-outlined text-[14px] text-rose-500" title="Tiene PDF">picture_as_pdf</span>' : ""}
+              ${m.gallery && m.gallery.length > 0 ? '<span class="material-symbols-outlined text-[14px] text-emerald-500" title="Tiene Galería">photo_library</span>' : ""}
             </td>
-            <td class="p-4 text-slate-500">${m.technology || '-'}</td>
+            <td class="p-4 text-slate-500">${m.technology || "-"}</td>
             <td class="p-4 text-right">
               <button class="dup-btn p-1.5 bg-slate-100 hover:bg-emerald-500 hover:text-white text-slate-600 rounded mr-1" data-id="${m.id}" title="Duplicar"><span class="material-symbols-outlined text-sm">content_copy</span></button>
               <button class="edit-btn p-1.5 bg-slate-100 hover:bg-[#00aeef] hover:text-white text-slate-600 rounded mr-1" data-id="${m.id}" title="Editar"><span class="material-symbols-outlined text-sm">edit</span></button>
@@ -442,409 +1008,782 @@ import DpsLogo from '../../components/DpsLogo.astro';
           tableBody.appendChild(tr);
         });
 
-        document.querySelectorAll('.edit-btn').forEach(b => b.addEventListener('click', editMachine));
-        document.querySelectorAll('.delete-btn').forEach(b => b.addEventListener('click', deleteMachine));
-        document.querySelectorAll('.dup-btn').forEach(b => b.addEventListener('click', duplicateMachine));
+        document
+          .querySelectorAll(".edit-btn")
+          .forEach((b) => b.addEventListener("click", editMachine));
+        document
+          .querySelectorAll(".delete-btn")
+          .forEach((b) => b.addEventListener("click", deleteMachine));
+        document
+          .querySelectorAll(".dup-btn")
+          .forEach((b) => b.addEventListener("click", duplicateMachine));
       }
 
       let deleteTargetId = null;
       function deleteMachine(e) {
-        deleteTargetId = e.currentTarget.getAttribute('data-id');
-        document.getElementById('confirm-modal').classList.remove('hidden');
-        document.getElementById('confirm-modal').classList.add('flex');
+        deleteTargetId = e.currentTarget.getAttribute("data-id");
+        document.getElementById("confirm-modal").classList.remove("hidden");
+        document.getElementById("confirm-modal").classList.add("flex");
         setTimeout(() => {
-          document.getElementById('confirm-modal-box').classList.remove('scale-95', 'opacity-0');
-          document.getElementById('confirm-modal-box').classList.add('scale-100', 'opacity-100');
+          document
+            .getElementById("confirm-modal-box")
+            .classList.remove("scale-95", "opacity-0");
+          document
+            .getElementById("confirm-modal-box")
+            .classList.add("scale-100", "opacity-100");
         }, 10);
       }
 
-      document.getElementById('cancel-delete-btn').addEventListener('click', closeDeleteModal);
-      
+      document
+        .getElementById("cancel-delete-btn")
+        .addEventListener("click", closeDeleteModal);
+
       function closeDeleteModal() {
-        document.getElementById('confirm-modal-box').classList.remove('scale-100', 'opacity-100');
-        document.getElementById('confirm-modal-box').classList.add('scale-95', 'opacity-0');
+        document
+          .getElementById("confirm-modal-box")
+          .classList.remove("scale-100", "opacity-100");
+        document
+          .getElementById("confirm-modal-box")
+          .classList.add("scale-95", "opacity-0");
         setTimeout(() => {
-          document.getElementById('confirm-modal').classList.add('hidden');
-          document.getElementById('confirm-modal').classList.remove('flex');
+          document.getElementById("confirm-modal").classList.add("hidden");
+          document.getElementById("confirm-modal").classList.remove("flex");
           deleteTargetId = null;
         }, 200);
       }
 
-      document.getElementById('confirm-delete-btn').addEventListener('click', async () => {
-        if(deleteTargetId) {
-          await fetch('/api/machines?id=' + deleteTargetId, { method: 'DELETE' });
-          fetchMachines();
-          closeDeleteModal();
-        }
-      });
+      document
+        .getElementById("confirm-delete-btn")
+        .addEventListener("click", async () => {
+          if (deleteTargetId) {
+            const res = await fetch("/api/machines?id=" + deleteTargetId, {
+              method: "DELETE",
+            });
+            const result = await res.json().catch(() => ({}));
+            if (!res.ok || !result?.success) {
+              alert(result?.error || "Error al eliminar la máquina.");
+              return;
+            }
+            await fetchMachines();
+            closeDeleteModal();
+          }
+        });
 
-      function duplicateMachine(e) {
-        const id = e.currentTarget.getAttribute('data-id');
-        const machine = allMachines.find(m => m.id === id);
-        if(machine) {
-          const clone = JSON.parse(JSON.stringify(machine));
+      async function duplicateMachine(e) {
+        const id = e.currentTarget.getAttribute("data-id");
+        const machine = allMachines.find((m) => m.id === id);
+        if (machine) {
+          const clone = structuredClone(machine);
           delete clone.id;
-          clone.name = clone.name + ' (Copia)';
-          clone.status = 'draft'; // copies are drafts by default
-          
-          fetch('/api/machines', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(clone)
-          }).then(() => fetchMachines());
+          clone.name = clone.name + " (Copia)";
+          clone.status = "draft"; // copies are drafts by default
+          clone.category = clone.category === "impresoras" ? "impresoras" : "finalizadoras";
+
+          const res = await fetch("/api/machines", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(clone),
+          });
+          const result = await res.json().catch(() => ({}));
+          if (!res.ok || !result?.success) {
+            alert(result?.error || "Error al duplicar la máquina.");
+            return;
+          }
+          await fetchMachines();
         }
       }
 
       function renderDynamicLists() {
         // Features
-        const fc = document.getElementById('features-container');
-        fc.innerHTML = currentFeatures.map((f, i) => `
+        const fc = document.getElementById("features-container");
+        fc.innerHTML = currentFeatures
+          .map(
+            (f, i) => `
           <div class="flex gap-2">
             <input type="text" value="${f}" oninput="updateFeature(${i}, this.value)" class="flex-1 px-2 py-1.5 border border-slate-200 rounded text-[11px] focus:outline-none focus:border-[#00aeef]" placeholder="Ej: Rollo a Rollo" />
             <button type="button" onclick="removeFeature(${i})" class="text-rose-500 hover:bg-rose-50 px-2 rounded"><span class="material-symbols-outlined text-[14px]">close</span></button>
           </div>
-        `).join('');
+        `,
+          )
+          .join("");
 
         // Industries
-        const ic = document.getElementById('industries-container');
-        ic.innerHTML = currentIndustries.map((ind, i) => `
+        const ic = document.getElementById("industries-container");
+        ic.innerHTML = currentIndustries
+          .map(
+            (ind, i) => `
           <div class="flex gap-2">
             <input type="text" value="${ind}" oninput="updateIndustry(${i}, this.value)" class="flex-1 px-2 py-1.5 border border-slate-200 rounded text-[11px] focus:outline-none focus:border-[#00aeef]" placeholder="Ej: Farmacéutica" />
             <button type="button" onclick="removeIndustry(${i})" class="text-rose-500 hover:bg-rose-50 px-2 rounded"><span class="material-symbols-outlined text-[14px]">close</span></button>
           </div>
-        `).join('');
+        `,
+          )
+          .join("");
 
         // Specs
-        const sc = document.getElementById('specs-container');
-        sc.innerHTML = currentSpecs.map((s, i) => `
+        const sc = document.getElementById("specs-container");
+        sc.innerHTML = currentSpecs
+          .map(
+            (s, i) => `
           <div class="flex gap-2">
             <input type="text" value="${s.label}" oninput="updateSpec(${i}, 'label', this.value)" class="w-1/3 px-2 py-1.5 border border-slate-200 rounded text-[11px]" placeholder="Atributo" />
             <input type="text" value="${s.value}" oninput="updateSpec(${i}, 'value', this.value)" class="flex-1 px-2 py-1.5 border border-slate-200 rounded text-[11px]" placeholder="Valor" />
             <button type="button" onclick="removeSpec(${i})" class="text-rose-500 hover:bg-rose-50 px-2 rounded"><span class="material-symbols-outlined text-[14px]">close</span></button>
           </div>
-        `).join('');
+        `,
+          )
+          .join("");
 
         // Gallery Visualizer
-        const gc = document.getElementById('gallery-container');
-        gc.innerHTML = currentGallery.map((imgUrl, i) => `
+        const gc = document.getElementById("gallery-container");
+        gc.innerHTML = currentGallery
+          .map(
+            (imgUrl, i) => `
           <div class="relative w-14 h-14 bg-slate-100 border border-slate-200 rounded overflow-hidden group">
             <img src="${imgUrl}" class="w-full h-full object-cover" />
             <div class="absolute inset-0 bg-black/50 hidden group-hover:flex items-center justify-center">
               <button type="button" onclick="removeGalleryImage(${i})" class="text-white"><span class="material-symbols-outlined text-[14px]">delete</span></button>
             </div>
           </div>
-        `).join('');
+        `,
+          )
+          .join("");
 
         updatePreviews();
       }
 
+      function syncVideoState(rawValue) {
+        const tools = window.__dpsYouTubeTools;
+        const hiddenInput = document.getElementById("machine-video");
+        const statusPill = document.getElementById("video-status-pill");
+        const previewBox = document.getElementById("preview-video-box");
+        const ytThumb = document.getElementById("preview-yt-thumb");
+        const vidElem = document.getElementById("preview-vid-elem");
+        const clearBtn = document.getElementById("clear-video-btn");
+        const trimmed = (rawValue || "").trim();
+
+        if (!trimmed) {
+          hiddenInput.value = "";
+          statusPill.classList.add("hidden");
+          previewBox.classList.add("hidden");
+          ytThumb.classList.add("hidden");
+          ytThumb.src = "";
+          vidElem.classList.add("hidden");
+          vidElem.src = "";
+          clearBtn.classList.add("hidden");
+          updatePreviews();
+          return;
+        }
+
+        clearBtn.classList.remove("hidden");
+        const ytId = tools ? tools.extractYouTubeId(trimmed) : null;
+        const normalized = tools ? tools.normalizeVideoInput(trimmed) : "";
+
+        if (ytId && normalized) {
+          hiddenInput.value = normalized;
+          statusPill.textContent = `✓ Video de YouTube listo (ID: ${ytId})`;
+          statusPill.className =
+            "text-[10px] font-mono px-2.5 py-1.5 rounded border bg-emerald-50 text-emerald-700 border-emerald-200";
+          ytThumb.src = tools.getYouTubeThumbnailUrl(ytId, "hqdefault");
+          ytThumb.classList.remove("hidden");
+          vidElem.classList.add("hidden");
+          vidElem.src = "";
+          previewBox.classList.remove("hidden");
+        } else if (tools && tools.isLocalVideoPath(normalized)) {
+          hiddenInput.value = normalized;
+          statusPill.textContent =
+            "Video MP4 local actual — pega un código de YouTube arriba para reemplazarlo";
+          statusPill.className =
+            "text-[10px] font-mono px-2.5 py-1.5 rounded border bg-amber-50 text-amber-800 border-amber-200";
+          vidElem.src = normalized;
+          vidElem.classList.remove("hidden");
+          ytThumb.classList.add("hidden");
+          ytThumb.src = "";
+          previewBox.classList.remove("hidden");
+        } else {
+          hiddenInput.value = "";
+          statusPill.textContent =
+            "No se detectó un enlace o código <iframe> válido de YouTube";
+          statusPill.className =
+            "text-[10px] font-mono px-2.5 py-1.5 rounded border bg-rose-50 text-rose-700 border-rose-200";
+          previewBox.classList.add("hidden");
+          ytThumb.classList.add("hidden");
+          ytThumb.src = "";
+          vidElem.classList.add("hidden");
+          vidElem.src = "";
+        }
+        updatePreviews();
+      }
+
+      const videoTextInput = document.getElementById("machine-video-input");
+      if (videoTextInput) {
+        videoTextInput.addEventListener("input", (e) =>
+          syncVideoState(e.target.value),
+        );
+        videoTextInput.addEventListener("change", (e) =>
+          syncVideoState(e.target.value),
+        );
+      }
+
       window.clearFile = (type) => {
-        if(type === 'image') {
-          document.getElementById('machine-image').value = '';
-          document.getElementById('preview-image-box').classList.add('hidden');
-        } else if(type === 'video') {
-          document.getElementById('machine-video').value = '';
-          document.getElementById('preview-video-box').classList.add('hidden');
-          document.getElementById('preview-vid-elem').src = '';
-        } else if(type === 'pdf') {
-          document.getElementById('machine-pdf').value = '';
-          document.getElementById('preview-pdf-box').classList.add('hidden');
+        if (type === "image") {
+          document.getElementById("machine-image").value = "";
+          document.getElementById("preview-image-box").classList.add("hidden");
+        } else if (type === "video") {
+          if (videoTextInput) videoTextInput.value = "";
+          syncVideoState("");
+          return;
+        } else if (type === "pdf") {
+          document.getElementById("machine-pdf").value = "";
+          document.getElementById("preview-pdf-box").classList.add("hidden");
         }
         updatePreviews();
       };
 
-      window.updateFeature = (i, val) => { currentFeatures[i] = val; updatePreviews(); };
-      window.removeFeature = (i) => { currentFeatures.splice(i, 1); renderDynamicLists(); };
-      document.getElementById('add-feature-btn').addEventListener('click', () => { currentFeatures.push(''); renderDynamicLists(); });
+      window.updateFeature = (i, val) => {
+        currentFeatures[i] = val;
+        updatePreviews();
+      };
+      window.removeFeature = (i) => {
+        currentFeatures.splice(i, 1);
+        renderDynamicLists();
+      };
+      document
+        .getElementById("add-feature-btn")
+        .addEventListener("click", () => {
+          currentFeatures.push("");
+          renderDynamicLists();
+        });
 
-      window.updateIndustry = (i, val) => { currentIndustries[i] = val; updatePreviews(); };
-      window.removeIndustry = (i) => { currentIndustries.splice(i, 1); renderDynamicLists(); };
-      document.getElementById('add-industry-btn').addEventListener('click', () => { currentIndustries.push(''); renderDynamicLists(); });
+      window.updateIndustry = (i, val) => {
+        currentIndustries[i] = val;
+        updatePreviews();
+      };
+      window.removeIndustry = (i) => {
+        currentIndustries.splice(i, 1);
+        renderDynamicLists();
+      };
+      document
+        .getElementById("add-industry-btn")
+        .addEventListener("click", () => {
+          currentIndustries.push("");
+          renderDynamicLists();
+        });
 
-      window.updateSpec = (i, field, val) => { currentSpecs[i][field] = val; updatePreviews(); };
-      window.removeSpec = (i) => { currentSpecs.splice(i, 1); renderDynamicLists(); };
-      document.getElementById('add-spec-btn').addEventListener('click', () => { currentSpecs.push({label:'', value:''}); renderDynamicLists(); });
-      
-      window.removeGalleryImage = (i) => { currentGallery.splice(i, 1); renderDynamicLists(); };
+      window.updateSpec = (i, field, val) => {
+        currentSpecs[i][field] = val;
+        updatePreviews();
+      };
+      window.removeSpec = (i) => {
+        currentSpecs.splice(i, 1);
+        renderDynamicLists();
+      };
+      document.getElementById("add-spec-btn").addEventListener("click", () => {
+        currentSpecs.push({ label: "", value: "" });
+        renderDynamicLists();
+      });
+
+      window.removeGalleryImage = (i) => {
+        currentGallery.splice(i, 1);
+        renderDynamicLists();
+      };
 
       // Update previews live
-      const inputs = document.querySelectorAll('.form-input');
-      inputs.forEach(input => {
-        input.addEventListener('input', updatePreviews);
-        input.addEventListener('change', updatePreviews);
+      const inputs = document.querySelectorAll(".form-input");
+      inputs.forEach((input) => {
+        input.addEventListener("input", updatePreviews);
+        input.addEventListener("change", updatePreviews);
       });
 
       function updatePreviews() {
-        const name = document.getElementById('machine-name').value || 'Nombre Máquina';
-        const subtitle = document.getElementById('machine-subtitle').value || 'Subtítulo';
-        const desc = document.getElementById('machine-description').value || 'Descripción';
-        const cat = document.getElementById('machine-category').value || 'Categoría';
-        const tech = document.getElementById('machine-technology').value || '-';
-        const speed = document.getElementById('machine-speed').value || '-';
-        const res = document.getElementById('machine-resolution').value || '-';
-        const width = document.getElementById('machine-maxWidth').value || '-';
-        const badge = document.getElementById('machine-badge').value || '';
-        const img = document.getElementById('machine-image').value || '/default-machine.png';
-        const pdf = document.getElementById('machine-pdf').value || '';
+        const name =
+          document.getElementById("machine-name").value || "Nombre Máquina";
+        const subtitle =
+          document.getElementById("machine-subtitle").value || "Subtítulo";
+        const desc =
+          document.getElementById("machine-description").value || "Descripción";
+        const cat =
+          document.getElementById("machine-category").value || "Categoría";
+        const tech = document.getElementById("machine-technology").value || "-";
+        const speed = document.getElementById("machine-speed").value || "-";
+        const res = document.getElementById("machine-resolution").value || "-";
+        const width = document.getElementById("machine-maxWidth").value || "-";
+        const badge = document.getElementById("machine-badge").value || "";
+        const img =
+          document.getElementById("machine-image").value ||
+          "/default-machine.png";
+        const pdf = document.getElementById("machine-pdf").value || "";
 
         // Product view update
-        document.getElementById('pv-prod-name').textContent = name;
-        document.getElementById('pv-prod-subtitle').textContent = subtitle;
-        document.getElementById('pv-prod-desc').textContent = desc;
-        document.getElementById('pv-prod-tech').textContent = tech;
-        document.getElementById('pv-prod-speed').textContent = speed;
-        document.getElementById('pv-prod-res').textContent = res;
-        document.getElementById('pv-prod-width').textContent = width;
-        document.getElementById('pv-prod-cat').textContent = cat;
-        document.getElementById('pv-prod-img').src = img;
-        
-        if(badge) {
-          document.getElementById('pv-prod-badge').textContent = badge;
-          document.getElementById('pv-prod-badge').classList.remove('hidden');
+        document.getElementById("pv-prod-name").textContent = name;
+        document.getElementById("pv-prod-subtitle").textContent = subtitle;
+        document.getElementById("pv-prod-desc").textContent = desc;
+        document.getElementById("pv-prod-tech").textContent = tech;
+        document.getElementById("pv-prod-speed").textContent = speed;
+        document.getElementById("pv-prod-res").textContent = res;
+        document.getElementById("pv-prod-width").textContent = width;
+        document.getElementById("pv-prod-cat").textContent = cat;
+        document.getElementById("pv-prod-img").src = img;
+
+        if (badge) {
+          document.getElementById("pv-prod-badge").textContent = badge;
+          document.getElementById("pv-prod-badge").classList.remove("hidden");
         } else {
-          document.getElementById('pv-prod-badge').classList.add('hidden');
+          document.getElementById("pv-prod-badge").classList.add("hidden");
         }
 
-        if(pdf) {
-          document.getElementById('pv-prod-pdfbtn').classList.remove('hidden');
+        if (pdf) {
+          document.getElementById("pv-prod-pdfbtn").classList.remove("hidden");
         } else {
-          document.getElementById('pv-prod-pdfbtn').classList.add('hidden');
+          document.getElementById("pv-prod-pdfbtn").classList.add("hidden");
         }
 
-        document.getElementById('pv-prod-features').innerHTML = currentFeatures.filter(f=>f).map(f => `<li class="flex items-start gap-2"><span class="material-symbols-outlined text-emerald-500 text-[16px]">check_circle</span><span>${f}</span></li>`).join('');
-        
-        if(currentIndustries.filter(i=>i).length > 0) {
-          document.getElementById('pv-prod-inds-box').classList.remove('hidden');
-          document.getElementById('pv-prod-industries').innerHTML = currentIndustries.filter(i=>i).map(ind => `<span class="bg-slate-100 text-slate-800 text-[10px] px-2 py-0.5 border border-slate-200">${ind}</span>`).join('');
+        document.getElementById("pv-prod-features").innerHTML = currentFeatures
+          .filter((f) => f)
+          .map(
+            (f) =>
+              `<li class="flex items-start gap-2"><span class="material-symbols-outlined text-emerald-500 text-[16px]">check_circle</span><span>${f}</span></li>`,
+          )
+          .join("");
+
+        if (currentIndustries.filter((i) => i).length > 0) {
+          document
+            .getElementById("pv-prod-inds-box")
+            .classList.remove("hidden");
+          document.getElementById("pv-prod-industries").innerHTML =
+            currentIndustries
+              .filter((i) => i)
+              .map(
+                (ind) =>
+                  `<span class="bg-slate-100 text-slate-800 text-[10px] px-2 py-0.5 border border-slate-200">${ind}</span>`,
+              )
+              .join("");
         } else {
-          document.getElementById('pv-prod-inds-box').classList.add('hidden');
+          document.getElementById("pv-prod-inds-box").classList.add("hidden");
         }
 
-        document.getElementById('pv-prod-specs').innerHTML = currentSpecs.filter(s=>s.label||s.value).map(s => `
+        document.getElementById("pv-prod-specs").innerHTML = currentSpecs
+          .filter((s) => s.label || s.value)
+          .map(
+            (s) => `
           <div class="py-2 flex justify-between gap-4"><span class="text-slate-400">${s.label}</span><span class="font-bold text-right">${s.value}</span></div>
-        `).join('');
+        `,
+          )
+          .join("");
 
-        document.getElementById('pv-prod-gallery').innerHTML = currentGallery.map((img, i) => `
+        document.getElementById("pv-prod-gallery").innerHTML = currentGallery
+          .map(
+            (img, i) => `
           <button class="w-14 h-14 shrink-0 bg-slate-100 border p-1 bg-white border-[#00aeef]"><img src="${img}" class="w-full h-full object-contain"></button>
-        `).join('');
+        `,
+          )
+          .join("");
 
         // Cat view update
-        document.getElementById('pv-cat-name').textContent = name;
-        document.getElementById('pv-cat-subtitle').textContent = subtitle;
-        document.getElementById('pv-cat-desc').textContent = desc;
-        document.getElementById('pv-cat-tech').textContent = tech;
-        document.getElementById('pv-cat-speed').textContent = speed;
-        document.getElementById('pv-cat-res').textContent = res;
-        document.getElementById('pv-cat-width').textContent = width;
-        document.getElementById('pv-cat-img').src = img;
-        
+        document.getElementById("pv-cat-name").textContent = name;
+        document.getElementById("pv-cat-subtitle").textContent = subtitle;
+        document.getElementById("pv-cat-desc").textContent = desc;
+        document.getElementById("pv-cat-tech").textContent = tech;
+        document.getElementById("pv-cat-speed").textContent = speed;
+        document.getElementById("pv-cat-res").textContent = res;
+        document.getElementById("pv-cat-width").textContent = width;
+        document.getElementById("pv-cat-img").src = img;
+
         // Product Video
-        const video = document.getElementById('machine-video').value;
-        if(video) {
-          document.getElementById('pv-prod-video-container').classList.remove('hidden');
-          document.getElementById('pv-prod-video-container').classList.add('flex');
-          document.getElementById('pv-prod-video-player').src = video;
-        } else {
-          document.getElementById('pv-prod-video-container').classList.add('hidden');
-          document.getElementById('pv-prod-video-container').classList.remove('flex');
-          document.getElementById('pv-prod-video-player').src = '';
+        const video = document.getElementById("machine-video").value;
+        const pvVideoContainer = document.getElementById(
+          "pv-prod-video-container",
+        );
+        const pvVideoStage = document.getElementById("pv-prod-video-stage");
+        const tools = window.__dpsYouTubeTools;
+        if (pvVideoContainer && pvVideoStage) {
+          pvVideoStage.replaceChildren();
+          const ytFacade =
+            video && tools
+              ? tools.createYouTubeFacadeElement(
+                  video,
+                  `Video Demostración ${name}`,
+                  img,
+                )
+              : null;
+          if (ytFacade) {
+            pvVideoStage.appendChild(ytFacade);
+            pvVideoContainer.classList.remove("hidden");
+            pvVideoContainer.classList.add("flex");
+          } else if (video && tools && tools.isLocalVideoPath(video)) {
+            const vid = document.createElement("video");
+            vid.src = video;
+            vid.controls = true;
+            vid.preload = "metadata";
+            vid.className = "w-full h-full object-cover";
+            pvVideoStage.appendChild(vid);
+            pvVideoContainer.classList.remove("hidden");
+            pvVideoContainer.classList.add("flex");
+          } else {
+            pvVideoContainer.classList.add("hidden");
+            pvVideoContainer.classList.remove("flex");
+          }
         }
 
-        if(badge) {
-          document.getElementById('pv-cat-badge').textContent = badge;
-          document.getElementById('pv-cat-badge').classList.remove('hidden');
+        if (badge) {
+          document.getElementById("pv-cat-badge").textContent = badge;
+          document.getElementById("pv-cat-badge").classList.remove("hidden");
         } else {
-          document.getElementById('pv-cat-badge').classList.add('hidden');
+          document.getElementById("pv-cat-badge").classList.add("hidden");
         }
       }
 
       function editMachine(e) {
-        const id = e.currentTarget.getAttribute('data-id');
-        const machine = allMachines.find(m => m.id === id);
-        if(machine) {
-          document.getElementById('modal-title').textContent = 'Editar Máquina';
-          document.getElementById('machine-id').value = machine.id;
-          document.getElementById('machine-name').value = machine.name || '';
-          document.getElementById('machine-category').value = machine.category || 'impresoras';
-          document.getElementById('machine-status').value = machine.status || 'published';
-          document.getElementById('machine-subtitle').value = machine.subtitle || '';
-          document.getElementById('machine-description').value = machine.description || '';
-          document.getElementById('machine-technology').value = machine.technology || '';
-          document.getElementById('machine-speed').value = machine.speed || '';
-          document.getElementById('machine-resolution').value = machine.resolution || '';
-          document.getElementById('machine-maxWidth').value = machine.maxWidth || '';
-          document.getElementById('machine-badge').value = machine.badge || '';
-          
-          document.getElementById('machine-image').value = machine.image || '';
-          document.getElementById('machine-video').value = machine.videoUrl || '';
-          document.getElementById('machine-pdf').value = machine.pdfUrl || '';
-          
-          if(machine.image) { document.getElementById('preview-image-box').classList.remove('hidden'); document.getElementById('preview-img').src = machine.image; }
-          else { document.getElementById('preview-image-box').classList.add('hidden'); }
+        const id = e.currentTarget.getAttribute("data-id");
+        const machine = allMachines.find((m) => m.id === id);
+        if (machine) {
+          const saveErrorAlert = document.getElementById("save-error-alert");
+          if (saveErrorAlert) saveErrorAlert.classList.add("hidden");
+          document.getElementById("modal-title").textContent = "Editar Máquina";
+          document.getElementById("machine-id").value = machine.id;
+          document.getElementById("machine-webUrl").value = machine.webUrl || "";
+          document.getElementById("machine-name").value = machine.name || "";
+          document.getElementById("machine-category").value =
+            machine.category === "impresoras" ? "impresoras" : "finalizadoras";
+          document.getElementById("machine-status").value =
+            machine.status || "published";
+          document.getElementById("machine-subtitle").value =
+            machine.subtitle || "";
+          document.getElementById("machine-description").value =
+            machine.description || "";
+          document.getElementById("machine-technology").value =
+            machine.technology || "";
+          document.getElementById("machine-speed").value = machine.speed || "";
+          document.getElementById("machine-resolution").value =
+            machine.resolution || "";
+          document.getElementById("machine-maxWidth").value =
+            machine.maxWidth || "";
+          document.getElementById("machine-badge").value = machine.badge || "";
 
-          if(machine.videoUrl) { 
-            document.getElementById('preview-video-box').classList.remove('hidden'); 
-            document.getElementById('preview-vid-elem').src = machine.videoUrl; 
-          } else { 
-            document.getElementById('preview-video-box').classList.add('hidden'); 
+          document.getElementById("machine-image").value = machine.image || "";
+          document.getElementById("machine-pdf").value = machine.pdfUrl || "";
+          if (videoTextInput) videoTextInput.value = machine.videoUrl || "";
+          syncVideoState(machine.videoUrl || "");
+
+          if (machine.image) {
+            document
+              .getElementById("preview-image-box")
+              .classList.remove("hidden");
+            document.getElementById("preview-img").src = machine.image;
+          } else {
+            document
+              .getElementById("preview-image-box")
+              .classList.add("hidden");
           }
 
-          if(machine.pdfUrl) { 
-            document.getElementById('preview-pdf-box').classList.remove('hidden'); 
-            document.getElementById('preview-pdf-name').textContent = machine.pdfUrl.split('/').pop(); 
-          } else { 
-            document.getElementById('preview-pdf-box').classList.add('hidden'); 
+          if (machine.pdfUrl) {
+            document
+              .getElementById("preview-pdf-box")
+              .classList.remove("hidden");
+            document.getElementById("preview-pdf-name").textContent =
+              machine.pdfUrl.split("/").pop();
+          } else {
+            document.getElementById("preview-pdf-box").classList.add("hidden");
           }
 
           currentFeatures = machine.features || [];
           currentIndustries = machine.industries || [];
           currentSpecs = machine.specs || [];
           currentGallery = machine.gallery || [];
-          
+
           renderDynamicLists();
-          modal.classList.remove('hidden');
-          modal.classList.add('flex');
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
         }
       }
 
-      document.getElementById('btn-add-machine').addEventListener('click', () => {
-        form.reset();
-        document.getElementById('machine-id').value = '';
-        document.getElementById('modal-title').textContent = 'Añadir Máquina';
-        document.getElementById('preview-image-box').classList.add('hidden');
-        document.getElementById('preview-video-box').classList.add('hidden');
-        document.getElementById('preview-pdf-box').classList.add('hidden');
-        
-        currentFeatures = [];
-        currentIndustries = [];
-        currentSpecs = [];
-        currentGallery = [];
-        
-        renderDynamicLists();
-        modal.classList.remove('hidden');
-        modal.classList.add('flex');
-      });
+      document
+        .getElementById("btn-add-machine")
+        .addEventListener("click", () => {
+          form.reset();
+          const saveErrorAlert = document.getElementById("save-error-alert");
+          if (saveErrorAlert) saveErrorAlert.classList.add("hidden");
+          document.getElementById("machine-id").value = "";
+          document.getElementById("machine-webUrl").value = "";
+          document.getElementById("modal-title").textContent = "Añadir Máquina";
+          document.getElementById("preview-image-box").classList.add("hidden");
+          document.getElementById("preview-pdf-box").classList.add("hidden");
+          if (videoTextInput) videoTextInput.value = "";
+          syncVideoState("");
 
-      document.getElementById('close-modal-btn').addEventListener('click', () => {
-        modal.classList.add('hidden');
-        modal.classList.remove('flex');
-      });
+          currentFeatures = [];
+          currentIndustries = [];
+          currentSpecs = [];
+          currentGallery = [];
 
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const formData = new FormData(form);
-        const data = Object.fromEntries(formData.entries());
-        if(!data.id) delete data.id;
-
-        // Add lists
-        data.features = currentFeatures.filter(x=>x);
-        data.industries = currentIndustries.filter(x=>x);
-        data.specs = currentSpecs.filter(x=>x.label||x.value);
-        data.gallery = currentGallery;
-
-        await fetch('/api/machines', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(data)
+          renderDynamicLists();
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
         });
 
-        modal.classList.add('hidden');
-        modal.classList.remove('flex');
-        fetchMachines();
+      document
+        .getElementById("close-modal-btn")
+        .addEventListener("click", () => {
+          modal.classList.add("hidden");
+          modal.classList.remove("flex");
+        });
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const saveErrorAlert = document.getElementById("save-error-alert");
+        const saveBtn = document.getElementById("save-machine-btn");
+        if (saveErrorAlert) saveErrorAlert.classList.add("hidden");
+
+        if (videoTextInput) {
+          syncVideoState(videoTextInput.value);
+          if (
+            videoTextInput.value.trim() &&
+            !document.getElementById("machine-video").value
+          ) {
+            videoTextInput.focus();
+            videoTextInput.scrollIntoView({
+              behavior: "smooth",
+              block: "center",
+            });
+            return;
+          }
+        }
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());
+        if (!data.id) delete data.id;
+        if (!data.webUrl) delete data.webUrl;
+
+        // Add lists
+        data.features = currentFeatures.filter((x) => x);
+        data.industries = currentIndustries.filter((x) => x);
+        data.specs = currentSpecs.filter((x) => x.label || x.value);
+        data.gallery = currentGallery;
+
+        if (saveBtn) {
+          saveBtn.disabled = true;
+          saveBtn.innerHTML =
+            '<span class="material-symbols-outlined animate-spin">autorenew</span> Guardando...';
+        }
+
+        try {
+          const res = await fetch("/api/machines", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(data),
+          });
+          const result = await res.json().catch(() => ({}));
+
+          if (!res.ok || !result?.success) {
+            const errMsg =
+              result?.error ||
+              "Error al guardar la máquina en la base de datos.";
+            if (saveErrorAlert) {
+              saveErrorAlert.textContent = errMsg;
+              saveErrorAlert.classList.remove("hidden");
+            } else {
+              alert(errMsg);
+            }
+            return;
+          }
+
+          await fetchMachines();
+          modal.classList.add("hidden");
+          modal.classList.remove("flex");
+        } catch (err) {
+          const errMsg = "Error de red al guardar los cambios en el servidor.";
+          if (saveErrorAlert) {
+            saveErrorAlert.textContent = errMsg;
+            saveErrorAlert.classList.remove("hidden");
+          } else {
+            alert(errMsg);
+          }
+        } finally {
+          if (saveBtn) {
+            saveBtn.disabled = false;
+            saveBtn.innerHTML =
+              '<span class="material-symbols-outlined">save</span> Guardar Todos Los Cambios';
+          }
+        }
       });
 
       // --- Tabs Preview ---
-      const tabs = document.querySelectorAll('.preview-tab');
-      tabs.forEach(tab => {
-        tab.addEventListener('click', () => {
-          tabs.forEach(t => {
-            t.classList.remove('text-white', 'bg-slate-800');
-            t.classList.add('text-slate-600', 'hover:bg-slate-100');
+      const tabs = document.querySelectorAll(".preview-tab");
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => {
+            t.classList.remove("text-white", "bg-slate-800");
+            t.classList.add("text-slate-600", "hover:bg-slate-100");
           });
-          tab.classList.add('text-white', 'bg-slate-800');
-          tab.classList.remove('text-slate-600', 'hover:bg-slate-100');
+          tab.classList.add("text-white", "bg-slate-800");
+          tab.classList.remove("text-slate-600", "hover:bg-slate-100");
 
-          document.getElementById('preview-catalog').classList.add('hidden');
-          document.getElementById('preview-product').classList.add('hidden');
-          document.getElementById(tab.getAttribute('data-target')).classList.remove('hidden');
+          document.getElementById("preview-catalog").classList.add("hidden");
+          document.getElementById("preview-product").classList.add("hidden");
+          document
+            .getElementById(tab.getAttribute("data-target"))
+            .classList.remove("hidden");
         });
       });
 
       // --- Upload Drag and Drop ---
-      async function uploadFile(file, folder, inputId, previewBoxId, isImage, isGallery, isVideo, isPdf, zoneId) {
-        const saveBtn = document.getElementById('save-machine-btn');
-        if(saveBtn) { saveBtn.disabled = true; saveBtn.innerHTML = '<span class="material-symbols-outlined animate-spin">autorenew</span> Subiendo Archivos...'; }
+      async function uploadFile(
+        file,
+        folder,
+        inputId,
+        previewBoxId,
+        isImage,
+        isGallery,
+        isVideo,
+        isPdf,
+        zoneId,
+      ) {
+        const saveBtn = document.getElementById("save-machine-btn");
+        if (saveBtn) {
+          saveBtn.disabled = true;
+          saveBtn.innerHTML =
+            '<span class="material-symbols-outlined animate-spin">autorenew</span> Subiendo Archivos...';
+        }
 
         const zone = document.getElementById(zoneId);
-        const overlay = document.createElement('div');
-        overlay.className = 'absolute inset-0 bg-white/90 flex flex-col items-center justify-center z-[25] rounded-lg border-2 border-[#00aeef]';
+        const overlay = document.createElement("div");
+        overlay.className =
+          "absolute inset-0 bg-white/90 flex flex-col items-center justify-center z-[25] rounded-lg border-2 border-[#00aeef]";
         overlay.innerHTML = `<span class="material-symbols-outlined animate-spin text-[#00aeef] text-3xl">autorenew</span><span class="text-[10px] font-bold mt-2 text-[#00aeef] text-center px-2 truncate w-full">${file.name}</span>`;
-        if(zone) zone.appendChild(overlay);
+        if (zone) zone.appendChild(overlay);
 
         const formData = new FormData();
-        formData.append('file', file);
-        formData.append('folder', folder);
+        formData.append("file", file);
+        formData.append("folder", folder);
         try {
-          const res = await fetch('/api/upload', { method: 'POST', body: formData });
+          const res = await fetch("/api/upload", {
+            method: "POST",
+            body: formData,
+          });
           const data = await res.json();
-          if(data.success) {
-            if(isGallery) {
+          if (data.success) {
+            if (isGallery) {
               currentGallery.push(data.url);
               renderDynamicLists();
             } else {
               document.getElementById(inputId).value = data.url;
-              document.getElementById(previewBoxId).classList.remove('hidden');
-              
-              if(isImage) {
-                document.getElementById('preview-img').src = data.url;
-              } else if(isVideo) {
-                document.getElementById('preview-vid-elem').src = data.url;
-              } else if(isPdf) {
-                document.getElementById('preview-pdf-name').textContent = data.url.split('/').pop();
+              document.getElementById(previewBoxId).classList.remove("hidden");
+
+              if (isImage) {
+                document.getElementById("preview-img").src = data.url;
+              } else if (isVideo) {
+                document.getElementById("preview-vid-elem").src = data.url;
+              } else if (isPdf) {
+                document.getElementById("preview-pdf-name").textContent =
+                  data.url.split("/").pop();
               }
-              
+
               updatePreviews();
             }
           } else {
-            alert('Error al subir: ' + data.error);
+            alert("Error al subir: " + data.error);
           }
-        } catch(e) {
+        } catch (e) {
           console.error("Upload error", e);
-          alert('Error de red al subir archivo.');
+          alert("Error de red al subir archivo.");
         } finally {
-          if(zone && overlay.parentNode === zone) zone.removeChild(overlay);
-          if(saveBtn) { saveBtn.disabled = false; saveBtn.innerHTML = '<span class="material-symbols-outlined">save</span> Guardar Todos Los Cambios'; }
+          if (zone && overlay.parentNode === zone) zone.removeChild(overlay);
+          if (saveBtn) {
+            saveBtn.disabled = false;
+            saveBtn.innerHTML =
+              '<span class="material-symbols-outlined">save</span> Guardar Todos Los Cambios';
+          }
         }
       }
 
-      function setupDropzone(zoneId, fileInputId, formInputId, previewBoxId, folder, isImage, isGallery=false, isVideo=false, isPdf=false) {
+      function setupDropzone(
+        zoneId,
+        fileInputId,
+        formInputId,
+        previewBoxId,
+        folder,
+        isImage,
+        isGallery = false,
+        isVideo = false,
+        isPdf = false,
+      ) {
         const zone = document.getElementById(zoneId);
         const fileInput = document.getElementById(fileInputId);
-        zone.addEventListener('click', (e) => {
+        zone.addEventListener("click", (e) => {
           // Do not trigger file input if clicking on the video tag itself or delete button
-          if(e.target.tagName === 'VIDEO' || e.target.closest('button')) return;
+          if (e.target.tagName === "VIDEO" || e.target.closest("button"))
+            return;
           fileInput.click();
         });
-        fileInput.addEventListener('change', (e) => {
-          for(let i=0; i<e.target.files.length; i++) {
-             uploadFile(e.target.files[i], folder, formInputId, previewBoxId, isImage, isGallery, isVideo, isPdf, zoneId);
+        fileInput.addEventListener("change", (e) => {
+          for (let i = 0; i < e.target.files.length; i++) {
+            uploadFile(
+              e.target.files[i],
+              folder,
+              formInputId,
+              previewBoxId,
+              isImage,
+              isGallery,
+              isVideo,
+              isPdf,
+              zoneId,
+            );
           }
         });
-        zone.addEventListener('dragover', (e) => { e.preventDefault(); zone.classList.add('border-[#00aeef]', 'bg-sky-50'); });
-        zone.addEventListener('dragleave', (e) => { e.preventDefault(); zone.classList.remove('border-[#00aeef]', 'bg-sky-50'); });
-        zone.addEventListener('drop', (e) => {
+        zone.addEventListener("dragover", (e) => {
           e.preventDefault();
-          zone.classList.remove('border-[#00aeef]', 'bg-sky-50');
-          for(let i=0; i<e.dataTransfer.files.length; i++) {
-             uploadFile(e.dataTransfer.files[i], folder, formInputId, previewBoxId, isImage, isGallery, isVideo, isPdf, zoneId);
+          zone.classList.add("border-[#00aeef]", "bg-sky-50");
+        });
+        zone.addEventListener("dragleave", (e) => {
+          e.preventDefault();
+          zone.classList.remove("border-[#00aeef]", "bg-sky-50");
+        });
+        zone.addEventListener("drop", (e) => {
+          e.preventDefault();
+          zone.classList.remove("border-[#00aeef]", "bg-sky-50");
+          for (let i = 0; i < e.dataTransfer.files.length; i++) {
+            uploadFile(
+              e.dataTransfer.files[i],
+              folder,
+              formInputId,
+              previewBoxId,
+              isImage,
+              isGallery,
+              isVideo,
+              isPdf,
+              zoneId,
+            );
           }
         });
       }
 
-      setupDropzone('dropzone-image', 'file-image', 'machine-image', 'preview-image-box', 'imagenes', true);
-      setupDropzone('dropzone-pdf', 'file-pdf', 'machine-pdf', 'preview-pdf-box', 'pdfs', false, false, false, true);
-      setupDropzone('dropzone-video', 'file-video', 'machine-video', 'preview-video-box', 'videos', false, false, true, false);
-      setupDropzone('dropzone-gallery', 'file-gallery', null, null, 'imagenes', true, true);
+      setupDropzone(
+        "dropzone-image",
+        "file-image",
+        "machine-image",
+        "preview-image-box",
+        "imagenes",
+        true,
+      );
+      setupDropzone(
+        "dropzone-pdf",
+        "file-pdf",
+        "machine-pdf",
+        "preview-pdf-box",
+        "pdfs",
+        false,
+        false,
+        false,
+        true,
+      );
+      setupDropzone(
+        "dropzone-gallery",
+        "file-gallery",
+        null,
+        null,
+        "imagenes",
+        true,
+        true,
+      );
 
       fetchMachines();
     });

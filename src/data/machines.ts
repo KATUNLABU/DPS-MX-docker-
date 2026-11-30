@@ -1,5 +1,11 @@
 import machinesData from './machines.json';
 
+export type MachineCategory = 'impresoras' | 'finalizadoras';
+
+export function normalizeMachineCategory(category?: string | null): MachineCategory {
+  return category === 'impresoras' ? 'impresoras' : 'finalizadoras';
+}
+
 export interface MachineSpec {
   label: string;
   value: string;
@@ -9,7 +15,7 @@ export interface Machine {
   id: string;
   name: string;
   subtitle: string;
-  category: 'impresoras' | 'cortadoras' | 'especiales';
+  category: MachineCategory;
   technology: string;
   speed: string;
   resolution: string;
@@ -28,4 +34,7 @@ export interface Machine {
   status?: 'published' | 'draft';
 }
 
-export const MACHINES: Machine[] = machinesData as Machine[];
+export const MACHINES: Machine[] = (machinesData as any[]).map((m) => ({
+  ...m,
+  category: normalizeMachineCategory(m.category),
+}));

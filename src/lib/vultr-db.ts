@@ -1,5 +1,5 @@
 import postgres from 'postgres';
-import { MACHINES, type Machine } from '../data/machines';
+import { MACHINES, normalizeMachineCategory, type Machine } from '../data/machines';
 
 // Obtener DATABASE_URL de variables de entorno (.env)
 const databaseUrl = 
@@ -56,9 +56,8 @@ export async function getMachines(): Promise<Machine[]> {
       ORDER BY 
         CASE category 
           WHEN 'impresoras' THEN 1 
-          WHEN 'cortadoras' THEN 2 
-          WHEN 'especiales' THEN 3 
-          ELSE 4 
+          WHEN 'finalizadoras' THEN 2 
+          ELSE 3 
         END,
         created_at ASC
     `;
@@ -72,7 +71,7 @@ export async function getMachines(): Promise<Machine[]> {
       id: r.id,
       name: r.name,
       subtitle: r.subtitle || '',
-      category: r.category,
+      category: normalizeMachineCategory(r.category),
       technology: r.technology || '',
       speed: r.speed || '',
       resolution: r.resolution || '',
@@ -132,7 +131,7 @@ export async function getMachineById(id: string): Promise<Machine | undefined> {
         id: r.id,
         name: r.name,
         subtitle: r.subtitle || '',
-        category: r.category,
+        category: normalizeMachineCategory(r.category),
         technology: r.technology || '',
         speed: r.speed || '',
         resolution: r.resolution || '',

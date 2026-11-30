@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
-import { sql, getMachines } from '../../lib/db';
-import { MACHINES } from '../../data/machines';
+import { sql, getMachines, ensureMachineCategoryMigration } from '../../lib/db';
+import { MACHINES, normalizeMachineCategory } from '../../data/machines';
+import { normalizeVideoInput } from '../../lib/youtube';
 
 async function ensureTableAndSeed() {
   if (!sql) return;
@@ -30,6 +31,8 @@ async function ensureTableAndSeed() {
       );
     `;
 
+    await ensureMachineCategoryMigration();
+
     const count = await sql`SELECT COUNT(*) FROM machines`;
     if (count[0].count === '0') {
       for (const m of MACHINES) {
@@ -39,7 +42,7 @@ async function ensureTableAndSeed() {
             max_width, description, badge, image, pdf_url, web_url, video_url,
             features, specs, industries, status, gallery
           ) VALUES (
-            ${m.id}, ${m.name}, ${m.subtitle || null}, ${m.category}, ${m.technology || null}, ${m.speed || null}, ${m.resolution || null},
+            ${m.id}, ${m.name}, ${m.subtitle || null}, ${normalizeMachineCategory(m.category)}, ${m.technology || null}, ${m.speed || null}, ${m.resolution || null},
             ${m.maxWidth || null}, ${m.description || null}, ${m.badge || null}, ${m.image || null}, ${m.pdfUrl || null}, ${m.webUrl || null}, ${m.videoUrl || null},
             ${JSON.stringify(m.features || [])}, ${JSON.stringify(m.specs || [])}, ${JSON.stringify(m.industries || [])},
             ${m.status || 'published'}, ${JSON.stringify(m.gallery || [])}
@@ -59,13 +62,19 @@ export const GET: APIRoute = async () => {
     const machines = await getMachines();
     return new Response(JSON.stringify(machines), {
       status: 200,
-      headers: { 'Content-Type': 'application/json' }
+      headers: {
+        'Content-Type': 'application/json',
+        'Cache-Control': 'no-store'
+      }
     });
   } catch (error: any) {
     console.error('Error in GET /api/machines, retornando fallback local:', error);
     return new Response(JSON.stringify(MACHINES), {
       status: 200,
-      headers: { 'Content-Type': 'application/json' }
+      headers: {
+        'Content-Type': 'application/json',
+        'Cache-Control': 'no-store'
+      }
     });
   }
 };
@@ -79,6 +88,10 @@ export const POST: APIRoute = async ({ request }) => {
     await ensureTableAndSeed();
     const body = await request.json();
     const id = body.id || 'machine-' + Date.now();
+    const normalizedCategory = normalizeMachineCategory(body.category);
+    const normalizedVideoUrl = normalizeVideoInput(body.videoUrl) || null;
+    body.category = normalizedCategory;
+    body.videoUrl = normalizedVideoUrl;
 
     // Comprobar existencia
     const existing = await sql`SELECT id FROM machines WHERE id = ${id}`;
@@ -88,8 +101,8 @@ export const POST: APIRoute = async ({ request }) => {
       await sql`
         UPDATE machines SET 
           name = ${body.name},
-          subtitle = ${body.subtitle || null},
-          category = ${body.category},
+          subtitle = ${body.subtitle || ''},
+          category = ${normalizedCategory},
           technology = ${body.technology || null},
           speed = ${body.speed || null},
           resolution = ${body.resolution || null},
@@ -99,7 +112,7 @@ export const POST: APIRoute = async ({ request }) => {
           image = ${body.image || null},
           pdf_url = ${body.pdfUrl || null},
           web_url = ${body.webUrl || null},
-          video_url = ${body.videoUrl || null},
+          video_url = ${normalizedVideoUrl},
           features = ${JSON.stringify(body.features || [])},
           specs = ${JSON.stringify(body.specs || [])},
           industries = ${JSON.stringify(body.industries || [])},
@@ -115,8 +128,8 @@ export const POST: APIRoute = async ({ request }) => {
           max_width, description, badge, image, pdf_url, web_url, video_url,
           features, specs, industries, gallery, status
         ) VALUES (
-          ${id}, ${body.name}, ${body.subtitle || null}, ${body.category}, ${body.technology || null}, ${body.speed || null}, ${body.resolution || null},
-          ${body.maxWidth || null}, ${body.description || null}, ${body.badge || null}, ${body.image || null}, ${body.pdfUrl || null}, ${body.webUrl || null}, ${body.videoUrl || null},
+          ${id}, ${body.name}, ${body.subtitle || ''}, ${normalizedCategory}, ${body.technology || null}, ${body.speed || null}, ${body.resolution || null},
+          ${body.maxWidth || null}, ${body.description || null}, ${body.badge || null}, ${body.image || null}, ${body.pdfUrl || null}, ${body.webUrl || null}, ${normalizedVideoUrl},
           ${JSON.stringify(body.features || [])}, ${JSON.stringify(body.specs || [])}, ${JSON.stringify(body.industries || [])},
           ${JSON.stringify(body.gallery || [])}, ${body.status || 'published'}
         )
